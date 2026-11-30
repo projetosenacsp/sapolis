@@ -27,6 +27,8 @@ Plataforma de preparação para o ENEM em que cada conteúdo parte de um lugar d
 | Mapa de São Paulo | Funcionando (tiles do OpenStreetMap) |
 | Câmera do SApólis Vision | Funciona em HTTPS, com permissão do navegador; a foto é processada só no aparelho e descartada |
 | Reconhecimento de lugares por foto | **Não conectado.** Hoje o estudante escolhe o lugar manualmente ou usa os exemplos demonstrativos |
+| Comunidade · SApólis Lab: missão demonstrativa, 5 mecânicas, Estúdio de Missões (leitura de PDF/PPTX/texto no navegador, editor manual, rascunho e teste) | Funcionando (tudo no aparelho do estudante) |
+| Comunidade · equipes, salas com código, publicação para turmas, sugestões por IA | **Em desenvolvimento** (dependem de servidor; aparecem identificadas na tela) |
 | Ranking da Comunidade | **Demonstrativo** (não há outros usuários reais) |
 | ENEM Premium | **Demonstrativo** (sem cobrança nem assinatura) |
 | Lumiri Running, Cartas do Conhecimento, Trilhas narradas | **Em desenvolvimento** (aparecem só como arte ilustrativa na apresentação) |
@@ -44,6 +46,7 @@ HTML, CSS e JavaScript nativos em um único arquivo (`index.html`), sem etapa de
 
 ```
 index.html      aplicativo
+lab/            SApólis Lab (Comunidade, missões, Estúdio e mecânicas)
 capas/          capas das disciplinas, dos jogos e ícones
 *.png / *.jpg   artes da Lumiri e da apresentação
 fontes/         artes originais em alta resolução e materiais de apoio (não vão para o site)
