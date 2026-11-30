@@ -1,0 +1,55 @@
+/* =========================================================
+   SApólis · sistema de movimento (molas)
+   Só movimento: não muda cores, materiais, transparências nem desfoques.
+   Curvas geradas a partir de uma mola física (amortecimento 0,78 / 1,0 / 0,62).
+   ========================================================= */
+:root{
+ /* mola padrão: ~2% de passagem, sem "quicar" */
+ --spring:linear(0, 0.0388, 0.1322, 0.253, 0.3823, 0.5075, 0.6211, 0.7194, 0.801, 0.8663, 0.9168, 0.9543, 0.981, 0.999, 1.0104, 1.0167, 1.0195, 1.0198, 1.0186, 1.0165, 1.014, 1.0114, 1.009, 1.0068, 1.005, 1.0035, 1.0023, 1);
+ /* mola amortecida: sem passagem, para posições e alturas */
+ --spring-soft:linear(0, 0.0431, 0.14, 0.2573, 0.3761, 0.4864, 0.5837, 0.6667, 0.7357, 0.7922, 0.8378, 0.8741, 0.9027, 0.9252, 0.9427, 0.9563, 0.9667, 0.9747, 0.9809, 0.9856, 0.9891, 0.9918, 0.9939, 0.9954, 0.9965, 0.9974, 0.9981, 1);
+ /* durações de referência */
+ --t-tap:130ms;--t-ui:200ms;--t-tab:280ms;--t-card:320ms;--t-island:380ms;--t-bubble:300ms;
+}
+/* navegadores sem linear(): curvas equivalentes aproximadas */
+@supports not (transition-timing-function:linear(0,1)){
+ :root{--spring:cubic-bezier(.3,1.25,.55,1);--spring-soft:cubic-bezier(.22,1,.36,1)}
+}
+
+/* 1. Ilha dinâmica: forma muda com mola, sem saltos */
+#isl{transition:width var(--t-island) var(--spring),height var(--t-island) var(--spring),border-radius var(--t-island) var(--spring-soft),transform var(--t-island) var(--spring),top var(--t-island) var(--spring-soft),box-shadow .3s ease}
+.pane{transition:opacity 180ms ease,transform var(--t-card) var(--spring)}
+
+/* 2. Barra inferior: indicador desliza com mola; a barra encolhe/cresce amortecida */
+#nind{transition:transform 420ms var(--spring),left var(--t-card) var(--spring-soft),top var(--t-card) var(--spring-soft),bottom var(--t-card) var(--spring-soft)}
+#nav{transition:width var(--t-card) var(--spring-soft),padding var(--t-card) var(--spring-soft)}
+.nb{transition:height var(--t-card) var(--spring-soft),color var(--t-ui) ease}
+.nb svg{transition:transform var(--t-card) var(--spring)}
+
+/* 3. Toque: com movimento ativo, a compressão é feita pelo motion.js (aperta e volta com mola).
+   Aqui só neutralizamos os :active antigos para não somar dois "apertos". */
+@media (prefers-reduced-motion:no-preference){
+ html:not(.rm) :is(.btn,.btn2,.press,.pill,.hbtn,.htile,.acht,.opt,.obo,.mtk,.key,.vbtn,.vbtn2,.vshut,.vdemo,.tib,.tcta,.ttile,.ltab,.gtool,.lhero,.ih-cont,.lc-act,.lc-mini,.lc-next):active{transform:none}
+}
+
+/* 4. Balões da Lumiri: entram crescendo a partir da "cauda" */
+@keyframes mBub{from{opacity:0;scale:.92}}
+.obb{transform-origin:0 100%;animation:mBub var(--t-bubble) var(--spring) both}
+.vbub{transform-origin:0 100%;animation:mBub var(--t-bubble) var(--spring) both}
+
+/* 5. Mudança de aba e telas: entrada amortecida */
+.view{animation-duration:var(--t-tab);animation-timing-function:var(--spring-soft)}
+
+/* 6. Pop-ups e avisos */
+.sheet{transition:transform var(--t-card) var(--spring)}
+#toast{transition:opacity var(--t-ui) ease,transform var(--t-card) var(--spring)}
+#ctx{transition:opacity var(--t-ui) ease,transform var(--t-card) var(--spring)}
+
+/* 7. Minijogos do Lab: encaixes e linhas com a mesma mola */
+.lx-node{transition:transform var(--t-card) var(--spring),border-color .2s,background .2s,box-shadow .2s}
+.lx-prog>i{transition:width 420ms var(--spring)}
+.lc-bar>i{transition:width 480ms var(--spring-soft)}
+
+/* movimento reduzido: sem molas, sem entradas */
+@media (prefers-reduced-motion:reduce){.obb,.vbub{animation:none}#isl,#nind,#nav,.nb,.nb svg,.pane{transition:none}}
+.rm .obb,.rm .vbub{animation:none}

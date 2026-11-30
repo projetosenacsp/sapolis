@@ -48,6 +48,7 @@ HTML, CSS e JavaScript nativos em um único arquivo (`index.html`), sem etapa de
 index.html      aplicativo
 lab/            SApólis Lab (Comunidade, missões, Estúdio e mecânicas)
 ilha/           ilha dinâmica: Recentes, Avisos (salvos no aparelho), Música e Progresso
+motion/         sistema de movimento: curvas de mola, toque, barra inferior, balões e transições
 capas/          capas das disciplinas, dos jogos e ícones
 *.png / *.jpg   artes da Lumiri e da apresentação
 fontes/         artes originais em alta resolução e materiais de apoio (não vão para o site)
