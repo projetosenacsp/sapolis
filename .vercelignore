@@ -1,3 +1,5 @@
 # Arquivos que ficam no repositório, mas não precisam ir para o site publicado
 fontes/
+docs/
+.claude/
 README.md

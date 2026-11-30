@@ -69,11 +69,46 @@ html:not(.dark) .blob{opacity:.17!important}html:not(.dark) body{background:radi
 .hhd{display:flex;align-items:center;gap:10px;min-height:36px}.hhd b{flex:1;font-size:14px;font-weight:700;letter-spacing:-.01em}
 .hhd .igem{width:16px;height:16px;flex-shrink:0;animation:none}
 .hbtn{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;flex-shrink:0}.hbtn:active{transform:scale(.92)}
-.hrow{display:flex;align-items:center;gap:11px;width:100%;min-height:48px;padding:5px 6px 5px 0;border-radius:16px;text-align:left;color:#fff;transition:background .2s}
-.hrow:hover,.hrow:focus-visible{background:rgba(255,255,255,.07)}.hrow:active{transform:scale(.98)}
-.hrow .hic{display:grid;place-items:center;width:38px;height:38px;flex-shrink:0;border-radius:12px;color:#fff;background:linear-gradient(140deg,var(--a),var(--b))}
-.hrow b{display:block;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hrow small{display:block;font-size:12px;color:rgba(226,216,250,.7);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#isl[data-s=hist] .hrow{animation:hin .4s cubic-bezier(.16,1,.3,1) backwards;animation-delay:calc(.12s + var(--d) * 60ms)}@keyframes hin{from{opacity:0;transform:translateY(6px)}}
+/* histórico da ilha: fileira de miniaturas no estilo das atividades ao vivo (ícone + uma palavra) */
+.hgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:4px 0 2px}
+.htile{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0;padding:6px 2px 4px;border-radius:18px;color:#fff;transition:background .2s,transform .15s var(--ease-out)}
+.htile:hover,.htile:focus-visible{background:rgba(255,255,255,.07)}.htile:active{transform:scale(.94)}
+.hth{position:relative;display:block;width:52px;height:52px;flex-shrink:0}
+.hthi{display:grid;place-items:center;width:100%;height:100%;border-radius:16px;overflow:hidden;background:linear-gradient(140deg,var(--a),var(--b));box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 6px 14px -6px rgba(0,0,0,.7)}
+.hthi img{width:100%;height:100%;object-fit:cover}
+.htb{position:absolute;right:-4px;bottom:-4px;display:grid;place-items:center;width:20px;height:20px;border-radius:7px;color:#fff;background:linear-gradient(140deg,var(--a),var(--b));box-shadow:0 0 0 2px #0B0418}
+.hkw{max-width:100%;font-size:11.5px;font-weight:600;line-height:1.15;letter-spacing:-.01em;color:rgba(255,255,255,.92);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#isl[data-s=hist] .htile{animation:hin .4s cubic-bezier(.16,1,.3,1) backwards;animation-delay:calc(.12s + var(--d) * 50ms)}@keyframes hin{from{opacity:0;transform:translateY(6px) scale(.96)}}
+.rm #isl[data-s=hist] .htile{animation:none}
+/* conquistas do Perfil: ícone próprio + nome; requisito ao tocar */
+.achn{margin-left:6px;font-size:14px;font-weight:600;color:var(--mute);letter-spacing:0}
+.achg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 8px;margin-top:16px}
+.acht{display:flex;flex-direction:column;align-items:center;gap:9px;min-width:0;padding:4px 2px;border-radius:16px;text-align:center;transition:transform .15s var(--ease-out)}
+.acht:active{transform:scale(.95)}
+.achb{position:relative;display:block;width:58px;height:58px}
+/* desbloqueada segue o estilo suave dos ícones do app; bloqueada fica neutra e apagada */
+.achx{display:grid;place-items:center;width:100%;height:100%;border-radius:30%;background:#F1F0F4;color:#A9A5B4;box-shadow:inset 0 0 0 1px rgba(20,16,31,.05)}
+.acht.on .achx{background:linear-gradient(160deg,#F2EDFD,#E3D8FA);color:#6A48C2;box-shadow:inset 0 0 0 1px rgba(106,72,194,.12),0 8px 18px -10px rgba(106,72,194,.45)}
+.dark .achx{background:rgba(255,255,255,.04);color:rgba(237,230,255,.32);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.dark .acht.on .achx{background:rgba(255,255,255,.12);color:#EDE6FF;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),0 0 18px -6px rgba(167,139,250,.55)}
+.dark.mono .acht.on .achx{background:rgba(255,255,255,.1);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.achl{position:absolute;right:-2px;bottom:-2px;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--bg);color:var(--mute);box-shadow:0 0 0 1.5px var(--gb)}
+.achm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em;max-width:104px;font-size:12px;font-weight:600;line-height:1.25;color:var(--mute)}
+.acht.on .achm{color:var(--ink);font-weight:700}
+/* Perfil: revisão e histórico em mini balões */
+.pbw{margin-top:14px}
+.pbs{display:flex;flex-wrap:wrap;gap:8px}
+.pb{display:inline-flex;align-items:center;gap:8px;max-width:100%;min-height:36px;padding:4px 5px 4px 13px;border-radius:99px;background:var(--chip);border:1px solid var(--gb);font-size:13px;font-weight:600;line-height:1.2;text-align:left;color:var(--ink)}
+.pbt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pb b{flex-shrink:0;padding:4px 9px;border-radius:99px;background:var(--bg);font-size:11px;font-weight:700;color:var(--mute)}
+.pb b.on{background:var(--v);color:#fff}
+.pb b.xp{color:var(--lil)}
+.dark .pb b{background:rgba(255,255,255,.08);color:rgba(237,230,255,.8)}.dark .pb b.xp{color:#C4B5FD}
+.dark .pb b.on{background:#EDE9FE;color:#2E1065}
+.pbw:not(.open) .pbx{display:none}
+.pbw.open .pbx{animation:hin .3s cubic-bezier(.16,1,.3,1) backwards}
+.rm .pbw.open .pbx{animation:none}
+.pbm{margin-top:10px;min-height:36px;padding:0 4px;font-size:13px;font-weight:700;color:var(--lil)}
 .hempty{padding:6px 2px 4px;font-size:13px;color:rgba(226,216,250,.75);line-height:1.4}
 #isl[data-s=music]{--w:100%;--h:112px;--r:32px}#isl[data-s=xp]{--w:100%;--h:124px;--r:32px}#isl[data-s=prev]{--w:100%;--h:108px;--r:32px}#isl[data-s=notif]{--w:100%;--h:76px;--r:30px}
 .pane{position:absolute;inset:0;display:flex;align-items:center;gap:12px;padding:0 14px;opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .2s,transform .4s var(--sp);text-align:left;color:#fff}
@@ -714,6 +749,9 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
 .dark .stp button[aria-current=step]{background:#F5F4F8;color:#17151D}
 .dark .tplay{background:rgba(245,244,248,.95);color:#17151D}
 </style>
+<link rel="stylesheet" href="lab/lab.css">
+<link rel="stylesheet" href="ilha/ilha.css">
+<link rel="stylesheet" href="motion/motion.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -757,7 +795,7 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
     <div id="isl" data-s="idle" aria-live="polite">
       <button id="b-idle" class="pane p-idle" aria-label="SApólis: ver acessados recentemente" aria-expanded="false"></button>
       <button id="b-mini" class="pane p-mini" aria-label="SApólis: ver acessados recentemente" aria-expanded="false"></button>
-      <div class="pane p-hist" role="dialog" aria-label="Acessados recentemente"><div class="hhd"><span class="igem" aria-hidden="true"></span><b>Acessados recentemente</b><button data-a="hmus" class="hbtn" aria-label="Trilhas de foco"><svg class="ic h-4 w-4"><use href="#i-head"/></svg></button><button data-a="hclose" class="hbtn" aria-label="Fechar histórico"><svg class="ic h-4 w-4"><use href="#i-up"/></svg></button></div><div id="hlist"></div></div>
+      <div class="pane p-hist" role="dialog" aria-label="Acessados recentemente"><div class="hhd"><span class="igem" aria-hidden="true"></span><b>Recentes</b><button data-a="hmus" class="hbtn" aria-label="Trilhas de foco"><svg class="ic h-4 w-4"><use href="#i-head"/></svg></button><button data-a="hclose" class="hbtn" aria-label="Fechar histórico"><svg class="ic h-4 w-4"><use href="#i-up"/></svg></button></div><div id="hlist"></div></div>
       <div class="pane p-music">
         <span class="hex grid h-14 w-14 shrink-0 place-items-center" style="background:linear-gradient(160deg,#7C3AED,#C4B5FD)"><span class="eq !flex"><i></i><i></i><i></i><i></i></span></span>
         <div class="min-w-0 flex-1"><p id="m-t" class="truncate text-[15px] font-bold"></p><p id="m-c" class="text-[12px] font-semibold" style="color:#C4B5FD"></p></div>
@@ -1275,10 +1313,18 @@ const HOPEN={route:v=>routeScreen(v),les:()=>openLes(0),game:v=>gameScreen(v),pl
 function visit(k,v,t,sub,icn,a,b){if(!Array.isArray(S.hist))S.hist=[];const key=k+':'+v;S.hist=[{k,v,t,sub,ic:icn,a,b,ts:Date.now()},...S.hist.filter(h=>h.k+':'+h.v!==key)].slice(0,8);save();preview([v,t,icn,a,b],sub)}
 const ago=ts=>{const s=(Date.now()-ts)/1000;return s<60?'agora':s<3600?`há ${Math.floor(s/60)} min`:s<86400?`há ${Math.floor(s/3600)} h`:s<172800?'ontem':`há ${Math.floor(s/86400)} dias`};
 const histItems=()=>(S.hist||[]).filter(x=>HOPEN[x.k]).slice(0,4);
+/* cada item: capa do lugar/matéria + selo do tipo + uma palavra-chave (o título completo fica no aria-label) */
+const HKW={game:{puz:'Quebra-cabeça',con:'Conexões',tim:'Cronologia',inv:'Investigação',rel:'Relâmpago'}};
+const HSTOP=/^(edifício|estação|museu|parque|mercado|rio|instituto|theatro|teatro|avenida|praça|pátio|catedral|bairro|como|o|a|os|as|de|da|do|das|dos|e)$/i;
+const hKw=x=>{if(x.kw)return x.kw;if(x.k=='route'&&RM[x.v])return RM[x.v].n;if(x.k=='lab')return 'Redação';if(x.k=='game'&&HKW.game[x.v])return HKW.game[x.v];
+ const w=String(x.t||'').replace(/[?!.:,]/g,'').split(/\s+/).filter(s=>s&&!HSTOP.test(s));return w[0]||x.t||''};
+const hImg=x=>{if(x.img)return x.img;if(x.k=='game')return `capas/jogo-${x.v}.jpg`;if(x.k=='route'||x.k=='rg')return areaImg(String(x.v).split(':')[0]);if(x.k=='les')return areaImg('hist');if(x.k=='lab')return areaImg('red');
+ if(x.k=='place'){const p=PL.find(p=>p.id==x.v);return p?areaImg(p.r):null}return null};
+const HTY={route:['book','Rota'],les:['book','Lição'],game:['pad','Jogo'],rg:['pad','Jogo'],lab:['pen','Redação'],place:['pin','Lugar'],mis:['star','Missão']};
 function renderHist(){const h=histItems();
- $('#hlist').innerHTML=h.length?h.map((x,i)=>`<button class="hrow" data-a="hgo" data-i="${i}" style="--d:${i};--a:${x.a};--b:${x.b}"><span class="hic" aria-hidden="true">${ic(x.ic,'h-[18px] w-[18px]')}</span><span class="min-w-0 flex-1"><b>${x.t}</b><small>${x.sub} · ${ago(x.ts)}</small></span><svg class="ic h-4 w-4 shrink-0 opacity-60" aria-hidden="true"><use href="#i-arrow"/></svg></button>`).join(''):'<p class="hempty">Nada por aqui ainda. Rotas, lições, missões e lugares que você abrir aparecem nesta lista.</p>';
- isl.style.setProperty('--hh',(60+(h.length?h.length*50:48))+'px')}
-const openIsl=()=>{renderHist();island('hist');FX.tap();setTimeout(()=>{const f=$('#hlist .hrow')||$('[data-a=hclose]');if(f&&cur=='hist')f.focus({preventScroll:true})},380)};
+ $('#hlist').innerHTML=h.length?`<div class="hgrid">${h.map((x,i)=>{const im=hImg(x),ty=HTY[x.k]||[x.ic,''];return `<button class="htile" data-a="hgo" data-i="${i}" style="--d:${i};--a:${x.a};--b:${x.b}" aria-label="${ty[1]?ty[1]+': ':''}${x.t}. Aberto ${ago(x.ts)}"><span class="hth" aria-hidden="true"><span class="hthi">${im?`<img src="${im}" alt="" decoding="async">`:ic(x.ic,'h-6 w-6')}</span><span class="htb">${ic(ty[0],'h-3 w-3')}</span></span><span class="hkw" aria-hidden="true">${hKw(x)}</span></button>`}).join('')}</div>`:'<p class="hempty">Nada recente ainda.</p>';
+ isl.style.setProperty('--hh',(h.length?150:96)+'px')}
+const openIsl=()=>{renderHist();island('hist');FX.tap();setTimeout(()=>{const f=$('#hlist .htile')||$('[data-a=hclose]');if(f&&cur=='hist')f.focus({preventScroll:true})},380)};
 document.addEventListener('click',e=>{if(cur=='hist'&&!e.target.closest('#isl'))island('idle')});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&cur=='hist'){island('idle');$(compact?'#b-mini':'#b-idle').focus()}});
 $('#b-idle').onclick=openIsl;$('#b-mini').onclick=openIsl;
@@ -1306,6 +1352,9 @@ function ctx(k){const c=$('#ctx');c.textContent=CT[k]();c.classList.add('on');cl
 sc.addEventListener('scroll',()=>{const c=sc.scrollTop>40;if(c!==compact){compact=c;$('#nav').classList.toggle('sm',c);apply()}},{passive:true});
 let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.remove('-translate-y-28','opacity-0');clearTimeout(tt);tt=setTimeout(()=>t.classList.add('-translate-y-28','opacity-0'),2600)}
 const bk=l=>`<div class="mb-4"><button class="btn2" data-a="back">${ic('back','h-4 w-4')}${l||'Voltar'}</button></div>`;
+/* lista compacta em mini balões: mostra os primeiros e o resto fica em "Ver mais" */
+const PBN=5;
+const pbList=(k,items)=>{const extra=items.length-PBN,lbl=`Ver mais (${extra})`;return `<div class="pbw" data-k="${k}"><div class="pbs">${items.map((h,i)=>i<PBN?h:h.replace('class="pb','class="pb pbx')).join('')}</div>${extra>0?`<button class="pbm" data-a="pmore" data-l="${lbl}" aria-expanded="false">${lbl}</button>`:''}</div>`};
 const bar=(p,x='')=>`<div class="seg ${x}"><i style="width:0" data-w="${p}"></i></div>`;
 const cap1=s=>s.charAt(0).toUpperCase()+s.slice(1);
 
@@ -1359,9 +1408,9 @@ function rPer(){const L=lvl(),b0=L*500,n=streak(),d=new Date(),dow=(d.getDay()+6
   <div class="flex items-center gap-5"><span class="hex grid h-[84px] w-[84px] shrink-0 place-items-center" style="background:linear-gradient(160deg,rgba(255,255,255,.4),rgba(26,16,37,.55))"><span class="ser text-[36px] leading-none">${L}</span></span><div><p class="text-[15px] font-semibold text-white/85">Level ${L} •</p><p class="ser tn mt-0.5 text-[40px] leading-none">${S.xp} <span class="font-sans text-[18px] font-bold tracking-normal text-white/80">XP</span></p></div></div>
   <div class="mt-6 h-4 overflow-hidden rounded-full" style="background:rgba(26,16,37,.5);box-shadow:inset 0 2px 4px rgba(0,0,0,.35)" role="progressbar" aria-label="Progresso para o próximo level" aria-valuemin="0" aria-valuemax="500" aria-valuenow="${S.xp-b0}"><div class="h-full rounded-full" style="width:0;background:linear-gradient(90deg,#fff,#E9D5FF);box-shadow:0 0 18px rgba(255,255,255,.6);transition:width 1.2s cubic-bezier(.16,1,.3,1)" data-w="${(S.xp-b0)/5}"></div></div>
   <div class="tn mt-2.5 flex justify-between text-[12px] font-semibold text-white/85"><span>Level ${L} · ${b0}</span><span>Level ${L+1} · ${b0+500}</span></div><p class="mt-4 text-[14px] font-semibold">Faltam ${b0+500-S.xp} XP para o Level ${L+1}</p></div>
- <h3 class="mt-9 text-[22px]">Conquistas</h3><div class="mt-4 grid grid-cols-3 gap-2.5">${ACH.map(a=>{const u=S.ach[a[0]];return `<div class="flex flex-col items-center gap-2 text-center"><span class="hex grid h-[64px] w-[64px] place-items-center" style="${u?'background:linear-gradient(160deg,#7C3AED,#C4B5FD);color:#fff':'background:var(--chip);color:var(--mute)'}">${ic(u?a[3]:'lock','h-6 w-6')}</span><span class="text-[12px] font-bold leading-tight ${u?'':'mut'}">${a[1]}</span><span class="mut text-[12px] leading-tight">${u?'Conquistada':a[2]}</span></div>`}).join('')}</div>
+ <h3 class="mt-9 text-[22px]">Conquistas <span class="achn tn">${ACH.filter(a=>S.ach[a[0]]).length}/${ACH.length}</span></h3><div class="achg">${ACH.map((a,i)=>{const u=S.ach[a[0]];return `<button class="acht ${u?'on':''}" data-a="achi" data-i="${i}" aria-label="${a[1]}: ${u?'conquistada':'bloqueada. '+a[2]}"><span class="achb" aria-hidden="true"><span class="achx">${ic(a[3]=='sigma'?'m':a[3],'h-[22px] w-[22px]')}</span>${u?'':`<span class="achl">${ic('lock','h-3 w-3')}</span>`}</span><span class="achm">${a[1]}</span></button>`}).join('')}</div>
  <h3 class="mt-9 text-[22px]">Progresso por disciplina</h3><p class="sub mt-1.5">${nd} de ${R.length} lições concluídas.</p><div class="mt-4 grid gap-3.5">${R.map(r=>`<button data-a="route" data-r="${r.id}" class="press flex items-center gap-3 text-left"><span class="w-24 shrink-0 text-[13px] font-semibold">${r.n}</span>${bar(prog(r),'flex-1')}<span class="tn w-10 text-right text-[12px] font-bold">${prog(r)}%</span></button>`).join('')}</div>
- <h3 class="mt-9 text-[22px]">Revisão espaçada</h3><div class="mt-4 grid gap-2.5">${S.rev.length?S.rev.map(r=>`<button data-a="route" data-r="${r.r||'hist'}" class="chip press flex min-h-[52px] items-center justify-between gap-3 rounded-[20px] px-4 py-3 text-left text-[14px] font-semibold"><span>${r.t}</span><span class="pill ${r.d=='hoje'?'on':''}">${r.d}</span></button>`).join(''):'<p class="sub">Nada para revisar agora.</p>'}</div><h3 class="mt-9 text-[22px]">Histórico de missões</h3><div class="mt-4 grid gap-2.5">${S.log.length?S.log.map(l=>`<div class="chip flex items-center justify-between gap-3 rounded-[20px] px-4 py-3.5 text-[14px]"><span class="font-semibold">${l.t}</span><span class="tn lil shrink-0 font-bold">+${l.xp} XP</span></div>`).join(''):'<p class="sub">Suas missões concluídas aparecem aqui.</p>'}</div>
+ <h3 class="mt-9 text-[22px]">Revisão espaçada${S.rev.length?` <span class="achn tn">${S.rev.length}</span>`:''}</h3>${S.rev.length?pbList('rev',S.rev.map(r=>{const i=r.t.indexOf(': '),a=i>0?r.t.slice(0,i):'',t=i>0?r.t.slice(i+2):r.t;return `<button data-a="route" data-r="${r.r||'hist'}" class="pb press" title="${r.t}" aria-label="Revisar ${r.t}, ${r.d}"><span class="pbt">${t}</span><b class="${r.d=='hoje'?'on':''}">${r.d}</b></button>`})):'<p class="sub mt-3">Nada para revisar agora.</p>'}<h3 class="mt-9 text-[22px]">Histórico de missões${S.log.length?` <span class="achn tn">${S.log.length}</span>`:''}</h3>${S.log.length?pbList('log',S.log.map(l=>`<span class="pb" title="${l.t}"><span class="pbt">${l.t}</span><b class="xp tn">+${l.xp} XP</b></span>`)):'<p class="sub mt-3">Suas missões concluídas aparecem aqui.</p>'}
  <h3 class="mt-9 text-[22px]">Minha jornada</h3>${obSummary()}<h3 class="mt-9 text-[22px]">Preferências</h3><div class="glass card mt-4 grid gap-4 !p-4">${themeRow()}${prefRow('sound','Sons','Efeitos curtos ao acertar e concluir.')}${prefRow('reduce','Reduzir animações','')}${prefRow('haptic','Vibração',vibOk()?'Toque leve ao responder.':'Indisponível neste dispositivo.',!vibOk())}</div><button data-a="resetob" class="mut mt-8 block min-h-[44px] text-[13px] font-semibold underline">Reiniciar só o onboarding (teste)</button><button data-a="reset" class="mut block min-h-[44px] text-[13px] font-semibold underline">Reiniciar progresso salvo neste navegador</button><p class="mut mt-5 text-[12px] leading-snug">SApólis · prévia beta. Ranking, Premium, Lumiri Running, Cartas do Conhecimento e o reconhecimento de lugares por foto são demonstrativos ou estão em desenvolvimento.</p>`;bars()}
 
 /* ---------- ABA ENEM ---------- */
@@ -2169,7 +2218,11 @@ Object.assign(A,{
  obnext(){if(OB.i<6){OB.i++;obRender()}},obback(){if(OB.dq)OB.dq=false;else if(OB.i>1)OB.i--;else if(!OB.edit){closeLayers();FLOW.state='presentation';tourOpen(6);return}obRender()},
  obskip(){if(OB.dq){OB.dq=false;OB.i=6}else OB.i++;obRender()},obdiag(){OB.dq=true;obRender()},obnodiag(){OB.i=6;obRender()},obfinish(){obFinish()},obedit(){if(FLOW.state!=='app')return;obOpen(true)},
  pref(b){const k=b.dataset.k;S.set[k]=!S.set[k];save();b.setAttribute('aria-checked',String(S.set[k]));if(k=='reduce')applyMotion();if(k=='sound'&&S.set.sound)FX.play('ok');if(k=='haptic'&&S.set.haptic)FX.play('tap',[30]);toast((k=='sound'?'Sons ':k=='haptic'?'Vibração ':'Animações reduzidas ')+(S.set[k]?(k=='reduce'?'ligadas':'ativados'):(k=='reduce'?'desligadas':'desativados')))},
- nextm(){const ks=GM.map(g=>g[0]);gameScreen(ks[(ks.indexOf(CURM)+1)%ks.length])}});
+ nextm(){const ks=GM.map(g=>g[0]);gameScreen(ks[(ks.indexOf(CURM)+1)%ks.length])},
+ pmore(b){const w=b.closest('.pbw');if(!w)return;const o=!w.classList.contains('open');w.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));b.textContent=o?'Ver menos':b.dataset.l;FX.tap();if(!o)w.scrollIntoView({block:'nearest',behavior:FX.calm()?'auto':'smooth'})},
+ achi(b){const a=ACH[+b.dataset.i];if(!a)return;const u=S.ach[a[0]];FX.tap();
+  /* mostra na ilha dinâmica: ícone da conquista, nome e o que falta (ou "Conquistada") */
+  preview(['',a[1],a[3]=='sigma'?'m':a[3],u?'#7C3AED':'#4A4560',u?'#C4B5FD':'#8E89A0'],u?'Conquistada!':a[2])}});
 ach();refresh();bars();applyMotion();setTimeout(hwRun,400);['pointerdown','keydown'].forEach(ev=>document.addEventListener(ev,()=>FX.init(),{passive:true}));/* modo de teste: abrir com ?onboarding=reset refaz o primeiro acesso sem apagar XP, progresso, conquistas ou tema */
 if(/[?&]onboarding=reset\b/.test(location.search)){resetOnboarding();try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}}
 flowMigrate();       /* usuários antigos: converte as chaves anteriores sem perder nada */
@@ -2177,5 +2230,12 @@ flowGo(getInitialFlow());
 setTimeout(()=>{if(cur=='idle'&&FLOW.state=='app')notify('Bruno ganhou 40 XP e passou à sua frente no ranking semanal')},16000);
 
 </script>
+<!-- SApólis Lab: Comunidade (Missões | Equipes | Evolução), missões e Estúdio -->
+<script src="lab/mecanicas.js"></script>
+<script src="lab/lab.js"></script>
+<!-- Ilha dinâmica: central de Recentes, Avisos, Música e Progresso -->
+<script src="ilha/ilha.js"></script>
+<!-- Movimento: molas no toque, na barra, nos balões e nas transições -->
+<script src="motion/motion.js"></script>
 </body>
 </html>
