@@ -3,3 +3,6 @@ fontes/
 docs/
 .claude/
 README.md
+# pacotes e PDFs de trabalho (não fazem parte do site)
+*.zip
+/*.pdf

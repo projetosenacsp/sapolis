@@ -181,7 +181,7 @@ function finish(){const m=LP.m,N=m.etapas.length+1,L=lab();
   ${m.conceitos?`<div class="lx-chips">${m.conceitos.map(t=>`<span class="lx-chip">${esc(t)}</span>`).join('')}</div>`:''}
   ${LP.wr.length?`<div class="lx-card"><p class="lx-ct">Para revisar</p><ul class="lx-sum rv">${LP.wr.slice(0,5).map(t=>`<li>${ic('bolt','h-4 w-4')}<span>${esc(t)}</span></li>`).join('')}</ul>${LP.test?'':'<p class="mut mt-2 text-[12px]">Adicionado à sua revisão.</p>'}</div>`:''}
   ${LP.test?`<button class="btn mt-6 w-full" data-a="lsback">Voltar ao editor</button>`:`<p class="lx-ct mt-6">Próxima atividade</p><div class="mt-2 grid gap-2"><button class="lc-row press" data-a="game" data-g="tim"><span class="lc-row-ic"><img src="capas/jogo-tim.jpg" alt=""></span><span class="min-w-0 flex-1"><span class="lc-row-t">Linha do Tempo de São Paulo</span><span class="mut text-[12px]">Missão pela cidade</span></span>${ic('arrow','h-4 w-4')}</button><button class="lc-row press" data-a="route" data-r="hist"><span class="lc-row-ic"><img src="${IMG('hist')}" alt=""></span><span class="min-w-0 flex-1"><span class="lc-row-t">Rota de História</span><span class="mut text-[12px]">Biblioteca ENEM</span></span>${ic('arrow','h-4 w-4')}</button></div>
-  <button class="btn mt-6 w-full" data-a="lxhome">Continuar aprendendo</button>`}</div>`,'com',LP.test?()=>studioEditor():()=>go('com'),()=>{FX.done($l('.lx-end h2'))})}
+  <button class="btn mt-6 w-full" data-a="lxhome">Continuar aprendendo</button>`}</div>`,'com',LP.test?()=>studioEditor():()=>go('com'),()=>{(window.SapSound&&!LP.test?SapSound.como('missao_concluida',()=>FX.done($l('.lx-end h2'))):FX.done($l('.lx-end h2')))})}
 
 function quit(){if(LP&&LP.test){studioEditor();return}go('com')}
 
