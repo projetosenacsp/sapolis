@@ -1,0 +1,228 @@
+[
+  {
+    "mechanic": "monte_o_conhecimento",
+    "title": "Monte o preço final",
+    "objective": "Construir a relação entre preço inicial, taxa de desconto e preço final.",
+    "instructions": "Encaixe as peças para montar a fórmula do preço final.",
+    "data": {
+      "template": "Preço final = [preço inicial] × (1 − [taxa de desconto])",
+      "distractors": [
+        "taxa de aumento",
+        "quantidade"
+      ],
+      "built_concept": "Com desconto, o preço final é o preço inicial multiplicado pelo fator (1 − taxa).",
+      "correct_order": [
+        "preço inicial",
+        "taxa de desconto"
+      ],
+      "pieces": [
+        "preço inicial",
+        "quantidade",
+        "taxa de aumento",
+        "taxa de desconto"
+      ]
+    },
+    "expected_answer": "Preço final = preço inicial × (1 − taxa de desconto)",
+    "feedback_correct": "Isso! O fator (1 − taxa) mostra quanto do preço você ainda paga.",
+    "feedback_incorrect": "Num desconto, o preço diminui: a taxa é subtraída de 1.",
+    "completion_criteria": "Fórmula montada corretamente.",
+    "points": 20,
+    "id": "sapolis.game.matematica.002.01",
+    "mission_id": "sapolis.mission.matematica.002",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "monte_o_conhecimento",
+    "title": "Monte a fórmula dos juros",
+    "objective": "Construir a fórmula dos juros simples.",
+    "instructions": "Encaixe as grandezas na fórmula dos juros.",
+    "data": {
+      "template": "J = [C] × [i] × [t]",
+      "distractors": [
+        "M",
+        "t²"
+      ],
+      "built_concept": "Juros simples = capital × taxa × tempo, com taxa e tempo na mesma unidade.",
+      "correct_order": [
+        "C",
+        "i",
+        "t"
+      ],
+      "pieces": [
+        "C",
+        "i",
+        "M",
+        "t",
+        "t²"
+      ]
+    },
+    "expected_answer": "J = C × i × t",
+    "feedback_correct": "Isso! Os juros crescem na mesma proporção que o tempo.",
+    "feedback_incorrect": "Nos juros simples não há potência: o tempo multiplica a taxa.",
+    "completion_criteria": "Fórmula correta.",
+    "points": 20,
+    "id": "sapolis.game.matematica.005.01",
+    "mission_id": "sapolis.mission.matematica.005",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "monte_o_conhecimento",
+    "title": "Monte a média ponderada",
+    "objective": "Construir a definição de média ponderada.",
+    "instructions": "Complete a definição da média ponderada.",
+    "data": {
+      "template": "Média ponderada = soma de cada [nota × peso] dividida pela [soma dos pesos]",
+      "distractors": [
+        "quantidade de notas",
+        "maior nota"
+      ],
+      "built_concept": "Na média ponderada, cada nota conta proporcionalmente ao seu peso.",
+      "correct_order": [
+        "nota × peso",
+        "soma dos pesos"
+      ],
+      "pieces": [
+        "maior nota",
+        "nota × peso",
+        "quantidade de notas",
+        "soma dos pesos"
+      ]
+    },
+    "expected_answer": "Soma de (nota × peso) ÷ soma dos pesos",
+    "feedback_correct": "Exato!",
+    "feedback_incorrect": "Cuidado: o denominador é a soma dos pesos.",
+    "completion_criteria": "Definição correta.",
+    "points": 20,
+    "id": "sapolis.game.matematica.009.02",
+    "mission_id": "sapolis.mission.matematica.009",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "monte_o_conhecimento",
+    "title": "Monte o vértice",
+    "objective": "Construir a fórmula da abscissa do vértice.",
+    "instructions": "Encaixe os termos da fórmula do vértice.",
+    "data": {
+      "template": "A abscissa do vértice é x = [−b] dividido por [2a]",
+      "distractors": [
+        "b²",
+        "−4ac"
+      ],
+      "built_concept": "O vértice fica no eixo de simetria x = −b ÷ (2a).",
+      "correct_order": [
+        "−b",
+        "2a"
+      ],
+      "pieces": [
+        "2a",
+        "b²",
+        "−4ac",
+        "−b"
+      ]
+    },
+    "expected_answer": "x = −b ÷ (2a)",
+    "feedback_correct": "Exato: esse é o eixo de simetria.",
+    "feedback_incorrect": "O discriminante (Δ) é usado nas raízes; o vértice usa −b e 2a.",
+    "completion_criteria": "Fórmula correta.",
+    "points": 20,
+    "id": "sapolis.game.matematica.011.02",
+    "mission_id": "sapolis.mission.matematica.011",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "monte_o_conhecimento",
+    "title": "Monte a energia",
+    "objective": "Construir a relação entre potência, tempo e energia.",
+    "instructions": "Encaixe as grandezas na fórmula da energia.",
+    "data": {
+      "template": "Energia (kWh) = [potência em kW] × [tempo em horas]",
+      "distractors": [
+        "tarifa",
+        "tempo em minutos"
+      ],
+      "built_concept": "A energia consumida é o produto da potência pelo tempo de uso.",
+      "correct_order": [
+        "potência em kW",
+        "tempo em horas"
+      ],
+      "pieces": [
+        "potência em kW",
+        "tarifa",
+        "tempo em horas",
+        "tempo em minutos"
+      ]
+    },
+    "expected_answer": "E = P × t",
+    "feedback_correct": "Isso! Agora dá para calcular qualquer aparelho.",
+    "feedback_incorrect": "Confira as unidades: kW e horas.",
+    "completion_criteria": "Fórmula correta.",
+    "points": 20,
+    "id": "sapolis.game.matematica.012.01",
+    "mission_id": "sapolis.mission.matematica.012",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "monte_o_conhecimento",
+    "title": "Monte o preço unitário",
+    "objective": "Construir a relação do preço por quilo.",
+    "instructions": "Monte a fórmula do preço por quilo.",
+    "data": {
+      "template": "Preço por kg = [preço pago] ÷ [massa em kg]",
+      "distractors": [
+        "massa em g",
+        "número de bancas"
+      ],
+      "built_concept": "O preço unitário divide o valor pago pela quantidade comprada na unidade de referência.",
+      "correct_order": [
+        "preço pago",
+        "massa em kg"
+      ],
+      "pieces": [
+        "massa em g",
+        "massa em kg",
+        "número de bancas",
+        "preço pago"
+      ]
+    },
+    "expected_answer": "Preço por kg = preço pago ÷ massa em kg",
+    "feedback_correct": "Isso! Agora dá para comparar qualquer banca.",
+    "feedback_incorrect": "A massa precisa estar em kg para obter R$ por kg.",
+    "completion_criteria": "Fórmula correta.",
+    "points": 20,
+    "id": "sapolis.game.matematica.015.01",
+    "mission_id": "sapolis.mission.matematica.015",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "monte_o_conhecimento",
+    "title": "Monte a potência",
+    "objective": "Construir a definição de potência.",
+    "instructions": "Encaixe os termos na definição de potência.",
+    "data": {
+      "template": "Potência = [energia transferida] ÷ [intervalo de tempo]",
+      "distractors": [
+        "massa",
+        "altura"
+      ],
+      "built_concept": "Potência mede a rapidez com que a energia é transferida.",
+      "correct_order": [
+        "energia transferida",
+        "intervalo de tempo"
+      ],
+      "pieces": [
+        "altura",
+        "energia transferida",
+        "intervalo de tempo",
+        "massa"
+      ]
+    },
+    "expected_answer": "P = E ÷ t",
+    "feedback_correct": "Isso! Mais rápido, mais potência.",
+    "feedback_incorrect": "Potência relaciona energia e tempo.",
+    "completion_criteria": "Definição correta.",
+    "points": 20,
+    "id": "sapolis.game.fisica.018.01",
+    "mission_id": "sapolis.mission.fisica.018",
+    "review_status": "pendente"
+  }
+]

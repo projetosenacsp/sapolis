@@ -1,0 +1,176 @@
+[
+  {
+    "key": "inep_matriz",
+    "title": "Matrizes de Referência do Enem",
+    "author": null,
+    "institution": "INEP",
+    "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+    "license": "Não informada na página consultada",
+    "commercial_use": "a_verificar",
+    "attribution_required": true,
+    "adaptation_allowed": "a_verificar",
+    "use": "referência de competências; nenhum texto reproduzido",
+    "consulted_at": "2026-11-30",
+    "used_by": [
+      "sapolis.mission.matematica.001",
+      "sapolis.mission.matematica.002",
+      "sapolis.mission.matematica.003",
+      "sapolis.mission.matematica.004",
+      "sapolis.mission.matematica.005",
+      "sapolis.mission.matematica.006",
+      "sapolis.mission.matematica.007",
+      "sapolis.mission.matematica.008",
+      "sapolis.mission.matematica.009",
+      "sapolis.mission.matematica.010",
+      "sapolis.mission.matematica.011",
+      "sapolis.mission.matematica.012",
+      "sapolis.mission.matematica.013",
+      "sapolis.mission.matematica.014",
+      "sapolis.mission.matematica.015",
+      "sapolis.mission.fisica.016",
+      "sapolis.mission.fisica.017",
+      "sapolis.mission.fisica.018",
+      "sapolis.mission.fisica.019",
+      "sapolis.mission.fisica.020"
+    ],
+    "verification": "pagina_acessada_e_fato_conferido"
+  },
+  {
+    "key": "wiki_copan",
+    "title": "Edifício Copan",
+    "author": null,
+    "institution": "Wikipédia (fonte secundária)",
+    "url": "https://pt.wikipedia.org/wiki/Edif%C3%ADcio_Copan",
+    "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+    "commercial_use": "permitido",
+    "attribution_required": true,
+    "adaptation_allowed": "sim",
+    "use": "verificação de fato: projeto de Oscar Niemeyer; Av. Ipiranga, centro; linhas sinuosas",
+    "consulted_at": "2026-11-30",
+    "used_by": [
+      "sapolis.mission.matematica.001",
+      "sapolis.mission.matematica.007"
+    ],
+    "verification": "pagina_acessada_e_fato_conferido"
+  },
+  {
+    "key": "wiki_mercado",
+    "title": "Mercado Municipal de São Paulo",
+    "author": null,
+    "institution": "Wikipédia (fonte secundária)",
+    "url": "https://pt.wikipedia.org/wiki/Mercado_Municipal_de_S%C3%A3o_Paulo",
+    "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+    "commercial_use": "permitido",
+    "attribution_required": true,
+    "adaptation_allowed": "sim",
+    "use": "verificação de fato: inaugurado em 25 de janeiro de 1933",
+    "consulted_at": "2026-11-30",
+    "used_by": [
+      "sapolis.mission.matematica.002"
+    ],
+    "verification": "pagina_acessada_e_fato_conferido"
+  },
+  {
+    "key": "wiki_tiete",
+    "title": "Rio Tietê",
+    "author": null,
+    "institution": "Wikipédia (fonte secundária)",
+    "url": "https://pt.wikipedia.org/wiki/Rio_Tiet%C3%AA",
+    "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+    "commercial_use": "permitido",
+    "attribution_required": true,
+    "adaptation_allowed": "sim",
+    "use": "verificação de fato: nasce em Salesópolis, corre para o interior e deságua no rio Paraná",
+    "consulted_at": "2026-11-30",
+    "used_by": [
+      "sapolis.mission.matematica.004"
+    ],
+    "verification": "pagina_acessada_e_fato_conferido"
+  },
+  {
+    "key": "wiki_ibirapuera",
+    "title": "Parque Ibirapuera",
+    "author": null,
+    "institution": "Wikipédia (fonte secundária)",
+    "url": "https://pt.wikipedia.org/wiki/Parque_Ibirapuera",
+    "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+    "commercial_use": "permitido",
+    "attribution_required": true,
+    "adaptation_allowed": "sim",
+    "use": "verificação de fato: inaugurado em 1954 com 158 hectares, marco do IV Centenário",
+    "consulted_at": "2026-11-30",
+    "used_by": [
+      "sapolis.mission.matematica.013"
+    ],
+    "verification": "pagina_acessada_e_fato_conferido"
+  },
+  {
+    "key": "wiki_luz",
+    "title": "Estação da Luz",
+    "author": null,
+    "institution": "Wikipédia (fonte secundária)",
+    "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_da_Luz",
+    "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+    "commercial_use": "permitido",
+    "attribution_required": true,
+    "adaptation_allowed": "sim",
+    "use": "verificação de fato: prédio construído entre 1895 e 1901; abriga o Museu da Língua Portuguesa",
+    "consulted_at": "2026-11-30",
+    "used_by": [
+      "sapolis.mission.fisica.020"
+    ],
+    "verification": "pagina_acessada_e_fato_conferido"
+  },
+  {
+    "key": "wiki_metro",
+    "title": "Metropolitano de São Paulo",
+    "author": null,
+    "institution": "Wikipédia (fonte secundária)",
+    "url": "https://pt.wikipedia.org/wiki/Metr%C3%B4_de_S%C3%A3o_Paulo",
+    "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+    "commercial_use": "permitido",
+    "attribution_required": true,
+    "adaptation_allowed": "sim",
+    "use": "verificação de fato: início de funcionamento em 14 de setembro de 1974",
+    "consulted_at": "2026-11-30",
+    "used_by": [
+      "sapolis.mission.matematica.003",
+      "sapolis.mission.fisica.016"
+    ],
+    "verification": "pagina_acessada_e_fato_conferido"
+  },
+  {
+    "key": "wiki_som",
+    "title": "Velocidade do som",
+    "author": null,
+    "institution": "Wikipédia (fonte secundária)",
+    "url": "https://pt.wikipedia.org/wiki/Velocidade_do_som",
+    "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+    "commercial_use": "permitido",
+    "attribution_required": true,
+    "adaptation_allowed": "sim",
+    "use": "verificação de fato: cerca de 343 m/s no ar a 20 °C",
+    "consulted_at": "2026-11-30",
+    "used_by": [
+      "sapolis.mission.fisica.020"
+    ],
+    "verification": "pagina_acessada_e_fato_conferido"
+  },
+  {
+    "key": "aneel_bandeiras",
+    "title": "Bandeiras Tarifárias",
+    "author": null,
+    "institution": "ANEEL",
+    "url": "https://www.gov.br/aneel/pt-br/assuntos/tarifas/bandeiras-tarifarias",
+    "license": "Não informada na página consultada",
+    "commercial_use": "a_verificar",
+    "attribution_required": true,
+    "adaptation_allowed": "a_verificar",
+    "use": "verificação de fato: o sistema sinaliza ao consumidor o custo real da geração de energia",
+    "consulted_at": "2026-11-30",
+    "used_by": [
+      "sapolis.mission.matematica.012"
+    ],
+    "verification": "pagina_acessada_e_fato_conferido"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-11-30",
+  "lots": [
+    "lote-1"
+  ],
+  "mission_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "counts": {
+    "missions": 20,
+    "flashcards": 100,
+    "mini_games": 40,
+    "application_challenges": 20,
+    "review_plans": 20,
+    "mini_games_by_mechanic": {
+      "conecte_as_ideias": 7,
+      "desafio_relampago": 9,
+      "investigacao_enem": 8,
+      "laboratorio_de_decisoes": 7,
+      "linha_do_tempo_viva": 2,
+      "missao_cooperativa": 0,
+      "monte_o_conhecimento": 7,
+      "quebra_cabeca_historico": 0
+    }
+  },
+  "automated_checks_passed": [
+    "JSON válido (gravado e relido; sem NaN/Infinity; sem comentários)",
+    "IDs únicos em todo o banco",
+    "Campos obrigatórios presentes em missões, flashcards, minijogos, desafios e planos",
+    "Missões, flashcards e minijogos válidos contra schema/*.schema.json (validador próprio, subconjunto do JSON Schema)",
+    "Referências íntegras: etapas → atividades; missão → flashcards, minijogos, desafio e plano; progressão → lista canônica das 100 missões",
+    "Mecânica compatível com os dados (pares, eventos ordenáveis sem empate, lacunas, 1 conclusão correta, 4 alternativas distintas, opção adequada)",
+    "Ordem correta da linha do tempo e peças do monte derivadas dos próprios dados (fonte única)",
+    "50 respostas numéricas recalculadas automaticamente e iguais ao gabarito",
+    "5 flashcards por missão, com pelo menos 3 tipos de raciocínio",
+    "Pelo menos 2 minijogos de mecânicas diferentes por missão",
+    "Instruções de minijogo com até 14 palavras",
+    "Duração entre 15 e 35 minutos",
+    "Títulos e disciplinas iguais à lista original",
+    "Fontes citadas pertencem ao registro de fontes conferidas"
+  ],
+  "not_verified": [
+    "Revisão pedagógica humana (todas as missões: pendente)",
+    "Revisão de originalidade e de direitos por pessoa (pendente)",
+    "Fatos conferidos em Wikipédia são fonte secundária: confirmar em fonte institucional",
+    "Códigos oficiais de competência e habilidade do INEP (pendente)",
+    "Mecânicas laboratorio_de_decisoes e desafio_relampago não têm componente no Lab: dependem de implementação ou adaptação"
+  ],
+  "status_publicacao": "rascunho"
+}

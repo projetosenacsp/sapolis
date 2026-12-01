@@ -43,6 +43,20 @@ Navegador sem `linear()`: as curvas caem para `cubic-bezier` equivalentes.
 | Balões da Lumiri (`.obb`, `.vbub`) | Crescem a partir da ponta (92% → 100%) em 300 ms |
 | Avisos e folhas | Entram com mola em 320 ms |
 
+## Transições de tela (Etapa B)
+
+| Situação | Movimento |
+|---|---|
+| Tocar num **cartão** que abre tela interna (Biblioteca, Explorar, Desafios, Lab) | A nova tela se revela por um recorte que parte do retângulo e do raio do cartão tocado (380 ms, `--spring-soft`). O conteúdo aparece em seguida (240 ms, com atraso de 120 ms e pequeno escalonamento). |
+| Trocar de aba | Desliza 18 px no sentido da navegação: aba à direita vem da direita, aba à esquerda vem da esquerda (280 ms) |
+| Voltar de uma tela interna | Desliza da esquerda |
+| Preferências (`#ob`) e tutorial (`#gt`) | Entram suavemente, em vez de surgir de uma vez |
+
+Regras:
+- Só cartões com pelo menos 120×60 px disparam a expansão. Botões pequenos e passos internos (lição, jogo) não disparam.
+- Nada usa a API View Transitions, então funciona em qualquer navegador moderno.
+- A rolagem continua nativa; a troca de aba volta ao topo sem animação de rolagem.
+
 ## Testes (roteiro do Lab)
 - **Testado:**
   - curvas `linear()` ativas;

@@ -50,6 +50,14 @@
 .lx-prog>i{transition:width 420ms var(--spring)}
 .lc-bar>i{transition:width 480ms var(--spring-soft)}
 
+/* 8. Primeiro acesso: preferências e tutorial entram suavemente (antes surgiam de uma vez) */
+@keyframes mLayerIn{from{opacity:0;translate:0 14px}}
+@keyframes mFadeIn{from{opacity:0}}
+#ob:not([hidden]){animation:mLayerIn var(--t-card) var(--spring-soft)}
+#gt:not([hidden]){animation:mFadeIn 220ms ease}
+.rm #ob,.rm #gt{animation:none}
+@media (prefers-reduced-motion:reduce){#ob,#gt{animation:none}}
+
 /* movimento reduzido: sem molas, sem entradas */
 @media (prefers-reduced-motion:reduce){.obb,.vbub{animation:none}#isl,#nind,#nav,.nb,.nb svg,.pane{transition:none}}
 .rm .obb,.rm .vbub{animation:none}

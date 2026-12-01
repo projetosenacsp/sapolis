@@ -35,5 +35,30 @@ document.addEventListener('keydown',e=>{if(calm()||(e.key!=='Enter'&&e.key!==' '
 const nav=document.getElementById('nav');
 if(nav&&window.MutationObserver)new MutationObserver(ms=>{if(calm())return;ms.forEach(m=>{const b=m.target;if(m.attributeName=='aria-current'&&b.getAttribute('aria-current')=='page'){const svg=b.querySelector('svg');if(svg)svg.animate([{scale:.82},{scale:1}],{duration:380,easing:TAPE})}})}).observe(nav,{subtree:true,attributes:true,attributeFilter:['aria-current']});
 
-window.SapMotion={amount,SPRING,TAP:TAPE};
+/* =========================================================
+   Etapa B · transições de tela
+   1) cartão que abre uma tela interna "cresce" até ela (recorte que se expande a partir do cartão);
+   2) abas deslizam no sentido da navegação; voltar de uma tela interna desliza da esquerda.
+   Só recorte (clip-path), translate e opacidade. Desligado com movimento reduzido.
+   ========================================================= */
+const SOFT=(css.getPropertyValue('--spring-soft')||'').trim()||'cubic-bezier(.22,1,.36,1)';
+const CARD_A=new Set(['route','les','game','lxopen','rg','path','lab','lsedit']);
+let lastCard=null;
+/* fase de captura: mede o cartão ANTES de a ação trocar a tela */
+document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('[data-a]');if(!el||!CARD_A.has(el.dataset.a))return;
+ const r=el.getBoundingClientRect();if(r.width<120||r.height<60){lastCard=null;return}// botões pequenos não "crescem"
+ lastCard={r,rad:parseFloat(getComputedStyle(el).borderTopLeftRadius)||20,t:performance.now()}},true);
+function expand(el,c){const b=el.getBoundingClientRect();if(!b.width)return;el.style.animation='none';
+ const t=Math.max(0,c.r.top-b.top),l=Math.max(0,c.r.left-b.left),r=Math.max(0,b.right-c.r.right),bo=Math.max(0,b.bottom-c.r.bottom);
+ el.animate([{clipPath:`inset(${t}px ${r}px ${bo}px ${l}px round ${c.rad}px)`},{clipPath:'inset(0px 0px 0px 0px round 0px)'}],{duration:380,easing:SOFT});
+ [...el.children].forEach((ch,i)=>ch.animate([{opacity:0,translate:'0 6px'},{opacity:1,translate:'0 0'}],{duration:240,delay:120+Math.min(i,6)*25,easing:'ease-out',fill:'backwards'}))}
+function slide(el,dir){el.style.animation='none';el.animate([{opacity:0,translate:`${dir*18}px 0`},{opacity:1,translate:'0 0'}],{duration:280,easing:SOFT})}
+if(typeof show==='function'){const _show=show;
+ show=function(k){const from=typeof view!=='undefined'?view:null;_show(k);const c=lastCard;lastCard=null;if(calm())return;
+  const el=document.getElementById('v-'+k);if(!el)return;const deep=k==='in'||k==='les';
+  if(deep&&c&&performance.now()-c.t<700){expand(el,c);return}
+  if(typeof NI==='undefined'||NI[k]===undefined||from===k)return;
+  if(NI[from]!==undefined)slide(el,NI[k]>NI[from]?1:-1);else if(from==='in'||from==='les')slide(el,-1)}}
+
+window.SapMotion={amount,SPRING,TAP:TAPE,SOFT};
 })();

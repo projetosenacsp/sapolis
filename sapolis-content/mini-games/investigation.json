@@ -1,0 +1,606 @@
+[
+  {
+    "mechanic": "investigacao_enem",
+    "title": "Qual trecho foi mais rápido?",
+    "objective": "Comparar velocidades médias a partir de dados de distância e tempo.",
+    "instructions": "Analise a tabela e escolha a conclusão correta.",
+    "data": {
+      "context": "Dados da viagem de Lia.",
+      "dataset": {
+        "data_type": "hipotetico",
+        "columns": [
+          "Trecho",
+          "Distância (km)",
+          "Tempo (min)"
+        ],
+        "rows": [
+          [
+            "Ônibus",
+            6,
+            18
+          ],
+          [
+            "Metrô",
+            9,
+            15
+          ]
+        ]
+      },
+      "question": "Qual trecho teve maior velocidade média?",
+      "options": [
+        {
+          "text": "O metrô, com 36 km/h.",
+          "correct": true,
+          "justification": "9 km ÷ 0,25 h = 36 km/h."
+        },
+        {
+          "text": "O ônibus, porque durou mais tempo.",
+          "correct": false,
+          "justification": "Durar mais não significa ser mais rápido."
+        },
+        {
+          "text": "Os dois tiveram a mesma velocidade.",
+          "correct": false,
+          "justification": "Ônibus: 6 ÷ 0,3 = 20 km/h; metrô: 36 km/h."
+        }
+      ],
+      "evidences": [
+        {
+          "text": "O metrô percorreu mais distância em menos tempo.",
+          "supports": true,
+          "why": "Mais km por minuto."
+        },
+        {
+          "text": "O ônibus fez 6 km em 18 min, o equivalente a 20 km/h.",
+          "supports": true,
+          "why": "Permite comparar com 36 km/h."
+        },
+        {
+          "text": "O metrô começou às 8h15.",
+          "supports": false,
+          "why": "O horário de início não indica a velocidade."
+        }
+      ]
+    },
+    "feedback_correct": "Isso: velocidade média compara distância e tempo juntos.",
+    "feedback_incorrect": "Calcule distância ÷ tempo (em horas) de cada trecho.",
+    "completion_criteria": "Conclusão correta com pelo menos uma evidência válida.",
+    "points": 20,
+    "id": "sapolis.game.matematica.003.02",
+    "mission_id": "sapolis.mission.matematica.003",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "investigacao_enem",
+    "title": "Onde reforçar a campanha?",
+    "objective": "Interpretar um gráfico de cobertura e identificar a prioridade.",
+    "instructions": "Leia o gráfico e escolha a conclusão correta.",
+    "data": {
+      "context": "Meta do município: 90% de cobertura em cada bairro.",
+      "dataset": {
+        "data_type": "hipotetico",
+        "chart": "barras",
+        "unit": "% de cobertura",
+        "series": [
+          [
+            "Bairro A",
+            92
+          ],
+          [
+            "Bairro B",
+            78
+          ],
+          [
+            "Bairro C",
+            85
+          ],
+          [
+            "Bairro D",
+            70
+          ]
+        ]
+      },
+      "question": "Qual bairro está mais distante da meta de 90%?",
+      "options": [
+        {
+          "text": "O bairro D, a 20 pontos percentuais da meta.",
+          "correct": true,
+          "justification": "90 − 70 = 20 p.p., a maior distância."
+        },
+        {
+          "text": "O bairro A, porque tem a maior cobertura.",
+          "correct": false,
+          "justification": "O bairro A já superou a meta."
+        },
+        {
+          "text": "O bairro C, porque ficou no meio.",
+          "correct": false,
+          "justification": "C está a 5 p.p. da meta, menos que B e D."
+        }
+      ],
+      "evidences": [
+        {
+          "text": "O bairro D tem a menor cobertura (70%).",
+          "supports": true,
+          "why": "É o mais distante de 90%."
+        },
+        {
+          "text": "O bairro B também está abaixo da meta (78%).",
+          "supports": true,
+          "why": "Mostra que D não é o único a precisar de reforço."
+        },
+        {
+          "text": "O bairro A tem 92%.",
+          "supports": false,
+          "why": "Não indica prioridade: está acima da meta."
+        }
+      ]
+    },
+    "feedback_correct": "Isso: a prioridade é onde a distância até a meta é maior.",
+    "feedback_incorrect": "Calcule a diferença entre a meta e cada bairro.",
+    "completion_criteria": "Conclusão correta com uma evidência válida.",
+    "points": 20,
+    "id": "sapolis.game.matematica.006.01",
+    "mission_id": "sapolis.mission.matematica.006",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "investigacao_enem",
+    "title": "Mesma média, turmas diferentes",
+    "objective": "Comparar média e mediana para interpretar resultados.",
+    "instructions": "Compare as duas turmas e escolha a conclusão.",
+    "data": {
+      "context": "Notas de uma prova em duas turmas de 7 estudantes.",
+      "dataset": {
+        "data_type": "hipotetico",
+        "columns": [
+          "Turma",
+          "Notas"
+        ],
+        "rows": [
+          [
+            "A",
+            "5, 5, 6, 6, 6, 7, 10"
+          ],
+          [
+            "B",
+            "2, 6, 7, 7, 7, 8, 8"
+          ]
+        ],
+        "summary": {
+          "A": {
+            "media": 6.43,
+            "mediana": 6
+          },
+          "B": {
+            "media": 6.43,
+            "mediana": 7
+          }
+        }
+      },
+      "question": "As duas turmas têm média ≈ 6,43. O que os dados mostram?",
+      "options": [
+        {
+          "text": "Na turma B, a maioria foi melhor; uma nota muito baixa puxou a média para baixo.",
+          "correct": true,
+          "justification": "A mediana de B (7) é maior que a de A (6); a nota 2 é um valor atípico."
+        },
+        {
+          "text": "As turmas tiveram exatamente o mesmo desempenho.",
+          "correct": false,
+          "justification": "A mesma média esconde distribuições diferentes."
+        },
+        {
+          "text": "A turma A foi melhor porque tem a maior nota (10).",
+          "correct": false,
+          "justification": "Uma nota isolada não representa a turma."
+        }
+      ],
+      "evidences": [
+        {
+          "text": "A mediana da turma B é 7; a da turma A é 6.",
+          "supports": true,
+          "why": "O aluno central de B foi melhor."
+        },
+        {
+          "text": "A turma B tem uma nota 2, muito abaixo das outras.",
+          "supports": true,
+          "why": "Explica por que a média de B caiu."
+        },
+        {
+          "text": "A turma A tem uma nota 10.",
+          "supports": false,
+          "why": "Um valor isolado não descreve a turma."
+        }
+      ]
+    },
+    "feedback_correct": "Isso: a mediana revelou o que a média escondia.",
+    "feedback_incorrect": "Calcule a mediana de cada turma e compare.",
+    "completion_criteria": "Conclusão correta com uma evidência válida.",
+    "points": 20,
+    "id": "sapolis.game.matematica.009.01",
+    "mission_id": "sapolis.mission.matematica.009",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "investigacao_enem",
+    "title": "Quem pesa na conta?",
+    "objective": "Interpretar dados de consumo para priorizar a economia.",
+    "instructions": "Analise o consumo e escolha a melhor prioridade.",
+    "data": {
+      "context": "Consumo mensal estimado por aparelho numa casa.",
+      "dataset": {
+        "data_type": "hipotetico",
+        "chart": "barras",
+        "unit": "kWh por mês",
+        "series": [
+          [
+            "Chuveiro",
+            45
+          ],
+          [
+            "Geladeira",
+            30
+          ],
+          [
+            "TV",
+            12
+          ],
+          [
+            "Lâmpadas LED",
+            6
+          ],
+          [
+            "Carregadores",
+            1
+          ]
+        ]
+      },
+      "question": "Onde uma mudança de hábito tende a economizar mais energia?",
+      "options": [
+        {
+          "text": "Reduzir o tempo de banho, já que o chuveiro é o maior consumo.",
+          "correct": true,
+          "justification": "45 kWh é o maior valor; cortar 1/3 do tempo economiza 15 kWh."
+        },
+        {
+          "text": "Tirar os carregadores da tomada.",
+          "correct": false,
+          "justification": "Consomem só 1 kWh; ajuda pouco."
+        },
+        {
+          "text": "Desligar a geladeira à noite.",
+          "correct": false,
+          "justification": "Prejudica a conservação dos alimentos e não é recomendável."
+        }
+      ],
+      "evidences": [
+        {
+          "text": "O chuveiro consome 45 kWh, quase metade do total.",
+          "supports": true,
+          "why": "Maior potencial de economia."
+        },
+        {
+          "text": "As lâmpadas LED consomem só 6 kWh.",
+          "supports": true,
+          "why": "Mostra que trocar lâmpadas já foi feito e rende pouco agora."
+        },
+        {
+          "text": "A TV aparece no meio do gráfico.",
+          "supports": false,
+          "why": "A posição não indica prioridade de economia."
+        }
+      ]
+    },
+    "feedback_correct": "Boa! Priorizar o maior consumo dá mais resultado.",
+    "feedback_incorrect": "Compare os valores de cada barra.",
+    "completion_criteria": "Conclusão correta com uma evidência válida.",
+    "points": 20,
+    "id": "sapolis.game.matematica.012.02",
+    "mission_id": "sapolis.mission.matematica.012",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "investigacao_enem",
+    "title": "Qual canteiro guarda mais área?",
+    "objective": "Comparar áreas de formas com o mesmo perímetro.",
+    "instructions": "Compare as áreas e escolha a conclusão.",
+    "data": {
+      "context": "Três projetos de canteiro, todos cercados com 60 m de tela.",
+      "dataset": {
+        "data_type": "hipotetico",
+        "columns": [
+          "Forma",
+          "Medidas",
+          "Área aproximada (m²)"
+        ],
+        "rows": [
+          [
+            "Retângulo",
+            "20 m × 10 m",
+            200
+          ],
+          [
+            "Quadrado",
+            "15 m × 15 m",
+            225
+          ],
+          [
+            "Círculo",
+            "raio ≈ 9,55 m",
+            286
+          ]
+        ]
+      },
+      "question": "Com os mesmos 60 m de cerca, qual forma cerca a maior área?",
+      "options": [
+        {
+          "text": "O círculo, com cerca de 286 m².",
+          "correct": true,
+          "justification": "Entre as formas com o mesmo perímetro, o círculo envolve a maior área."
+        },
+        {
+          "text": "Todas cercam a mesma área, pois a cerca é igual.",
+          "correct": false,
+          "justification": "As áreas calculadas são 200, 225 e cerca de 286 m²."
+        },
+        {
+          "text": "O retângulo, porque é mais comprido.",
+          "correct": false,
+          "justification": "É o que tem a menor área das três."
+        }
+      ],
+      "evidences": [
+        {
+          "text": "O quadrado (225 m²) supera o retângulo (200 m²).",
+          "supports": true,
+          "why": "Formas mais regulares guardam mais área."
+        },
+        {
+          "text": "O círculo chega a cerca de 286 m².",
+          "supports": true,
+          "why": "Maior área com o mesmo perímetro."
+        },
+        {
+          "text": "O retângulo tem 20 m de comprimento.",
+          "supports": false,
+          "why": "Comprimento isolado não indica área."
+        }
+      ]
+    },
+    "feedback_correct": "Isso! A forma muda a área, mesmo com a mesma cerca.",
+    "feedback_incorrect": "Compare os valores da coluna de área.",
+    "completion_criteria": "Conclusão correta com uma evidência válida.",
+    "points": 20,
+    "id": "sapolis.game.matematica.013.02",
+    "mission_id": "sapolis.mission.matematica.013",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "investigacao_enem",
+    "title": "Qual cereal tem mais açúcar?",
+    "objective": "Comparar rótulos com porções diferentes.",
+    "instructions": "Compare os dois rótulos e escolha a conclusão.",
+    "data": {
+      "context": "Tabelas nutricionais de dois cereais.",
+      "dataset": {
+        "data_type": "hipotetico",
+        "columns": [
+          "Cereal",
+          "Porção (g)",
+          "Açúcar na porção (g)"
+        ],
+        "rows": [
+          [
+            "Cereal A",
+            25,
+            5
+          ],
+          [
+            "Cereal B",
+            40,
+            6
+          ]
+        ]
+      },
+      "question": "Qual cereal tem mais açúcar a cada 100 g?",
+      "options": [
+        {
+          "text": "O cereal A: 20 g por 100 g, contra 15 g do B.",
+          "correct": true,
+          "justification": "5 ÷ 25 × 100 = 20; 6 ÷ 40 × 100 = 15."
+        },
+        {
+          "text": "O cereal B, porque tem 6 g por porção.",
+          "correct": false,
+          "justification": "A porção de B é maior; por 100 g, ele tem menos."
+        },
+        {
+          "text": "Os dois têm a mesma quantidade.",
+          "correct": false,
+          "justification": "Na mesma base, os valores são 20 g e 15 g."
+        }
+      ],
+      "evidences": [
+        {
+          "text": "A porção do cereal B é maior (40 g).",
+          "supports": true,
+          "why": "Explica por que B parece ter mais açúcar."
+        },
+        {
+          "text": "Por 100 g: A tem 20 g; B tem 15 g.",
+          "supports": true,
+          "why": "Comparação na mesma base."
+        },
+        {
+          "text": "O cereal A tem embalagem menor.",
+          "supports": false,
+          "why": "O tamanho da embalagem não está nos dados."
+        }
+      ]
+    },
+    "feedback_correct": "Isso: mesma base, comparação justa.",
+    "feedback_incorrect": "Calcule o açúcar em 100 g de cada cereal.",
+    "completion_criteria": "Conclusão correta com uma evidência válida.",
+    "points": 20,
+    "id": "sapolis.game.matematica.014.01",
+    "mission_id": "sapolis.mission.matematica.014",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "investigacao_enem",
+    "title": "Gráfico do movimento",
+    "objective": "Interpretar as fases de um gráfico de velocidade × tempo.",
+    "instructions": "Leia o gráfico e escolha a interpretação correta.",
+    "data": {
+      "context": "Velocidade de um trem entre duas estações.",
+      "dataset": {
+        "data_type": "hipotetico",
+        "chart": "linha",
+        "unit": "m/s",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            25,
+            20
+          ],
+          [
+            75,
+            20
+          ],
+          [
+            85,
+            0
+          ]
+        ],
+        "x_label": "tempo (s)",
+        "y_label": "velocidade (m/s)"
+      },
+      "question": "O que acontece entre 25 s e 75 s?",
+      "options": [
+        {
+          "text": "O trem anda a 20 m/s constantes, com aceleração zero.",
+          "correct": true,
+          "justification": "A velocidade não muda nesse intervalo."
+        },
+        {
+          "text": "O trem está parado.",
+          "correct": false,
+          "justification": "Parado seria velocidade zero; ali ela é 20 m/s."
+        },
+        {
+          "text": "O trem acelera cada vez mais.",
+          "correct": false,
+          "justification": "O gráfico é horizontal: não há variação de velocidade."
+        }
+      ],
+      "evidences": [
+        {
+          "text": "A linha é horizontal entre 25 s e 75 s.",
+          "supports": true,
+          "why": "Velocidade constante."
+        },
+        {
+          "text": "Entre 75 s e 85 s a velocidade cai a zero.",
+          "supports": true,
+          "why": "Mostra a frenagem logo depois."
+        },
+        {
+          "text": "O gráfico começa em 0 s.",
+          "supports": false,
+          "why": "O início não explica o trecho central."
+        }
+      ]
+    },
+    "feedback_correct": "Isso! Gráfico horizontal em v × t significa aceleração zero.",
+    "feedback_incorrect": "Observe se a velocidade muda nesse trecho.",
+    "completion_criteria": "Interpretação correta com uma evidência válida.",
+    "points": 20,
+    "id": "sapolis.game.fisica.016.01",
+    "mission_id": "sapolis.mission.fisica.016",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "investigacao_enem",
+    "title": "Qual elevador é mais potente?",
+    "objective": "Comparar energia e potência de dois elevadores.",
+    "instructions": "Compare os dois elevadores e conclua.",
+    "data": {
+      "context": "Dois elevadores de um prédio (g = 10 m/s²).",
+      "dataset": {
+        "data_type": "hipotetico",
+        "columns": [
+          "Elevador",
+          "Massa (kg)",
+          "Altura (m)",
+          "Tempo (s)",
+          "Energia (J)",
+          "Potência (W)"
+        ],
+        "rows": [
+          [
+            "A",
+            500,
+            20,
+            25,
+            100000,
+            4000
+          ],
+          [
+            "B",
+            400,
+            30,
+            30,
+            120000,
+            4000
+          ]
+        ]
+      },
+      "question": "O que a tabela mostra?",
+      "options": [
+        {
+          "text": "B transfere mais energia, mas os dois têm a mesma potência.",
+          "correct": true,
+          "justification": "B: 120 000 J; A: 100 000 J. Ambos: 4 000 W."
+        },
+        {
+          "text": "A é mais potente porque leva mais massa.",
+          "correct": false,
+          "justification": "A potência dos dois é 4 000 W."
+        },
+        {
+          "text": "B gasta menos energia porque leva menos massa.",
+          "correct": false,
+          "justification": "B sobe mais alto e transfere mais energia."
+        }
+      ],
+      "evidences": [
+        {
+          "text": "Energia de B: 400 × 10 × 30 = 120 000 J.",
+          "supports": true,
+          "why": "Maior que os 100 000 J de A."
+        },
+        {
+          "text": "As duas potências valem 4 000 W.",
+          "supports": true,
+          "why": "Energia ÷ tempo é igual nos dois."
+        },
+        {
+          "text": "A leva 100 kg a mais.",
+          "supports": false,
+          "why": "Massa sozinha não define energia nem potência."
+        }
+      ]
+    },
+    "feedback_correct": "Ótimo! Energia e potência são grandezas diferentes.",
+    "feedback_incorrect": "Calcule E = m × g × h e P = E ÷ t de cada um.",
+    "completion_criteria": "Conclusão correta com uma evidência válida.",
+    "points": 20,
+    "id": "sapolis.game.fisica.018.02",
+    "mission_id": "sapolis.mission.fisica.018",
+    "review_status": "pendente"
+  }
+]

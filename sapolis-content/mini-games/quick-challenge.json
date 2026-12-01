@@ -1,0 +1,599 @@
+[
+  {
+    "mechanic": "desafio_relampago",
+    "title": "Resolva com escala",
+    "objective": "Calcular medidas reais e do desenho numa planta didática.",
+    "instructions": "Use a escala indicada em cada questão.",
+    "data": {
+      "context": "Planta didática de um apartamento (medidas hipotéticas).",
+      "data_type": "hipotetico",
+      "questions": [
+        {
+          "question": "Na escala 1:100, um corredor mede 4 cm na planta. Qual a medida real?",
+          "options": [
+            "4 m",
+            "40 m",
+            "0,4 m",
+            "400 m"
+          ],
+          "answer": 0,
+          "explanation": "4 cm × 100 = 400 cm = 4 m.",
+          "hint": "Multiplique e depois converta cm para m.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Na escala 1:100, uma sala tem 5 m de largura. Quanto ela mede na planta?",
+          "options": [
+            "5 cm",
+            "50 cm",
+            "0,5 cm",
+            "500 cm"
+          ],
+          "answer": 0,
+          "explanation": "5 m = 500 cm; 500 ÷ 100 = 5 cm.",
+          "hint": "Converta para cm antes de dividir.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Na escala 1:200, uma rampa mede 3 cm no desenho. Qual o comprimento real?",
+          "options": [
+            "6 m",
+            "60 m",
+            "1,5 m",
+            "0,6 m"
+          ],
+          "answer": 0,
+          "explanation": "3 × 200 = 600 cm = 6 m.",
+          "hint": "Cada cm vale 2 m nessa escala.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Na escala 1:100, um quarto aparece como retângulo de 3 cm × 4 cm. Qual a área real?",
+          "options": [
+            "12 m²",
+            "120 m²",
+            "1,2 m²",
+            "7 m²"
+          ],
+          "answer": 0,
+          "explanation": "Medidas reais: 3 m × 4 m = 12 m².",
+          "hint": "Converta cada lado antes de multiplicar.",
+          "math_check": "recalculado_automaticamente"
+        }
+      ]
+    },
+    "feedback_correct": "Ótimo cálculo com escala!",
+    "feedback_incorrect": "Revise a unidade: a escala compara medidas na mesma unidade.",
+    "completion_criteria": "Pelo menos 3 de 4 questões corretas.",
+    "points": 20,
+    "id": "sapolis.game.matematica.001.02",
+    "mission_id": "sapolis.mission.matematica.001",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "desafio_relampago",
+    "title": "Contas da economia",
+    "objective": "Calcular consumos e reduções com dados domésticos.",
+    "instructions": "Resolva rápido, mas confira as unidades.",
+    "data": {
+      "context": "Dados hipotéticos de uma casa.",
+      "data_type": "hipotetico",
+      "questions": [
+        {
+          "question": "Uma casa gastou 18 m³ no mês. Quantos litros são?",
+          "options": [
+            "18 000 L",
+            "1 800 L",
+            "180 L",
+            "180 000 L"
+          ],
+          "answer": 0,
+          "explanation": "18 × 1 000 = 18 000 L.",
+          "hint": "1 m³ = 1 000 L.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Encurtar o banho de 15 para 10 minutos, com 8 L/min, economiza quantos litros por banho?",
+          "options": [
+            "40 L",
+            "80 L",
+            "120 L",
+            "5 L"
+          ],
+          "answer": 0,
+          "explanation": "5 min × 8 L/min = 40 L.",
+          "hint": "Calcule só os minutos economizados.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Uma família de 5 pessoas usa 650 L por dia. Qual o consumo per capita?",
+          "options": [
+            "130 L",
+            "650 L",
+            "65 L",
+            "3 250 L"
+          ],
+          "answer": 0,
+          "explanation": "650 ÷ 5 = 130 L por pessoa.",
+          "hint": "Divida pelo número de pessoas.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Reduzir 10% de um consumo de 200 L leva a quanto?",
+          "options": [
+            "180 L",
+            "190 L",
+            "20 L",
+            "210 L"
+          ],
+          "answer": 0,
+          "explanation": "200 × 0,9 = 180 L.",
+          "hint": "Restam 90% do consumo.",
+          "math_check": "recalculado_automaticamente"
+        }
+      ]
+    },
+    "feedback_correct": "Contas certas: você mediu a economia de verdade.",
+    "feedback_incorrect": "Confira a unidade e sobre qual total incide a porcentagem.",
+    "completion_criteria": "Pelo menos 3 de 4 questões corretas.",
+    "points": 20,
+    "id": "sapolis.game.matematica.004.01",
+    "mission_id": "sapolis.mission.matematica.004",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "desafio_relampago",
+    "title": "Distâncias no mapa",
+    "objective": "Calcular distâncias reais com escalas diferentes.",
+    "instructions": "Calcule a distância real em cada caso.",
+    "data": {
+      "context": "Mapas hipotéticos de bairros.",
+      "data_type": "hipotetico",
+      "questions": [
+        {
+          "question": "Escala 1:10 000; distância no mapa de 6 cm. Distância real?",
+          "options": [
+            "600 m",
+            "60 m",
+            "6 km",
+            "6 000 m"
+          ],
+          "answer": 0,
+          "explanation": "6 × 100 m = 600 m.",
+          "hint": "1 cm vale 100 m.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Escala 1:50 000; 4 cm no mapa. Distância real?",
+          "options": [
+            "2 km",
+            "200 m",
+            "20 km",
+            "0,2 km"
+          ],
+          "answer": 0,
+          "explanation": "4 × 500 m = 2 000 m = 2 km.",
+          "hint": "1 cm vale 500 m.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Dois pontos estão a 3 km. Num mapa 1:100 000, qual a distância no papel?",
+          "options": [
+            "3 cm",
+            "30 cm",
+            "0,3 cm",
+            "300 cm"
+          ],
+          "answer": 0,
+          "explanation": "3 km = 300 000 cm; 300 000 ÷ 100 000 = 3 cm.",
+          "hint": "Converta km para cm.",
+          "math_check": "recalculado_automaticamente"
+        }
+      ]
+    },
+    "feedback_correct": "Escala dominada!",
+    "feedback_incorrect": "Descubra primeiro quanto vale 1 cm do mapa.",
+    "completion_criteria": "Pelo menos 2 de 3 questões corretas.",
+    "points": 20,
+    "id": "sapolis.game.matematica.007.01",
+    "mission_id": "sapolis.mission.matematica.007",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "desafio_relampago",
+    "title": "Chance na mesa",
+    "objective": "Calcular probabilidades e contagens rapidamente.",
+    "instructions": "Calcule a probabilidade ou o número de casos.",
+    "data": {
+      "context": "Situações hipotéticas de jogos.",
+      "data_type": "hipotetico",
+      "questions": [
+        {
+          "question": "Uma urna tem 3 bolas vermelhas e 7 azuis. Probabilidade de tirar vermelha?",
+          "options": [
+            "30%",
+            "3%",
+            "70%",
+            "37%"
+          ],
+          "answer": 0,
+          "explanation": "3 ÷ 10 = 0,3 = 30%.",
+          "hint": "Favoráveis ÷ total.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "3 camisetas e 4 bermudas: quantas combinações de roupa?",
+          "options": [
+            "12",
+            "7",
+            "34",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "3 × 4 = 12.",
+          "hint": "Para cada camiseta, há 4 bermudas.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Probabilidade de soma 12 com dois dados?",
+          "options": [
+            "1/36",
+            "1/12",
+            "1/6",
+            "2/36"
+          ],
+          "answer": 0,
+          "explanation": "Só o par (6,6) dá 12: 1 caso em 36.",
+          "hint": "Quantos pares somam 12?"
+        },
+        {
+          "question": "Senhas de 2 algarismos (0 a 9), podendo repetir: quantas existem?",
+          "options": [
+            "100",
+            "90",
+            "20",
+            "19"
+          ],
+          "answer": 0,
+          "explanation": "10 × 10 = 100.",
+          "hint": "10 opções em cada posição.",
+          "math_check": "recalculado_automaticamente"
+        }
+      ]
+    },
+    "feedback_correct": "Probabilidade afiada!",
+    "feedback_incorrect": "Liste os casos possíveis antes de dividir.",
+    "completion_criteria": "Pelo menos 3 de 4 questões corretas.",
+    "points": 20,
+    "id": "sapolis.game.matematica.008.01",
+    "mission_id": "sapolis.mission.matematica.008",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "desafio_relampago",
+    "title": "Lendo o salto",
+    "objective": "Calcular vértice, raízes e valores da função quadrática.",
+    "instructions": "Use h(t) = −5t² + 4t em cada questão.",
+    "data": {
+      "context": "Modelo didático hipotético.",
+      "data_type": "hipotetico",
+      "questions": [
+        {
+          "question": "Em que instante o salto atinge a altura máxima?",
+          "options": [
+            "0,4 s",
+            "0,8 s",
+            "4 s",
+            "0,2 s"
+          ],
+          "answer": 0,
+          "explanation": "t = −b ÷ (2a) = −4 ÷ (−10) = 0,4 s.",
+          "hint": "Use a fórmula do vértice.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Qual é a altura máxima?",
+          "options": [
+            "0,8 m",
+            "4 m",
+            "1,6 m",
+            "0,4 m"
+          ],
+          "answer": 0,
+          "explanation": "h(0,4) = −5(0,16) + 4(0,4) = −0,8 + 1,6 = 0,8 m.",
+          "hint": "Substitua t = 0,4.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Quanto tempo a bicicleta fica no ar?",
+          "options": [
+            "0,8 s",
+            "0,4 s",
+            "1,2 s",
+            "4 s"
+          ],
+          "answer": 0,
+          "explanation": "As raízes são 0 e 0,8 s.",
+          "hint": "Resolva h(t) = 0.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Qual a altura em t = 0,2 s?",
+          "options": [
+            "0,6 m",
+            "0,8 m",
+            "0,2 m",
+            "1 m"
+          ],
+          "answer": 0,
+          "explanation": "−5(0,04) + 0,8 = −0,2 + 0,8 = 0,6 m.",
+          "hint": "Calcule t² primeiro.",
+          "math_check": "recalculado_automaticamente"
+        }
+      ]
+    },
+    "feedback_correct": "Você leu o salto como um matemático!",
+    "feedback_incorrect": "Confira o sinal de a e use −b ÷ (2a).",
+    "completion_criteria": "Pelo menos 3 de 4 questões corretas.",
+    "points": 25,
+    "id": "sapolis.game.matematica.011.01",
+    "mission_id": "sapolis.mission.matematica.011",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "desafio_relampago",
+    "title": "Medidas do parque",
+    "objective": "Calcular áreas, perímetros e conversões.",
+    "instructions": "Calcule cada medida do parque.",
+    "data": {
+      "context": "Medidas hipotéticas de espaços de um parque.",
+      "data_type": "hipotetico",
+      "questions": [
+        {
+          "question": "Uma quadra mede 28 m × 15 m. Qual a área?",
+          "options": [
+            "420 m²",
+            "86 m²",
+            "43 m²",
+            "4 200 m²"
+          ],
+          "answer": 0,
+          "explanation": "28 × 15 = 420 m².",
+          "hint": "Base × altura.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "E o perímetro dessa quadra?",
+          "options": [
+            "86 m",
+            "420 m",
+            "43 m",
+            "56 m"
+          ],
+          "answer": 0,
+          "explanation": "2 × (28 + 15) = 86 m.",
+          "hint": "Some todos os lados.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Um gramado tem 3,5 hectares. Quantos m²?",
+          "options": [
+            "35 000 m²",
+            "3 500 m²",
+            "350 m²",
+            "350 000 m²"
+          ],
+          "answer": 0,
+          "explanation": "3,5 × 10 000 = 35 000 m².",
+          "hint": "1 ha = 10 000 m².",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Um lago circular tem raio de 10 m. Área aproximada (π ≈ 3,14)?",
+          "options": [
+            "314 m²",
+            "62,8 m²",
+            "31,4 m²",
+            "100 m²"
+          ],
+          "answer": 0,
+          "explanation": "3,14 × 10² = 314 m².",
+          "hint": "π × r².",
+          "math_check": "recalculado_automaticamente"
+        }
+      ]
+    },
+    "feedback_correct": "Medidas certeiras!",
+    "feedback_incorrect": "Revise: área usa multiplicação; perímetro, a soma dos lados.",
+    "completion_criteria": "Pelo menos 3 de 4 questões corretas.",
+    "points": 20,
+    "id": "sapolis.game.matematica.013.01",
+    "mission_id": "sapolis.mission.matematica.013",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "desafio_relampago",
+    "title": "Proporção no prato",
+    "objective": "Aplicar proporção a quantidades de alimentos.",
+    "instructions": "Calcule cada quantidade usando proporção.",
+    "data": {
+      "context": "Valores hipotéticos de rótulos.",
+      "data_type": "hipotetico",
+      "questions": [
+        {
+          "question": "Um iogurte de 170 g tem 17 g de açúcar. Quanto por 100 g?",
+          "options": [
+            "10 g",
+            "17 g",
+            "1,7 g",
+            "27 g"
+          ],
+          "answer": 0,
+          "explanation": "17 ÷ 170 × 100 = 10 g.",
+          "hint": "Divida e multiplique por 100.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Uma porção de 30 g de biscoito tem 140 mg de sódio. Quanto há em 90 g?",
+          "options": [
+            "420 mg",
+            "140 mg",
+            "280 mg",
+            "560 mg"
+          ],
+          "answer": 0,
+          "explanation": "90 g = 3 porções; 3 × 140 = 420 mg.",
+          "hint": "Quantas porções cabem em 90 g?",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Um suco tem 10 g de açúcar em 100 mL. Quanto há num copo de 250 mL?",
+          "options": [
+            "25 g",
+            "10 g",
+            "2,5 g",
+            "35 g"
+          ],
+          "answer": 0,
+          "explanation": "10 × 2,5 = 25 g.",
+          "hint": "250 mL são 2,5 vezes 100 mL.",
+          "math_check": "recalculado_automaticamente"
+        }
+      ]
+    },
+    "feedback_correct": "Proporções certeiras!",
+    "feedback_incorrect": "Use a mesma base (por 100 g ou por porção) antes de calcular.",
+    "completion_criteria": "Pelo menos 2 de 3 questões corretas.",
+    "points": 20,
+    "id": "sapolis.game.matematica.014.02",
+    "mission_id": "sapolis.mission.matematica.014",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "desafio_relampago",
+    "title": "Calcule a força",
+    "objective": "Aplicar F = m × a em situações do skate.",
+    "instructions": "Use F = m × a em cada questão.",
+    "data": {
+      "context": "Valores hipotéticos.",
+      "data_type": "hipotetico",
+      "questions": [
+        {
+          "question": "Massa de 60 kg e aceleração de 0,5 m/s². Força resultante?",
+          "options": [
+            "30 N",
+            "120 N",
+            "60,5 N",
+            "0,5 N"
+          ],
+          "answer": 0,
+          "explanation": "F = 60 × 0,5 = 30 N.",
+          "hint": "Multiplique massa por aceleração.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Força resultante de 40 N numa massa de 80 kg. Aceleração?",
+          "options": [
+            "0,5 m/s²",
+            "2 m/s²",
+            "120 m/s²",
+            "40 m/s²"
+          ],
+          "answer": 0,
+          "explanation": "a = 40 ÷ 80 = 0,5 m/s².",
+          "hint": "Divida força por massa.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Dobrando a força resultante sobre a mesma massa, a aceleração…",
+          "options": [
+            "dobra",
+            "cai pela metade",
+            "não muda",
+            "quadruplica"
+          ],
+          "answer": 0,
+          "explanation": "a = F ÷ m: com m fixa, a é proporcional a F.",
+          "hint": "Proporção direta."
+        }
+      ]
+    },
+    "feedback_correct": "Força calculada!",
+    "feedback_incorrect": "Use F = m × a e confira as unidades.",
+    "completion_criteria": "Pelo menos 2 de 3 questões corretas.",
+    "points": 20,
+    "id": "sapolis.game.fisica.017.02",
+    "mission_id": "sapolis.mission.fisica.017",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "desafio_relampago",
+    "title": "Ondas na estação",
+    "objective": "Aplicar v = λ × f e distância = velocidade × tempo ao som.",
+    "instructions": "Use v = 343 m/s em cada questão.",
+    "data": {
+      "context": "Situações hipotéticas numa estação.",
+      "data_type": "hipotetico",
+      "questions": [
+        {
+          "question": "Comprimento de onda de um som de 343 Hz?",
+          "options": [
+            "1 m",
+            "343 m",
+            "0,5 m",
+            "2 m"
+          ],
+          "answer": 0,
+          "explanation": "λ = 343 ÷ 343 = 1 m.",
+          "hint": "λ = v ÷ f.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Em quanto tempo o som percorre 686 m?",
+          "options": [
+            "2 s",
+            "0,5 s",
+            "686 s",
+            "1 s"
+          ],
+          "answer": 0,
+          "explanation": "t = 686 ÷ 343 = 2 s.",
+          "hint": "t = d ÷ v.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Um eco volta 1 s depois do grito. A que distância está a parede?",
+          "options": [
+            "171,5 m",
+            "343 m",
+            "686 m",
+            "34,3 m"
+          ],
+          "answer": 0,
+          "explanation": "O som vai e volta: 343 m no total, então a parede está a 171,5 m.",
+          "hint": "Divida o percurso por 2.",
+          "math_check": "recalculado_automaticamente"
+        },
+        {
+          "question": "Se a frequência dobra (mesma velocidade), o comprimento de onda…",
+          "options": [
+            "cai pela metade",
+            "dobra",
+            "não muda",
+            "quadruplica"
+          ],
+          "answer": 0,
+          "explanation": "λ = v ÷ f: dobrando f, λ cai pela metade.",
+          "hint": "Proporção inversa."
+        }
+      ]
+    },
+    "feedback_correct": "Ondas dominadas!",
+    "feedback_incorrect": "Lembre: no eco, o som vai e volta.",
+    "completion_criteria": "Pelo menos 3 de 4 questões corretas.",
+    "points": 20,
+    "id": "sapolis.game.fisica.020.01",
+    "mission_id": "sapolis.mission.fisica.020",
+    "review_status": "pendente"
+  }
+]

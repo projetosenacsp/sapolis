@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sapolis/flashcard.schema.json",
+  "title": "Flashcard SApólis",
+  "type": "object",
+  "required": ["id", "mission_id", "discipline", "theme", "front", "back", "explanation", "hint", "difficulty", "reasoning_type",
+               "verification_refs", "review_suggestion", "authorship", "review_status"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^sapolis\\.flashcard\\.[a-z]+\\.[0-9]{3}\\.[0-9]{2}$"},
+    "mission_id": {"type": "string", "pattern": "^sapolis\\.mission\\.[a-z]+\\.[0-9]{3}$"},
+    "difficulty": {"enum": ["basico", "medio", "avancado"]},
+    "reasoning_type": {"enum": ["compreensao_conceitual", "interpretacao", "aplicacao", "comparacao", "causa_e_consequencia", "identificacao_de_erros"]},
+    "verification_refs": {"type": "array", "items": {"type": "string"}},
+    "review_status": {"enum": ["pendente", "revisado"]}
+  }
+}

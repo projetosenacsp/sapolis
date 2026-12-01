@@ -1,0 +1,685 @@
+[
+  {
+    "statement": "A maquete didática do prédio (escala 1:200) tem 58 cm de altura. Qual seria a altura real do prédio representado?",
+    "data": {
+      "escala": "1:200",
+      "altura_maquete_cm": 58,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 116,
+      "unit": "m",
+      "tolerance": 0,
+      "display": "116 m"
+    },
+    "criteria": [
+      "Multiplica a altura da maquete pela escala (58 × 200).",
+      "Converte 11 600 cm para metros.",
+      "Responde com unidade: 116 m."
+    ],
+    "explanation": "58 × 200 = 11 600 cm. Como 1 m = 100 cm, a altura real é 116 m.",
+    "hints": [
+      "Primeiro ache a altura real em centímetros.",
+      "Depois divida por 100 para chegar aos metros."
+    ],
+    "common_errors": [
+      "Dividir por 200 em vez de multiplicar.",
+      "Esquecer a conversão e responder 11 600 m."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.001",
+    "mission_id": "sapolis.mission.matematica.001",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Uma mochila custa R$ 64,00 e está com 25% de desconto. Quanto você paga por ela?",
+    "data": {
+      "preco_inicial": 64.0,
+      "desconto_percentual": 25,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 48.0,
+      "unit": "R$",
+      "tolerance": 0.01,
+      "display": "R$ 48,00"
+    },
+    "criteria": [
+      "Usa o fator 0,75 ou calcula 25% e subtrai.",
+      "Chega a R$ 48,00."
+    ],
+    "explanation": "Pagar 75% do preço: 64 × 0,75 = 48. Ou: 25% de 64 = 16; 64 − 16 = 48.",
+    "hints": [
+      "25% é um quarto do valor.",
+      "Desconto: subtraia do preço inicial."
+    ],
+    "common_errors": [
+      "Responder R$ 16,00 (valor do desconto, não o preço final).",
+      "Somar o desconto ao preço."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.002",
+    "mission_id": "sapolis.mission.matematica.002",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "A viagem de Lia teve 15 km no total (incluindo caminhadas) e durou 45 minutos, contando as esperas. Qual foi a velocidade média da viagem inteira, em km/h?",
+    "data": {
+      "distancia_km": 15,
+      "tempo_min": 45,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 20,
+      "unit": "km/h",
+      "tolerance": 0,
+      "display": "20 km/h"
+    },
+    "criteria": [
+      "Converte 45 min para 0,75 h.",
+      "Divide 15 por 0,75.",
+      "Responde 20 km/h."
+    ],
+    "explanation": "45 min = 0,75 h. vm = 15 ÷ 0,75 = 20 km/h. As esperas entram no tempo total.",
+    "hints": [
+      "Converta o tempo para horas.",
+      "Use o percurso e o tempo totais."
+    ],
+    "common_errors": [
+      "Dividir 15 por 45 e responder 0,33 km/h.",
+      "Fazer a média de 20 e 36 km/h."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.003",
+    "mission_id": "sapolis.mission.matematica.003",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Uma família de 4 pessoas usa 600 L de água por dia e quer reduzir o consumo em 15%. Qual será o novo consumo diário?",
+    "data": {
+      "pessoas": 4,
+      "consumo_diario_L": 600,
+      "reducao_percentual": 15,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 510,
+      "unit": "L/dia",
+      "tolerance": 0,
+      "display": "510 L por dia"
+    },
+    "criteria": [
+      "Calcula 85% de 600 ou subtrai 15% de 600.",
+      "Responde 510 L por dia.",
+      "Bônus: indica 127,5 L por pessoa."
+    ],
+    "explanation": "600 × 0,85 = 510 L por dia. Por pessoa: 510 ÷ 4 = 127,5 L.",
+    "hints": [
+      "15% de 600 é 90.",
+      "Subtraia a redução do consumo atual."
+    ],
+    "common_errors": [
+      "Responder 90 L (só a redução).",
+      "Dividir por 4 antes e esquecer de calcular o total."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.004",
+    "mission_id": "sapolis.mission.matematica.004",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Você pega R$ 400,00 emprestados a juros simples de 3% ao mês e paga tudo depois de 4 meses. Quanto paga no total?",
+    "data": {
+      "capital": 400.0,
+      "taxa_mensal": 0.03,
+      "meses": 4,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 448.0,
+      "unit": "R$",
+      "tolerance": 0.01,
+      "display": "R$ 448,00"
+    },
+    "criteria": [
+      "Calcula J = 400 × 0,03 × 4 = 48.",
+      "Soma ao capital: M = 448.",
+      "Responde com unidade."
+    ],
+    "explanation": "J = 400 × 0,03 × 4 = R$ 48,00. Montante: 400 + 48 = R$ 448,00.",
+    "hints": [
+      "Primeiro calcule os juros de 1 mês.",
+      "Depois multiplique pelos meses e some ao capital."
+    ],
+    "common_errors": [
+      "Responder só os juros (R$ 48,00).",
+      "Usar 3 em vez de 0,03 na fórmula."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.005",
+    "mission_id": "sapolis.mission.matematica.005",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Num bairro, a população-alvo é de 12 000 crianças e 9 600 já foram vacinadas. Quantas crianças ainda precisam ser vacinadas para atingir 95% de cobertura?",
+    "data": {
+      "populacao_alvo": 12000,
+      "vacinados": 9600,
+      "meta_percentual": 95,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 1800,
+      "unit": "crianças",
+      "tolerance": 0,
+      "display": "1 800 crianças"
+    },
+    "criteria": [
+      "Calcula a meta: 95% de 12 000 = 11 400.",
+      "Subtrai os vacinados: 11 400 − 9 600.",
+      "Responde 1 800 crianças."
+    ],
+    "explanation": "Cobertura atual: 9 600 ÷ 12 000 = 80%. Meta: 11 400 crianças. Faltam 11 400 − 9 600 = 1 800.",
+    "hints": [
+      "Calcule quantas crianças correspondem a 95%.",
+      "Compare com as já vacinadas."
+    ],
+    "common_errors": [
+      "Calcular 95% de 9 600 (vacinados) em vez de 95% da população-alvo.",
+      "Responder 11 400, que é a meta, e não quantas faltam."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.006",
+    "mission_id": "sapolis.mission.matematica.006",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Num mapa na escala 1:20 000, a escola fica a 7,5 cm da casa de Bia, em linha reta. Andando a 5 km/h por um caminho de mesma distância, quantos minutos ela leva?",
+    "data": {
+      "escala": "1:20 000",
+      "distancia_mapa_cm": 7.5,
+      "velocidade_kmh": 5,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 18,
+      "unit": "min",
+      "tolerance": 0,
+      "display": "18 minutos (1,5 km)"
+    },
+    "criteria": [
+      "Converte: 7,5 × 20 000 = 150 000 cm = 1,5 km.",
+      "Calcula o tempo: 1,5 ÷ 5 = 0,3 h.",
+      "Converte para 18 minutos."
+    ],
+    "explanation": "1 cm = 200 m; 7,5 cm = 1 500 m = 1,5 km. Tempo = 1,5 ÷ 5 = 0,3 h = 18 min.",
+    "hints": [
+      "Descubra quanto vale 1 cm.",
+      "Tempo = distância ÷ velocidade; converta horas em minutos."
+    ],
+    "common_errors": [
+      "Responder 0,3 sem converter para minutos.",
+      "Errar a conversão de cm para km."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.007",
+    "mission_id": "sapolis.mission.matematica.007",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Uma senha usa 3 algarismos diferentes entre 0 e 9 (a ordem importa). Quantas senhas são possíveis? Qual a probabilidade de acertar numa única tentativa ao acaso?",
+    "data": {
+      "algarismos": 10,
+      "posicoes": 3,
+      "repeticao": false,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 720,
+      "unit": "senhas",
+      "tolerance": 0,
+      "display": "720 senhas; probabilidade de 1/720"
+    },
+    "criteria": [
+      "Usa o princípio multiplicativo sem repetição: 10 × 9 × 8.",
+      "Responde 720.",
+      "Indica a probabilidade de 1/720."
+    ],
+    "explanation": "1ª posição: 10 opções; 2ª: 9 (sem repetir); 3ª: 8. Total: 720. Acertar ao acaso: 1/720.",
+    "hints": [
+      "Depois de usar um algarismo, ele não pode ser repetido.",
+      "Multiplique as opções de cada posição."
+    ],
+    "common_errors": [
+      "Calcular 10 × 10 × 10 = 1 000 (permite repetição).",
+      "Somar em vez de multiplicar."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.008",
+    "mission_id": "sapolis.mission.matematica.008",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "A nota final é uma média ponderada: prova (peso 3) nota 8; trabalho (peso 2) nota 6; participação (peso 1) nota 9. Qual é a nota final?",
+    "data": {
+      "notas": {
+        "prova": 8,
+        "trabalho": 6,
+        "participacao": 9
+      },
+      "pesos": {
+        "prova": 3,
+        "trabalho": 2,
+        "participacao": 1
+      },
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 7.5,
+      "unit": "pontos",
+      "tolerance": 0.01,
+      "display": "7,5"
+    },
+    "criteria": [
+      "Multiplica cada nota pelo peso (24, 12 e 9).",
+      "Divide 45 pela soma dos pesos (6).",
+      "Responde 7,5."
+    ],
+    "explanation": "(24 + 12 + 9) ÷ (3 + 2 + 1) = 45 ÷ 6 = 7,5.",
+    "hints": [
+      "Multiplique antes de somar.",
+      "Divida pela soma dos pesos."
+    ],
+    "common_errors": [
+      "Fazer a média simples (8 + 6 + 9) ÷ 3 ≈ 7,67.",
+      "Dividir por 3, a quantidade de notas."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.009",
+    "mission_id": "sapolis.mission.matematica.009",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "O preço de uma corrida é f(x) = 5 + 2x (em reais, com x em km). Com R$ 45,00, qual é a maior distância que você consegue percorrer?",
+    "data": {
+      "funcao": "f(x) = 5 + 2x",
+      "valor_disponivel": 45,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 20,
+      "unit": "km",
+      "tolerance": 0,
+      "display": "20 km"
+    },
+    "criteria": [
+      "Monta a equação 5 + 2x = 45.",
+      "Resolve: x = 20.",
+      "Responde com unidade."
+    ],
+    "explanation": "5 + 2x = 45 ⇒ 2x = 40 ⇒ x = 20 km.",
+    "hints": [
+      "Iguale a função a 45.",
+      "Tire primeiro a parte fixa."
+    ],
+    "common_errors": [
+      "Dividir 45 por 2 sem descontar a taxa fixa (22,5 km).",
+      "Somar 5 em vez de subtrair."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.010",
+    "mission_id": "sapolis.mission.matematica.010",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Em outro salto, a altura é h(t) = −5t² + 6t. Qual é a altura máxima atingida?",
+    "data": {
+      "funcao": "h(t) = −5t² + 6t",
+      "unidades": "h em m, t em s",
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 1.8,
+      "unit": "m",
+      "tolerance": 0.01,
+      "display": "1,8 m (em t = 0,6 s)"
+    },
+    "criteria": [
+      "Calcula t do vértice: −6 ÷ (−10) = 0,6 s.",
+      "Calcula h(0,6) = 1,8 m.",
+      "Bônus: tempo de voo de 1,2 s."
+    ],
+    "explanation": "t = 0,6 s; h(0,6) = −5(0,36) + 3,6 = −1,8 + 3,6 = 1,8 m.",
+    "hints": [
+      "Primeiro encontre o instante do vértice.",
+      "Depois substitua na função."
+    ],
+    "common_errors": [
+      "Responder 0,6 (o instante, não a altura).",
+      "Errar o sinal ao calcular −5 × 0,36."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.011",
+    "mission_id": "sapolis.mission.matematica.011",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Um chuveiro de 5,5 kW é usado por 4 pessoas, 10 minutos cada, todos os dias, por 30 dias. Com tarifa de R$ 0,80 por kWh, quanto custa o chuveiro no mês?",
+    "data": {
+      "potencia_kW": 5.5,
+      "pessoas": 4,
+      "minutos_por_banho": 10,
+      "dias": 30,
+      "tarifa_R$_kWh": 0.8,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 88.0,
+      "unit": "R$",
+      "tolerance": 0.01,
+      "display": "R$ 88,00 (110 kWh)"
+    },
+    "criteria": [
+      "Calcula o tempo diário: 40 min = 2/3 h.",
+      "Energia no mês: 5,5 × 2/3 × 30 = 110 kWh.",
+      "Custo: 110 × 0,80 = R$ 88,00."
+    ],
+    "explanation": "Tempo diário: 40 min = 2/3 h. Energia: 5,5 × 2/3 × 30 = 110 kWh. Custo: 110 × 0,80 = R$ 88,00.",
+    "hints": [
+      "Some os minutos de todos os banhos do dia.",
+      "Converta minutos para horas."
+    ],
+    "common_errors": [
+      "Usar 40 em vez de 2/3 h.",
+      "Usar 5 500 em vez de 5,5 kW."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.012",
+    "mission_id": "sapolis.mission.matematica.012",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Uma pista de corrida tem formato retangular de 300 m × 150 m. Quantas voltas completas são necessárias para correr 5,4 km?",
+    "data": {
+      "comprimento_m": 300,
+      "largura_m": 150,
+      "distancia_km": 5.4,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 6,
+      "unit": "voltas",
+      "tolerance": 0,
+      "display": "6 voltas"
+    },
+    "criteria": [
+      "Calcula o perímetro: 2 × (300 + 150) = 900 m.",
+      "Converte 5,4 km em 5 400 m.",
+      "Divide: 5 400 ÷ 900 = 6 voltas."
+    ],
+    "explanation": "Uma volta tem 900 m. 5,4 km = 5 400 m. 5 400 ÷ 900 = 6 voltas.",
+    "hints": [
+      "Uma volta é o perímetro da pista.",
+      "Converta km para m."
+    ],
+    "common_errors": [
+      "Usar a área (45 000 m²) em vez do perímetro.",
+      "Somar só dois lados (450 m)."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.013",
+    "mission_id": "sapolis.mission.matematica.013",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Uma bebida tem 22 g de açúcar em 200 mL. Quanto açúcar há numa lata de 350 mL da mesma bebida?",
+    "data": {
+      "acucar_g": 22,
+      "volume_ref_mL": 200,
+      "volume_lata_mL": 350,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 38.5,
+      "unit": "g",
+      "tolerance": 0.1,
+      "display": "38,5 g"
+    },
+    "criteria": [
+      "Calcula o açúcar por mL ou por 100 mL (11 g por 100 mL).",
+      "Multiplica para 350 mL.",
+      "Responde 38,5 g."
+    ],
+    "explanation": "22 ÷ 200 = 0,11 g por mL. 0,11 × 350 = 38,5 g.",
+    "hints": [
+      "Descubra quanto açúcar há em 100 mL.",
+      "350 mL são 3,5 vezes 100 mL."
+    ],
+    "common_errors": [
+      "Somar 150 mL de diferença em vez de usar proporção.",
+      "Responder 22 g, ignorando o volume maior."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.014",
+    "mission_id": "sapolis.mission.matematica.014",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Uma banca vende banana a R$ 7,20 a dúzia; outra, a R$ 6,00 o quilo. Uma dúzia pesa cerca de 1,5 kg (valor hipotético). Qual é o preço por quilo da dúzia, e qual oferta é mais barata?",
+    "data": {
+      "preco_duzia": 7.2,
+      "massa_duzia_kg": 1.5,
+      "preco_kg_outra_banca": 6.0,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 4.8,
+      "unit": "R$/kg",
+      "tolerance": 0.01,
+      "display": "R$ 4,80 por kg; a dúzia é mais barata"
+    },
+    "criteria": [
+      "Divide 7,20 por 1,5.",
+      "Obtém R$ 4,80 por kg.",
+      "Conclui que a dúzia é mais barata que R$ 6,00 por kg."
+    ],
+    "explanation": "7,20 ÷ 1,5 = 4,80. Como R$ 4,80 < R$ 6,00, a dúzia sai mais barata por quilo.",
+    "hints": [
+      "Calcule o preço por kg da dúzia.",
+      "Compare na mesma unidade."
+    ],
+    "common_errors": [
+      "Comparar R$ 7,20 com R$ 6,00 diretamente.",
+      "Dividir 1,5 por 7,20."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.matematica.015",
+    "mission_id": "sapolis.mission.matematica.015",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Um trem a 20 m/s freia com aceleração constante e para em 10 s. Qual é a distância percorrida durante a frenagem?",
+    "data": {
+      "v0_ms": 20,
+      "tempo_s": 10,
+      "v_final_ms": 0,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 100,
+      "unit": "m",
+      "tolerance": 0,
+      "display": "100 m (a = −2 m/s²)"
+    },
+    "criteria": [
+      "Calcula a aceleração: (0 − 20) ÷ 10 = −2 m/s².",
+      "Calcula a distância: velocidade média 10 m/s × 10 s.",
+      "Responde 100 m."
+    ],
+    "explanation": "Com aceleração constante, a velocidade média na frenagem é (20 + 0) ÷ 2 = 10 m/s. Distância: 10 × 10 = 100 m.",
+    "hints": [
+      "A velocidade cai de forma uniforme de 20 a 0.",
+      "Use a velocidade média do trecho."
+    ],
+    "common_errors": [
+      "Multiplicar 20 × 10 = 200 m, como se a velocidade fosse constante.",
+      "Esquecer que a aceleração é negativa."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.fisica.016",
+    "mission_id": "sapolis.mission.fisica.016",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Uma skatista de 50 kg sobre um skate de 2 kg recebe uma força resultante de 26 N. Qual é a aceleração? Partindo do repouso, qual a velocidade após 4 s?",
+    "data": {
+      "massa_pessoa_kg": 50,
+      "massa_skate_kg": 2,
+      "forca_resultante_N": 26,
+      "tempo_s": 4,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 0.5,
+      "unit": "m/s²",
+      "tolerance": 0.001,
+      "display": "0,5 m/s²; 2 m/s após 4 s"
+    },
+    "criteria": [
+      "Soma as massas: 52 kg.",
+      "Calcula a = 26 ÷ 52 = 0,5 m/s².",
+      "Calcula v = 0,5 × 4 = 2 m/s."
+    ],
+    "explanation": "Massa total 52 kg. a = 26 ÷ 52 = 0,5 m/s². Após 4 s: v = 0,5 × 4 = 2 m/s.",
+    "hints": [
+      "A massa que acelera é a da skatista mais a do skate.",
+      "v = a × t, partindo do repouso."
+    ],
+    "common_errors": [
+      "Usar só 50 kg.",
+      "Multiplicar força por massa."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.fisica.017",
+    "mission_id": "sapolis.mission.fisica.017",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Uma pessoa de 60 kg sobe 3 andares de 3 m cada (9 m) em 15 s. Qual é a potência média desenvolvida? (g = 10 m/s²)",
+    "data": {
+      "massa_kg": 60,
+      "altura_m": 9,
+      "tempo_s": 15,
+      "g": 10,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 360,
+      "unit": "W",
+      "tolerance": 0,
+      "display": "360 W (5 400 J)"
+    },
+    "criteria": [
+      "Calcula Ep = 60 × 10 × 9 = 5 400 J.",
+      "Divide pelo tempo: 5 400 ÷ 15.",
+      "Responde 360 W."
+    ],
+    "explanation": "Ep = 60 × 10 × 9 = 5 400 J. P = 5 400 ÷ 15 = 360 W.",
+    "hints": [
+      "Primeiro calcule a energia.",
+      "Depois divida pelo tempo."
+    ],
+    "common_errors": [
+      "Usar 3 m em vez de 9 m.",
+      "Responder 5 400 (a energia, não a potência)."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.fisica.018",
+    "mission_id": "sapolis.mission.fisica.018",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Um painel solar recebe 1 000 W de radiação e fornece 180 W de potência elétrica. Qual é a sua eficiência? O que acontece com o restante da energia?",
+    "data": {
+      "potencia_recebida_W": 1000,
+      "potencia_util_W": 180,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 18,
+      "unit": "%",
+      "tolerance": 0,
+      "display": "18%"
+    },
+    "criteria": [
+      "Divide 180 por 1 000.",
+      "Expressa como 18%.",
+      "Explica que o resto é refletido ou vira calor no painel."
+    ],
+    "explanation": "Eficiência = 180 ÷ 1 000 = 0,18 = 18%. Os 820 W restantes são refletidos ou aquecem o painel.",
+    "hints": [
+      "Eficiência = útil ÷ total.",
+      "Multiplique por 100 para ter porcentagem."
+    ],
+    "common_errors": [
+      "Dividir 1 000 por 180.",
+      "Achar que a energia restante “some”."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.fisica.019",
+    "mission_id": "sapolis.mission.fisica.019",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  },
+  {
+    "statement": "Uma pessoa está a 85,75 m de um alto-falante numa estação. Com o som a 343 m/s, quanto tempo o aviso leva para chegar até ela?",
+    "data": {
+      "distancia_m": 85.75,
+      "velocidade_som_ms": 343,
+      "data_type": "hipotetico"
+    },
+    "expected_answer": {
+      "value": 0.25,
+      "unit": "s",
+      "tolerance": 0.001,
+      "display": "0,25 s"
+    },
+    "criteria": [
+      "Usa t = d ÷ v.",
+      "Calcula 85,75 ÷ 343.",
+      "Responde 0,25 s."
+    ],
+    "explanation": "t = 85,75 ÷ 343 = 0,25 s: um quarto de segundo.",
+    "hints": [
+      "Tempo = distância ÷ velocidade.",
+      "343 × 0,25 = 85,75."
+    ],
+    "common_errors": [
+      "Multiplicar distância por velocidade.",
+      "Dividir por 2, como se fosse eco."
+    ],
+    "math_check": "recalculado_automaticamente",
+    "id": "sapolis.challenge.fisica.020",
+    "mission_id": "sapolis.mission.fisica.020",
+    "review_status": "pendente",
+    "human_review_note": "Resposta numérica conferida por recálculo; revisão pedagógica humana pendente."
+  }
+]

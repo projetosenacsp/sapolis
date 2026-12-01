@@ -109,3 +109,14 @@ Cada jogo precisa ser concluível por teclado e com leitor de tela (critério 9,
 - Resumo final.
 - Conclusão por teclado.
 - Nenhum jogo inexistente anunciado como disponível.
+
+## Implementado (Etapa D, 30/11/2026)
+
+| Jogo | Antes | Agora |
+|---|---|---|
+| Conecte os Conceitos | No erro, só "Esse par não combina" | "Quase! “X” não é de Y. Pista: …", usando a explicação que já existia nos dados (`CN`). A pista some ao acertar. |
+| Linha do Tempo | "N eventos fora de ordem. Ajuste e verifique de novo." | A mesma frase, com uma pista concreta: "“A” aconteceu antes de “B”". |
+| Monte a Fórmula | Ilustração vazia (`#ill0` a `#ill2` não existiam) | 3 cenas originais simples (estação, construção com medidas, mercado com moedas), nas cores da SApólis |
+| Investigação e Relâmpago | Já explicavam o erro e a opção escolhida | Preservados, sem mudança |
+
+O Monte a Fórmula já tinha um sistema de dicas, que foi mantido. Nenhuma regra de pontuação nem de XP mudou.

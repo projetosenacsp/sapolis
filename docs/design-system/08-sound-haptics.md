@@ -9,19 +9,35 @@ Reforçar acerto, erro, progresso e conclusão com uma identidade sonora própri
 - **Arquivos:** `assets/sapolis/sounds/`, 10 MP3 copiados do pacote **sem nenhuma alteração** (os hashes SHA-256 conferem com o zip). O zip original fica na raiz do projeto.
 - **Contexto de áudio próprio**, separado das Trilhas Sonoras: um efeito nunca pausa nem corta a música. Não há ducking (abaixar a música durante um efeito); isso depende de autorização.
 
-## Mapa evento → arquivo
+## Decisão em vigor (30/11/2026)
+
+A equipe decidiu manter do pacote **só o som de fim de atividade** e, depois, escolheu os próprios sons de acerto e erro (`fim_atividade.mp3`, cópia de `gamef.mpeg`). O resto voltou a ser como antes do pacote:
+
+| Evento | Som atual |
+|---|---|
+| **Qualquer resposta certa** (quiz, jogos, lições, diagnóstico, Lab) | `acerto_quiz.mp3` (cópia sem alteração de `acertoq.mpeg`; +1,2 dB) |
+| **Qualquer resposta errada** | `erro_quiz.mp3` (cópia sem alteração de `erroq.mpeg`; −3,5 dB). É o mesmo arquivo que o pacote chamava de `resposta_correta.mp3`. |
+| Toque, encaixe, ligação | Sons **sintetizados** originais do `FX` |
+| Fim das questões com XP: minijogos e quizzes, lição das rotas, lição de História, Monte a Fórmula e missão do Lab | `fim_atividade.mp3` (gamef) |
+| XP, subida de nível, avisos | Sem som, como antes (a ilha continua mostrando e contando o XP) |
+| Pódio da Comunidade | Sintetizado, como sempre |
+
+Os outros 10 arquivos do pacote continuam em `assets/sapolis/sounds/`, sem uso. Para reativar um deles, inclua o nome em `KEEP` em `audio/sons.js`. A tabela abaixo é o mapa **histórico** da versão anterior.
+
+## Mapa evento → arquivo (histórico)
 
 | Evento | Arquivo | Prioridade | Volume relativo |
 |---|---|---|---|
 | Toque leve (`FX.tap`) | `ui_toque_suave.mp3` | 1 | Baixo (0,32) |
 | Seleção, encaixe, ligação (`FX.snap`, `FX.link`) | `ui_selecao.mp3` | 1 | Baixo (0,32) |
-| Resposta certa (`FX.res(true)`, `FX.play('ok')`) | `resposta_correta.mp3` | 2 | 0,72 |
-| Resposta errada (`FX.res(false)`, `FX.play('bad')`) | `resposta_incorreta.mp3` | 2 | 0,72 |
+| Resposta certa (`FX.res(true)`, `FX.play('ok')`) | `resposta_incorreta.mp3` (troca confirmada por audição) | 2 | 0,72 |
+| Resposta errada (`FX.res(false)`, `FX.play('bad')`) | `resposta_correta.mp3` (troca confirmada por audição) | 2 | 0,72 |
 | Aviso novo durante o uso (`notify`) | `notificacao.mp3` | 2 | 0,60 |
 | XP real ganho (`reward`, chamado por `award`) | `xp_ganho.mp3` | 3 | 0,80 |
 | Missão do Lab concluída | `missao_concluida.mp3` | 4 | 0,85 |
 | Conquista de equipe | `conquista_equipe.mp3` | 4 | 0,85. Ainda **sem uso**: missões em equipe dependem do backend. |
-| Fim de minijogo (`FX.done`) | `vitoria_final.mp3` | 5 | 0,85 |
+| Fim de minijogo e do Monte a Fórmula (`FX.done`) | `fim_atividade.mp3` (cópia sem alteração de `gamef.mpeg`, escolhido pela equipe) | 5 | 0,85 |
+| (sem uso no momento) | `vitoria_final.mp3` | 5 | 0,85 |
 | Subida de nível | `nivel_alcancado.mp3` | 5 | 0,85. **Substitui** o XP na mesma transação. |
 
 O pódio da Comunidade continua com o som sintético que já tinha, porque nenhum arquivo do pacote corresponde a "ranking".
@@ -50,9 +66,13 @@ A medição foi feita no navegador, decodificando cada MP3.
 | xp_ganho | 1,19 s | −19,3 dBFS |
 | notificacao | 1,22 s | −19,1 dBFS |
 | vitoria_final | 2,59 s | −27,6 dBFS |
+| fim_atividade | 2,28 s | −17,5 dBFS |
 | missao_concluida | 1,93 s | −24,3 dBFS |
 | nivel_alcancado | 1,49 s | −15,7 dBFS |
 | conquista_equipe | 2,12 s | −18,1 dBFS |
+
+## Correção após audição (30/11/2026)
+Ao ouvir o app, a equipe confirmou que os arquivos `resposta_correta.mp3` e `resposta_incorreta.mp3` do pacote estavam com os nomes trocados. A troca foi feita só no mapa do código (campo `file` em `audio/sons.js`); os MP3 originais continuam intactos e com os nomes do pacote. O ganho de normalização acompanha cada arquivo.
 
 ## Pendências honestas
 - **Escuta humana:** a adequação do timbre de cada som **não foi verificada por audição**. Pela medição, `resposta_incorreta` desce cerca de uma oitava (combina com erro), mas a estimativa de tom é aproximada. Ouça os 10 antes de publicar.

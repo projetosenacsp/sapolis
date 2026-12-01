@@ -1,0 +1,1144 @@
+[
+  {
+    "id": "sapolis.mission.fisica.016",
+    "type": "mission",
+    "number": 16,
+    "title": "A Física do Transporte Urbano",
+    "discipline": "fisica",
+    "enem_area": "ciencias_da_natureza_e_suas_tecnologias",
+    "theme": "Cinemática",
+    "subtheme": "Velocidade, aceleração, frenagem e inércia no transporte",
+    "competency": "Analisar movimentos do cotidiano usando grandezas da cinemática.",
+    "skill": "Calcular aceleração e distância de frenagem e interpretar gráficos de velocidade × tempo.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Calcular aceleração e distância de frenagem e interpretar as fases de movimento de um trem.",
+    "context": "Um trem de metrô acelera, viaja e freia em poucos minutos. Cada fase pode ser descrita por grandezas físicas.",
+    "real_world_connection": "Metrô, ônibus e carros acelerando e freando; segurança no trânsito.",
+    "location": "Metrô de São Paulo",
+    "location_connection": "Trens de metrô repetem o ciclo de acelerar, manter a velocidade e frear entre estações.",
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "matematica"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Por que o corpo vai para a frente quando o trem freia?",
+      "situation": "Um trem parte do repouso e chega a 72 km/h (20 m/s) em 25 s; depois mantém essa velocidade e freia até parar (dados hipotéticos).",
+      "verified_fact": "O Metrô de São Paulo iniciou seu funcionamento em 14 de setembro de 1974.",
+      "verified_fact_sources": [
+        "wiki_metro"
+      ],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Velocidade",
+        "Aceleração",
+        "Conversão km/h ↔ m/s",
+        "Frenagem",
+        "Inércia"
+      ],
+      "explanation": [
+        "Aceleração é a variação da velocidade dividida pelo tempo: a = Δv ÷ Δt.",
+        "Para converter km/h em m/s, divida por 3,6: 72 km/h = 20 m/s.",
+        "Com velocidade constante, a aceleração é zero.",
+        "Na frenagem, a aceleração tem sentido oposto ao movimento; por inércia, o corpo tende a continuar se movendo."
+      ],
+      "example": "De 0 a 20 m/s em 25 s: a = 20 ÷ 25 = 0,8 m/s².",
+      "common_misconception": "Achar que velocidade alta significa aceleração alta: um trem a 80 km/h constante tem aceleração zero."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.fisica.016.01",
+            "sapolis.flashcard.fisica.016.02",
+            "sapolis.flashcard.fisica.016.03",
+            "sapolis.flashcard.fisica.016.04",
+            "sapolis.flashcard.fisica.016.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Gráfico do movimento",
+        "objective": "Interpretar as fases de um gráfico de velocidade × tempo.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia o gráfico e escolha a interpretação correta.",
+        "activity_id": "sapolis.game.fisica.016.01",
+        "data": {
+          "activity_ref": "sapolis.game.fisica.016.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Isso! Gráfico horizontal em v × t significa aceleração zero.",
+        "feedback_incorrect": "Observe se a velocidade muda nesse trecho.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "As fases da viagem",
+        "objective": "Ordenar as fases do movimento entre duas estações.",
+        "mechanic": "linha_do_tempo_viva",
+        "instructions": "Coloque as fases do movimento em ordem.",
+        "activity_id": "sapolis.game.fisica.016.02",
+        "data": {
+          "activity_ref": "sapolis.game.fisica.016.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Viagem completa: parar, acelerar, manter, frear e parar.",
+        "feedback_incorrect": "Pense no que acontece logo depois de as portas fecharem.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.fisica.016",
+        "data": {
+          "activity_ref": "sapolis.challenge.fisica.016"
+        },
+        "expected_answer": "100 m (a = −2 m/s²)",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Na frenagem uniforme, use a velocidade média entre o início e o fim.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Acelerar, manter e frear: entender essas fases explica o conforto e a segurança de cada viagem.",
+    "reward": {
+      "xp": 100,
+      "badge": "Engenheiro(a) do Trilho",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.fisica.016",
+      "rubric": [
+        "Calcula a aceleração: (0 − 20) ÷ 10 = −2 m/s².",
+        "Calcula a distância: velocidade média 10 m/s × 10 s.",
+        "Responde 100 m."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      },
+      {
+        "title": "Metropolitano de São Paulo",
+        "author": null,
+        "institution": "Wikipédia (fonte secundária)",
+        "url": "https://pt.wikipedia.org/wiki/Metr%C3%B4_de_S%C3%A3o_Paulo",
+        "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+        "commercial_use": "permitido",
+        "attribution_required": true,
+        "adaptation_allowed": "sim",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Fato(s) conferido(s) em fonte secundária aberta em 2026-11-30; confirmar em fonte institucional."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.fisica.016.01",
+      "sapolis.flashcard.fisica.016.02",
+      "sapolis.flashcard.fisica.016.03",
+      "sapolis.flashcard.fisica.016.04",
+      "sapolis.flashcard.fisica.016.05"
+    ],
+    "mini_games": [
+      "sapolis.game.fisica.016.01",
+      "sapolis.game.fisica.016.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.fisica.016",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.fisica.016",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.003"
+      ],
+      "next_recommended": "sapolis.mission.fisica.017",
+      "harder_challenge": "sapolis.mission.fisica.018"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.fisica.017",
+    "type": "mission",
+    "number": 17,
+    "title": "A Força do Skate",
+    "discipline": "fisica",
+    "enem_area": "ciencias_da_natureza_e_suas_tecnologias",
+    "theme": "Dinâmica",
+    "subtheme": "Leis de Newton, força resultante e atrito",
+    "competency": "Explicar movimentos usando as leis de Newton.",
+    "skill": "Aplicar F = m × a e identificar pares de ação e reação.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Aplicar as três leis de Newton para explicar e calcular o movimento de um skatista.",
+    "context": "Um skate parece simples, mas cada empurrão, deslize e parada é explicado pelas leis de Newton.",
+    "real_world_connection": "Esportes, transporte, cinto de segurança e brinquedos de parque.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "matematica"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Se ninguém empurra, por que o skate continua andando por um tempo?",
+      "situation": "Uma skatista dá impulso com o pé e depois desliza até parar (situação hipotética).",
+      "verified_fact": "Sem fato institucional nesta missão: os valores de massa e força são hipotéticos.",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Inércia (1ª lei)",
+        "F = m × a (2ª lei)",
+        "Ação e reação (3ª lei)",
+        "Atrito",
+        "Força resultante"
+      ],
+      "explanation": [
+        "Um corpo mantém seu estado de repouso ou de movimento retilíneo uniforme se a força resultante for zero.",
+        "A aceleração é proporcional à força resultante: F = m × a.",
+        "Ao empurrar o chão para trás com o pé, o chão empurra a skatista para a frente.",
+        "O atrito é uma das forças que fazem o skate desacelerar até parar."
+      ],
+      "example": "Massa total de 50 kg e força resultante de 25 N: a = 25 ÷ 50 = 0,5 m/s².",
+      "common_misconception": "Achar que é preciso uma força para manter o movimento; ela só é necessária para mudar a velocidade."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.fisica.017.01",
+            "sapolis.flashcard.fisica.017.02",
+            "sapolis.flashcard.fisica.017.03",
+            "sapolis.flashcard.fisica.017.04",
+            "sapolis.flashcard.fisica.017.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Newton no skate",
+        "objective": "Relacionar cada lei de Newton a uma situação do skate.",
+        "mechanic": "conecte_as_ideias",
+        "instructions": "Ligue cada lei à situação do skate.",
+        "activity_id": "sapolis.game.fisica.017.01",
+        "data": {
+          "activity_ref": "sapolis.game.fisica.017.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Você enxergou Newton em cada manobra!",
+        "feedback_incorrect": "Revise: inércia mantém; força resultante muda a velocidade.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Calcule a força",
+        "objective": "Aplicar F = m × a em situações do skate.",
+        "mechanic": "desafio_relampago",
+        "instructions": "Use F = m × a em cada questão.",
+        "activity_id": "sapolis.game.fisica.017.02",
+        "data": {
+          "activity_ref": "sapolis.game.fisica.017.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Força calculada!",
+        "feedback_incorrect": "Use F = m × a e confira as unidades.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.fisica.017",
+        "data": {
+          "activity_ref": "sapolis.challenge.fisica.017"
+        },
+        "expected_answer": "0,5 m/s²; 2 m/s após 4 s",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Some todas as massas que se movem juntas antes de dividir.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Força não mantém o movimento: ela o muda. Essa ideia explica do skate ao cinto de segurança.",
+    "reward": {
+      "xp": 100,
+      "badge": "Mestre de Newton",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.fisica.017",
+      "rubric": [
+        "Soma as massas: 52 kg.",
+        "Calcula a = 26 ÷ 52 = 0,5 m/s².",
+        "Calcula v = 0,5 × 4 = 2 m/s."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.fisica.017.01",
+      "sapolis.flashcard.fisica.017.02",
+      "sapolis.flashcard.fisica.017.03",
+      "sapolis.flashcard.fisica.017.04",
+      "sapolis.flashcard.fisica.017.05"
+    ],
+    "mini_games": [
+      "sapolis.game.fisica.017.01",
+      "sapolis.game.fisica.017.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.fisica.017",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.fisica.017",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.fisica.016"
+      ],
+      "next_recommended": "sapolis.mission.fisica.018",
+      "harder_challenge": "sapolis.mission.fisica.023"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.fisica.018",
+    "type": "mission",
+    "number": 18,
+    "title": "A Energia do Elevador",
+    "discipline": "fisica",
+    "enem_area": "ciencias_da_natureza_e_suas_tecnologias",
+    "theme": "Energia",
+    "subtheme": "Trabalho, energia potencial gravitacional e potência",
+    "competency": "Relacionar trabalho, energia e potência em situações cotidianas.",
+    "skill": "Calcular energia potencial e potência e comparar sistemas.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Calcular a energia para elevar um corpo e a potência envolvida, distinguindo energia de rapidez.",
+    "context": "Subir um prédio exige energia. Fazer isso mais rápido exige mais potência, não mais energia.",
+    "real_world_connection": "Elevadores, escadas, guindastes e consumo de motores.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "matematica"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Subir a escada correndo gasta mais energia do que subir devagar?",
+      "situation": "Um elevador leva 600 kg do térreo até 30 m de altura em 20 s (valores hipotéticos, g = 10 m/s²).",
+      "verified_fact": "Sem fato institucional nesta missão: os dados são hipotéticos, com g arredondada para 10 m/s².",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Energia potencial gravitacional",
+        "Trabalho",
+        "Potência",
+        "Joule e watt"
+      ],
+      "explanation": [
+        "Para elevar um corpo, transfere-se energia: Ep = m × g × h.",
+        "Potência é energia transferida por unidade de tempo: P = E ÷ t (em watts, J/s).",
+        "Subir a mesma altura transfere a mesma energia, rápido ou devagar; a potência é que muda.",
+        "Motores reais precisam de mais energia que o cálculo ideal, por causa das perdas."
+      ],
+      "example": "600 kg a 30 m: Ep = 600 × 10 × 30 = 180 000 J. Em 20 s: P = 9 000 W.",
+      "common_misconception": "Achar que subir mais rápido exige mais energia; exige mais potência."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.fisica.018.01",
+            "sapolis.flashcard.fisica.018.02",
+            "sapolis.flashcard.fisica.018.03",
+            "sapolis.flashcard.fisica.018.04",
+            "sapolis.flashcard.fisica.018.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Monte a potência",
+        "objective": "Construir a definição de potência.",
+        "mechanic": "monte_o_conhecimento",
+        "instructions": "Encaixe os termos na definição de potência.",
+        "activity_id": "sapolis.game.fisica.018.01",
+        "data": {
+          "activity_ref": "sapolis.game.fisica.018.01"
+        },
+        "expected_answer": "P = E ÷ t",
+        "feedback_correct": "Isso! Mais rápido, mais potência.",
+        "feedback_incorrect": "Potência relaciona energia e tempo.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Qual elevador é mais potente?",
+        "objective": "Comparar energia e potência de dois elevadores.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Compare os dois elevadores e conclua.",
+        "activity_id": "sapolis.game.fisica.018.02",
+        "data": {
+          "activity_ref": "sapolis.game.fisica.018.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Ótimo! Energia e potência são grandezas diferentes.",
+        "feedback_incorrect": "Calcule E = m × g × h e P = E ÷ t de cada um.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.fisica.018",
+        "data": {
+          "activity_ref": "sapolis.challenge.fisica.018"
+        },
+        "expected_answer": "360 W (5 400 J)",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Calcule a energia antes e depois divida pelo tempo.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Energia diz quanto; potência diz quão rápido. Essa diferença explica motores, escadas e contas de luz.",
+    "reward": {
+      "xp": 100,
+      "badge": "Potência Máxima",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.fisica.018",
+      "rubric": [
+        "Calcula Ep = 60 × 10 × 9 = 5 400 J.",
+        "Divide pelo tempo: 5 400 ÷ 15.",
+        "Responde 360 W."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.fisica.018.01",
+      "sapolis.flashcard.fisica.018.02",
+      "sapolis.flashcard.fisica.018.03",
+      "sapolis.flashcard.fisica.018.04",
+      "sapolis.flashcard.fisica.018.05"
+    ],
+    "mini_games": [
+      "sapolis.game.fisica.018.01",
+      "sapolis.game.fisica.018.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.fisica.018",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.fisica.018",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.fisica.017"
+      ],
+      "next_recommended": "sapolis.mission.fisica.019",
+      "harder_challenge": "sapolis.mission.fisica.025"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.fisica.019",
+    "type": "mission",
+    "number": 19,
+    "title": "A Física do Sol",
+    "discipline": "fisica",
+    "enem_area": "ciencias_da_natureza_e_suas_tecnologias",
+    "theme": "Termologia",
+    "subtheme": "Radiação, condução, convecção e eficiência energética",
+    "competency": "Explicar trocas de calor e avaliar soluções de conforto térmico e energia.",
+    "skill": "Identificar formas de propagação do calor e calcular eficiência.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "basico",
+    "estimated_time_minutes": 20,
+    "prerequisites": [],
+    "learning_objective": "Reconhecer condução, convecção e radiação e calcular a eficiência de um painel solar.",
+    "context": "O calor do Sol chega à Terra atravessando o espaço vazio. Entender como o calor se propaga ajuda a manter casas frescas e a gerar energia.",
+    "real_world_connection": "Conforto térmico em casa, garrafas térmicas e painéis solares.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "geografia",
+      "quimica"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Como o calor do Sol chega até nós se o espaço é praticamente vazio?",
+      "situation": "Uma casa fica muito quente à tarde, e a família pensa em instalar um painel solar (situação e valores hipotéticos).",
+      "verified_fact": "Sem fato institucional nesta missão: os valores de potência e eficiência são hipotéticos.",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Condução",
+        "Convecção",
+        "Radiação",
+        "Absorção e reflexão",
+        "Eficiência"
+      ],
+      "explanation": [
+        "Condução: o calor passa pelo contato entre partes de um material.",
+        "Convecção: o calor é levado pelo movimento de fluidos, como o ar quente que sobe.",
+        "Radiação: o calor se propaga por ondas eletromagnéticas, mesmo no vácuo.",
+        "Eficiência = energia útil ÷ energia recebida."
+      ],
+      "example": "Um painel que recebe 1 000 W de luz e entrega 180 W elétricos tem eficiência de 18%.",
+      "common_misconception": "Achar que o calor do Sol chega por convecção; no espaço vazio, só a radiação se propaga."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.fisica.019.01",
+            "sapolis.flashcard.fisica.019.02",
+            "sapolis.flashcard.fisica.019.03",
+            "sapolis.flashcard.fisica.019.04",
+            "sapolis.flashcard.fisica.019.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Caminhos do calor",
+        "objective": "Associar cada forma de propagação a um exemplo.",
+        "mechanic": "conecte_as_ideias",
+        "instructions": "Ligue cada forma de propagação ao exemplo.",
+        "activity_id": "sapolis.game.fisica.019.01",
+        "data": {
+          "activity_ref": "sapolis.game.fisica.019.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Ótimo! Você reconhece os caminhos do calor.",
+        "feedback_incorrect": "Revise: só a radiação atravessa o vácuo.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "A casa quente",
+        "objective": "Escolher medidas de conforto térmico eficazes e econômicas.",
+        "mechanic": "laboratorio_de_decisoes",
+        "instructions": "Escolha a melhor estratégia para a casa quente.",
+        "activity_id": "sapolis.game.fisica.019.02",
+        "data": {
+          "activity_ref": "sapolis.game.fisica.019.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Você usou a física a favor do conforto.",
+        "feedback_incorrect": "Pense: a medida reduz o calor que entra ou ajuda a tirá-lo?",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.fisica.019",
+        "data": {
+          "activity_ref": "sapolis.challenge.fisica.019"
+        },
+        "expected_answer": "18%",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Eficiência = energia útil ÷ energia recebida.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Conhecer os caminhos do calor ajuda a viver com mais conforto e menos gasto de energia.",
+    "reward": {
+      "xp": 80,
+      "badge": "Guardião(ã) do Calor",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.fisica.019",
+      "rubric": [
+        "Divide 180 por 1 000.",
+        "Expressa como 18%.",
+        "Explica que o resto é refletido ou vira calor no painel."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.fisica.019.01",
+      "sapolis.flashcard.fisica.019.02",
+      "sapolis.flashcard.fisica.019.03",
+      "sapolis.flashcard.fisica.019.04",
+      "sapolis.flashcard.fisica.019.05"
+    ],
+    "mini_games": [
+      "sapolis.game.fisica.019.01",
+      "sapolis.game.fisica.019.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.fisica.019",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.fisica.019",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [],
+      "next_recommended": "sapolis.mission.fisica.020",
+      "harder_challenge": "sapolis.mission.fisica.024"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.fisica.020",
+    "type": "mission",
+    "number": 20,
+    "title": "O Som na Estação da Luz",
+    "discipline": "fisica",
+    "enem_area": "ciencias_da_natureza_e_suas_tecnologias",
+    "theme": "Ondulatória",
+    "subtheme": "Propagação do som, velocidade, frequência, eco e reverberação",
+    "competency": "Explicar fenômenos sonoros usando o modelo ondulatório.",
+    "skill": "Usar v = λ × f e relacionar distância, velocidade e tempo do som.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Relacionar velocidade, frequência e comprimento de onda e explicar eco e reverberação.",
+    "context": "Grandes estações têm tetos altos e superfícies duras. Nelas, o som reflete muitas vezes e pode ficar confuso.",
+    "real_world_connection": "Avisos em estações, acústica de salas e shows, eco em túneis.",
+    "location": "Estação da Luz, São Paulo",
+    "location_connection": "A estação, construída entre 1895 e 1901, tem ambientes amplos onde avisos sonoros se refletem nas superfícies; o prédio abriga o Museu da Língua Portuguesa.",
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "matematica",
+      "portugues"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Por que um aviso numa estação grande às vezes soa “embolado”?",
+      "situation": "Um alto-falante numa estação emite um aviso, e uma pessoa está a 85,75 m de distância (situação hipotética).",
+      "verified_fact": "O prédio da Estação da Luz foi construído entre 1895 e 1901 e abriga o Museu da Língua Portuguesa. No ar a 20 °C, o som se propaga a cerca de 343 m/s.",
+      "verified_fact_sources": [
+        "wiki_luz",
+        "wiki_som"
+      ],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Onda mecânica",
+        "Velocidade do som",
+        "Frequência e altura",
+        "Comprimento de onda",
+        "Eco e reverberação"
+      ],
+      "explanation": [
+        "O som é uma onda mecânica: precisa de um meio (ar, água, sólidos) para se propagar.",
+        "Velocidade, comprimento de onda e frequência se relacionam por v = λ × f.",
+        "Frequência alta = som agudo; frequência baixa = som grave.",
+        "Reflexões do som formam eco (percebido separado) ou reverberação (misturado ao som original)."
+      ],
+      "example": "A 343 m/s, um som de 686 Hz tem λ = 343 ÷ 686 = 0,5 m.",
+      "common_misconception": "Achar que o som se propaga no vácuo, como a luz."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.fisica.020.01",
+            "sapolis.flashcard.fisica.020.02",
+            "sapolis.flashcard.fisica.020.03",
+            "sapolis.flashcard.fisica.020.04",
+            "sapolis.flashcard.fisica.020.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Ondas na estação",
+        "objective": "Aplicar v = λ × f e distância = velocidade × tempo ao som.",
+        "mechanic": "desafio_relampago",
+        "instructions": "Use v = 343 m/s em cada questão.",
+        "activity_id": "sapolis.game.fisica.020.01",
+        "data": {
+          "activity_ref": "sapolis.game.fisica.020.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Ondas dominadas!",
+        "feedback_incorrect": "Lembre: no eco, o som vai e volta.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Qualidades do som",
+        "objective": "Distinguir as características de um som.",
+        "mechanic": "conecte_as_ideias",
+        "instructions": "Ligue cada característica à grandeza física.",
+        "activity_id": "sapolis.game.fisica.020.02",
+        "data": {
+          "activity_ref": "sapolis.game.fisica.020.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Ótimo! Agora você descreve um som como um físico.",
+        "feedback_incorrect": "Revise: altura é frequência; volume é amplitude.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.fisica.020",
+        "data": {
+          "activity_ref": "sapolis.challenge.fisica.020"
+        },
+        "expected_answer": "0,25 s",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Use t = d ÷ v; só divida por 2 em situações de eco.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Entender o som ajuda a projetar espaços onde os avisos e as conversas são compreendidos por todos.",
+    "reward": {
+      "xp": 100,
+      "badge": "Ouvido Afinado",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.fisica.020",
+      "rubric": [
+        "Usa t = d ÷ v.",
+        "Calcula 85,75 ÷ 343.",
+        "Responde 0,25 s."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      },
+      {
+        "title": "Estação da Luz",
+        "author": null,
+        "institution": "Wikipédia (fonte secundária)",
+        "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_da_Luz",
+        "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+        "commercial_use": "permitido",
+        "attribution_required": true,
+        "adaptation_allowed": "sim",
+        "consulted_at": "2026-11-30"
+      },
+      {
+        "title": "Velocidade do som",
+        "author": null,
+        "institution": "Wikipédia (fonte secundária)",
+        "url": "https://pt.wikipedia.org/wiki/Velocidade_do_som",
+        "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+        "commercial_use": "permitido",
+        "attribution_required": true,
+        "adaptation_allowed": "sim",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Fato(s) conferido(s) em fonte secundária aberta em 2026-11-30; confirmar em fonte institucional."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.fisica.020.01",
+      "sapolis.flashcard.fisica.020.02",
+      "sapolis.flashcard.fisica.020.03",
+      "sapolis.flashcard.fisica.020.04",
+      "sapolis.flashcard.fisica.020.05"
+    ],
+    "mini_games": [
+      "sapolis.game.fisica.020.01",
+      "sapolis.game.fisica.020.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.fisica.020",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.fisica.020",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.fisica.016"
+      ],
+      "next_recommended": "sapolis.mission.fisica.021",
+      "harder_challenge": "sapolis.mission.fisica.021"
+    },
+    "lot": "lote-1"
+  }
+]

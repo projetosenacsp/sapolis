@@ -6,3 +6,7 @@ README.md
 # pacotes e PDFs de trabalho (não fazem parte do site)
 *.zip
 /*.pdf
+sapolis-content/
+/gamef.mpeg
+/acertoq.mpeg
+/erroq.mpeg

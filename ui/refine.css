@@ -1,0 +1,24 @@
+/* =========================================================
+   SApólis · Etapa C: padronização de tipografia e botões
+   Só tamanhos, pesos e estados. Não muda cores, layout nem componentes.
+   ========================================================= */
+:root{
+ --fs-tab:clamp(28px,7.6vw,32px);   /* título de aba (Biblioteca, Comunidade, Desafios, Perfil) */
+ --fs-screen:26px;                  /* título de tela interna (.h2) */
+ --fs-section:22px;                 /* título de seção */
+}
+
+/* 1. Títulos de aba: um único tamanho, peso e entrelinha */
+#sc .lhead,
+#v-des>h2.h2:first-child,
+#v-com .lc-head .h2,
+#v-per h1.ptitle{font-size:var(--fs-tab)!important;font-weight:800;letter-spacing:-.03em;line-height:1.06}
+
+/* 2. Títulos de tela interna: 26 px em todas as larguras (antes 28 ou 26 conforme a camada de CSS) */
+#v-in .h2,#v-les .h2{font-size:var(--fs-screen);line-height:1.12}
+
+/* 3. Botões: estados que faltavam */
+.btn2:disabled,.btn2[disabled]{opacity:.45;cursor:not-allowed}
+.btn:disabled,.btn[disabled]{cursor:not-allowed}
+/* contorno de foco acompanha a forma de pílula (antes era um retângulo de 14 px em volta de um botão redondo) */
+:is(.btn,.btn2,.pill,.tcta,.lc-go,.ih-cont):focus-visible{border-radius:99px;outline:2px solid var(--v);outline-offset:3px}

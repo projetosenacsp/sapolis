@@ -1,0 +1,268 @@
+[
+  {
+    "mechanic": "conecte_as_ideias",
+    "title": "Identifique as formas",
+    "objective": "Associar conceitos geométricos a elementos comuns de uma construção.",
+    "instructions": "Ligue cada conceito ao elemento da construção.",
+    "data": {
+      "pairs": [
+        {
+          "concept": "Retângulo",
+          "relation": "Contorno de uma janela comum",
+          "explanation": "Quatro lados e quatro ângulos retos."
+        },
+        {
+          "concept": "Retas paralelas",
+          "relation": "Faixas horizontais repetidas numa fachada",
+          "explanation": "Mantêm a mesma distância e nunca se cruzam."
+        },
+        {
+          "concept": "Círculo",
+          "relation": "Base de um pilar cilíndrico",
+          "explanation": "Todos os pontos da borda ficam à mesma distância do centro."
+        },
+        {
+          "concept": "Curva",
+          "relation": "Trecho sinuoso de uma fachada",
+          "explanation": "Muda de direção continuamente, sem formar ângulos."
+        }
+      ],
+      "hint": "Observe se a forma tem ângulos retos, lados paralelos ou nenhum ângulo."
+    },
+    "feedback_correct": "Isso! Você reconheceu a geometria escondida na construção.",
+    "feedback_incorrect": "Quase. Compare: a forma tem ângulos retos? Tem lados que nunca se encontram?",
+    "completion_criteria": "Todos os pares corretos, com até 2 correções.",
+    "points": 20,
+    "id": "sapolis.game.matematica.001.01",
+    "mission_id": "sapolis.mission.matematica.001",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "conecte_as_ideias",
+    "title": "Termos da saúde pública",
+    "objective": "Diferenciar conceitos usados em dados de vacinação.",
+    "instructions": "Ligue cada termo ao seu significado.",
+    "data": {
+      "pairs": [
+        {
+          "concept": "Cobertura vacinal",
+          "relation": "Vacinados ÷ população-alvo × 100",
+          "explanation": "Mostra a proporção do grupo que foi vacinada."
+        },
+        {
+          "concept": "População-alvo",
+          "relation": "Grupo indicado para receber a vacina",
+          "explanation": "Define o denominador da cobertura."
+        },
+        {
+          "concept": "Ponto percentual",
+          "relation": "Diferença direta entre duas porcentagens",
+          "explanation": "De 80% para 90%: 10 p.p."
+        },
+        {
+          "concept": "Variação relativa",
+          "relation": "Aumento dividido pelo valor inicial",
+          "explanation": "De 80% para 90%: 12,5%."
+        }
+      ],
+      "hint": "Pergunte-se: o termo fala de um grupo, de uma razão ou de uma diferença?"
+    },
+    "feedback_correct": "Ótimo! Esses termos evitam leituras erradas de notícias.",
+    "feedback_incorrect": "Revise a diferença entre ponto percentual e variação relativa.",
+    "completion_criteria": "Todos os pares corretos.",
+    "points": 20,
+    "id": "sapolis.game.matematica.006.02",
+    "mission_id": "sapolis.mission.matematica.006",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "conecte_as_ideias",
+    "title": "Tipos de escala",
+    "objective": "Distinguir escalas e o que cada uma mostra.",
+    "instructions": "Ligue cada escala ao que ela representa.",
+    "data": {
+      "pairs": [
+        {
+          "concept": "Escala numérica",
+          "relation": "Razão escrita, como 1:25 000",
+          "explanation": "Indica quantas vezes a realidade foi reduzida."
+        },
+        {
+          "concept": "Escala gráfica",
+          "relation": "Barra graduada que continua válida ao ampliar",
+          "explanation": "Acompanha o mapa no zoom."
+        },
+        {
+          "concept": "Escala grande",
+          "relation": "Área pequena com muitos detalhes",
+          "explanation": "Exemplo: planta de um quarteirão."
+        },
+        {
+          "concept": "Escala pequena",
+          "relation": "Área grande com poucos detalhes",
+          "explanation": "Exemplo: mapa do Brasil inteiro."
+        }
+      ],
+      "hint": "Quanto menor o número depois dos dois-pontos, maior a escala."
+    },
+    "feedback_correct": "Ótimo! Agora você escolhe o mapa certo para cada uso.",
+    "feedback_incorrect": "Revise: escala grande = mais detalhe.",
+    "completion_criteria": "Todos os pares corretos.",
+    "points": 20,
+    "id": "sapolis.game.matematica.007.02",
+    "mission_id": "sapolis.mission.matematica.007",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "conecte_as_ideias",
+    "title": "Partes da função afim",
+    "objective": "Relacionar cada elemento da função ao seu significado.",
+    "instructions": "Ligue cada elemento ao seu significado.",
+    "data": {
+      "pairs": [
+        {
+          "concept": "Coeficiente a",
+          "relation": "Variação de f a cada unidade de x",
+          "explanation": "Na corrida: R$ 2,00 por km."
+        },
+        {
+          "concept": "Coeficiente b",
+          "relation": "Valor de f quando x = 0",
+          "explanation": "Na corrida: a taxa fixa de R$ 5,00."
+        },
+        {
+          "concept": "Raiz",
+          "relation": "Valor de x em que f(x) = 0",
+          "explanation": "Onde o gráfico corta o eixo x."
+        },
+        {
+          "concept": "Gráfico",
+          "relation": "Uma reta",
+          "explanation": "A variação constante gera uma linha reta."
+        }
+      ],
+      "hint": "Substitua x = 0 e x = 1 para testar."
+    },
+    "feedback_correct": "Ótimo! Você lê uma função como uma história de crescimento.",
+    "feedback_incorrect": "Teste valores de x para ver o papel de a e de b.",
+    "completion_criteria": "Todos os pares corretos.",
+    "points": 20,
+    "id": "sapolis.game.matematica.010.01",
+    "mission_id": "sapolis.mission.matematica.010",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "conecte_as_ideias",
+    "title": "Newton no skate",
+    "objective": "Relacionar cada lei de Newton a uma situação do skate.",
+    "instructions": "Ligue cada lei à situação do skate.",
+    "data": {
+      "pairs": [
+        {
+          "concept": "1ª lei (inércia)",
+          "relation": "Skate continua deslizando depois do impulso",
+          "explanation": "Sem força resultante, o movimento se mantém."
+        },
+        {
+          "concept": "2ª lei (F = m × a)",
+          "relation": "Impulso mais forte gera mais aceleração",
+          "explanation": "A aceleração é proporcional à força resultante."
+        },
+        {
+          "concept": "3ª lei (ação e reação)",
+          "relation": "Pé empurra o chão para trás e o chão empurra para a frente",
+          "explanation": "As forças agem em corpos diferentes."
+        },
+        {
+          "concept": "Atrito",
+          "relation": "Skate desacelera até parar na rua plana",
+          "explanation": "Força contrária ao movimento."
+        }
+      ],
+      "hint": "Pergunte: o que muda a velocidade e o que a mantém?"
+    },
+    "feedback_correct": "Você enxergou Newton em cada manobra!",
+    "feedback_incorrect": "Revise: inércia mantém; força resultante muda a velocidade.",
+    "completion_criteria": "Todos os pares corretos.",
+    "points": 20,
+    "id": "sapolis.game.fisica.017.01",
+    "mission_id": "sapolis.mission.fisica.017",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "conecte_as_ideias",
+    "title": "Caminhos do calor",
+    "objective": "Associar cada forma de propagação a um exemplo.",
+    "instructions": "Ligue cada forma de propagação ao exemplo.",
+    "data": {
+      "pairs": [
+        {
+          "concept": "Condução",
+          "relation": "Cabo de metal da panela esquenta",
+          "explanation": "Calor pelo contato dentro do material."
+        },
+        {
+          "concept": "Convecção",
+          "relation": "Ar quente sobe e ar frio desce numa sala",
+          "explanation": "Calor levado pelo movimento do fluido."
+        },
+        {
+          "concept": "Radiação",
+          "relation": "Calor do Sol atravessa o espaço vazio",
+          "explanation": "Ondas eletromagnéticas, sem precisar de meio."
+        },
+        {
+          "concept": "Isolamento térmico",
+          "relation": "Garrafa térmica conserva a temperatura",
+          "explanation": "Reduz as três formas de troca de calor."
+        }
+      ],
+      "hint": "Pergunte: o calor vai pelo material, pelo ar em movimento ou por ondas?"
+    },
+    "feedback_correct": "Ótimo! Você reconhece os caminhos do calor.",
+    "feedback_incorrect": "Revise: só a radiação atravessa o vácuo.",
+    "completion_criteria": "Todos os pares corretos.",
+    "points": 20,
+    "id": "sapolis.game.fisica.019.01",
+    "mission_id": "sapolis.mission.fisica.019",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "conecte_as_ideias",
+    "title": "Qualidades do som",
+    "objective": "Distinguir as características de um som.",
+    "instructions": "Ligue cada característica à grandeza física.",
+    "data": {
+      "pairs": [
+        {
+          "concept": "Altura (grave ou agudo)",
+          "relation": "Frequência da onda",
+          "explanation": "Frequência alta = agudo."
+        },
+        {
+          "concept": "Intensidade (volume)",
+          "relation": "Amplitude da onda",
+          "explanation": "Maior amplitude = som mais forte."
+        },
+        {
+          "concept": "Timbre",
+          "relation": "Forma da onda",
+          "explanation": "Diferencia instrumentos tocando a mesma nota."
+        },
+        {
+          "concept": "Reverberação",
+          "relation": "Reflexões que se misturam ao som original",
+          "explanation": "Comum em salões amplos com superfícies duras."
+        }
+      ],
+      "hint": "Altura e volume são coisas diferentes."
+    },
+    "feedback_correct": "Ótimo! Agora você descreve um som como um físico.",
+    "feedback_incorrect": "Revise: altura é frequência; volume é amplitude.",
+    "completion_criteria": "Todos os pares corretos.",
+    "points": 20,
+    "id": "sapolis.game.fisica.020.02",
+    "mission_id": "sapolis.mission.fisica.020",
+    "review_status": "pendente"
+  }
+]

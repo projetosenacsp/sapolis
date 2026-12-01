@@ -5,7 +5,10 @@
 - **Etapa A (apresentação) implementada e testada:** veja [onboarding-design.md](../design-system/onboarding-design.md).
 - Lumiri Sound Pack integrado: veja [08-sound-haptics.md](../design-system/08-sound-haptics.md).
 - Figma documentado em https://www.figma.com/design/qIq3FvDZY2Am07kbMXGibW (tokens, componentes locais e 7 telas).
-- Etapas B, C e D aguardam aprovação.
+- **Etapa B (transições de tela) implementada e testada:** veja [motion-system.md](../design-system/motion-system.md).
+- **Etapa C (tipografia, botões, nome) implementada e testada:** veja [03-typography.md](../design-system/03-typography.md).
+- **Etapa D (jogos explicam o erro, ilustração do Monte a Fórmula) implementada e testada:** veja [13-game-design.md](../design-system/13-game-design.md).
+- **Plano A–D concluído.**
 
 Princípio: a SApólis continua sendo a SApólis, mais fluida, refinada e objetiva. Sem reconstrução, sem vidro, sem trocar a Lumiri.
 

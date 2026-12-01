@@ -1,0 +1,131 @@
+[
+  {
+    "mechanic": "linha_do_tempo_viva",
+    "title": "Organize a viagem",
+    "objective": "Ordenar as etapas da viagem a partir dos horários.",
+    "instructions": "Coloque as etapas da viagem em ordem.",
+    "data": {
+      "data_type": "hipotetico",
+      "events": [
+        {
+          "label": "Sai de casa",
+          "sort_key": 740,
+          "display": "7h40",
+          "explanation": "Início da viagem.",
+          "id": "sapolis.game.matematica.003.01.e1"
+        },
+        {
+          "label": "Embarca no ônibus",
+          "sort_key": 752,
+          "display": "7h52",
+          "explanation": "12 minutos de caminhada e espera.",
+          "id": "sapolis.game.matematica.003.01.e2"
+        },
+        {
+          "label": "Desce no terminal",
+          "sort_key": 810,
+          "display": "8h10",
+          "explanation": "Trecho de ônibus: 18 minutos.",
+          "id": "sapolis.game.matematica.003.01.e3"
+        },
+        {
+          "label": "Embarca no metrô",
+          "sort_key": 815,
+          "display": "8h15",
+          "explanation": "Baldeação de 5 minutos.",
+          "id": "sapolis.game.matematica.003.01.e4"
+        },
+        {
+          "label": "Desce na estação",
+          "sort_key": 830,
+          "display": "8h30",
+          "explanation": "Trecho de metrô: 15 minutos.",
+          "id": "sapolis.game.matematica.003.01.e5"
+        },
+        {
+          "label": "Chega à escola",
+          "sort_key": 838,
+          "display": "8h38",
+          "explanation": "Caminhada final de 8 minutos.",
+          "id": "sapolis.game.matematica.003.01.e6"
+        }
+      ],
+      "correct_order": [
+        "sapolis.game.matematica.003.01.e1",
+        "sapolis.game.matematica.003.01.e2",
+        "sapolis.game.matematica.003.01.e3",
+        "sapolis.game.matematica.003.01.e4",
+        "sapolis.game.matematica.003.01.e5",
+        "sapolis.game.matematica.003.01.e6"
+      ]
+    },
+    "feedback_correct": "Viagem em ordem! O total foi de 58 minutos.",
+    "feedback_incorrect": "Compare os horários: o mais cedo vem primeiro.",
+    "completion_criteria": "Sequência completa correta.",
+    "points": 20,
+    "id": "sapolis.game.matematica.003.01",
+    "mission_id": "sapolis.mission.matematica.003",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "linha_do_tempo_viva",
+    "title": "As fases da viagem",
+    "objective": "Ordenar as fases do movimento entre duas estações.",
+    "instructions": "Coloque as fases do movimento em ordem.",
+    "data": {
+      "data_type": "hipotetico",
+      "order_kind": "etapa",
+      "events": [
+        {
+          "label": "Portas fecham com o trem parado",
+          "sort_key": 1,
+          "display": "Etapa 1",
+          "explanation": "Velocidade zero.",
+          "id": "sapolis.game.fisica.016.02.e1"
+        },
+        {
+          "label": "Trem acelera até 20 m/s",
+          "sort_key": 2,
+          "display": "Etapa 2",
+          "explanation": "Aceleração no sentido do movimento.",
+          "id": "sapolis.game.fisica.016.02.e2"
+        },
+        {
+          "label": "Trem mantém 20 m/s",
+          "sort_key": 3,
+          "display": "Etapa 3",
+          "explanation": "Aceleração zero.",
+          "id": "sapolis.game.fisica.016.02.e3"
+        },
+        {
+          "label": "Trem freia ao chegar à estação",
+          "sort_key": 4,
+          "display": "Etapa 4",
+          "explanation": "Aceleração contrária ao movimento.",
+          "id": "sapolis.game.fisica.016.02.e4"
+        },
+        {
+          "label": "Trem para e as portas abrem",
+          "sort_key": 5,
+          "display": "Etapa 5",
+          "explanation": "Velocidade zero de novo.",
+          "id": "sapolis.game.fisica.016.02.e5"
+        }
+      ],
+      "correct_order": [
+        "sapolis.game.fisica.016.02.e1",
+        "sapolis.game.fisica.016.02.e2",
+        "sapolis.game.fisica.016.02.e3",
+        "sapolis.game.fisica.016.02.e4",
+        "sapolis.game.fisica.016.02.e5"
+      ]
+    },
+    "feedback_correct": "Viagem completa: parar, acelerar, manter, frear e parar.",
+    "feedback_incorrect": "Pense no que acontece logo depois de as portas fecharem.",
+    "completion_criteria": "Sequência correta.",
+    "points": 20,
+    "id": "sapolis.game.fisica.016.02",
+    "mission_id": "sapolis.mission.fisica.016",
+    "review_status": "pendente"
+  }
+]
