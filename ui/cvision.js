@@ -47,14 +47,23 @@ function checkAch(){ACHS.forEach(a=>{if(!C.state.ach[a.id]&&a.val()>=a.need){C.s
  if(typeof award==='function')award(a.id,XP,'Comunidade Vision · '+a.n)}})}
 
 /* ---------- navegação própria: pilha de estados ---------- */
-const NAV={stack:[],ret:null,retLabel:'Explorar'};
-const cur=()=>NAV.stack[NAV.stack.length-1];
-function open(ret,retLabel,first){NAV.stack=[first||{v:'feed',f:'para'}];NAV.ret=ret;NAV.retLabel=retLabel||'Explorar';draw()}
-function push(st){const c=cur();if(c)c.y=sc.scrollTop;NAV.stack.push(st);draw()}
-function replace(st){NAV.stack[NAV.stack.length-1]=st;draw()}
-function pop(){closeMenus();NAV.stack.pop();if(!NAV.stack.length){const r=NAV.ret;NAV.ret=null;if(r)r();else go('exp');return}draw(true)}
-function backLabel(){return NAV.stack.length>1?(NAV.stack[NAV.stack.length-2].v==='feed'?'Comunidade Vision':'Voltar'):NAV.retLabel}
-function draw(restore){const s=cur();if(!s)return;const html=`<div class="cv" data-cv="${s.v}">${bk(backLabel())}${VIEW[s.v](s)}</div>`;
+/* Estado central (community.*): o feed (community.feed) vive na aba Comunidade, dentro de "Aprender é melhor juntos";
+   publicação, perfil, criação, salvos etc. são telas internas empilhadas, e "Voltar" retorna ao contexto anterior. */
+const FEED={v:'feed',f:'para'};
+const NAV={stack:[],ret:null,retLabel:'Comunidade'};
+const live=()=>typeof view!=='undefined'&&view==='in'&&!!document.querySelector('#v-in > .cv');
+const cur=()=>live()&&NAV.stack.length?NAV.stack[NAV.stack.length-1]:FEED;
+const LBL={com:'Comunidade',exp:'Explorar',bib:'Biblioteca',des:'Desafios',per:'Perfil'};
+function toFeed(o){o=o||{};NAV.stack=[];NAV.ret=null;if(o.f)FEED.f=o.f;if(o.flash)FEED.flash=o.flash;
+ if(window.SapLab&&SapLab.showFeed)SapLab.showFeed();else go('com')}
+function open(ret,retLabel,first){if(!first||first.v==='feed'){toFeed();return}NAV.stack=[first];NAV.ret=ret;NAV.retLabel=retLabel||'Voltar';draw()}
+function push(st){if(!live()||!NAV.stack.length){const from=view,y=sc.scrollTop,k=LBL[from]?from:prevV;
+  NAV.stack=[st];NAV.retLabel=LBL[k]||'Voltar';NAV.ret=()=>{if(k==='com'&&window.SapLab)SapLab.showFeed();else go(k);requestAnimationFrame(()=>{sc.scrollTop=y})};draw();return}
+ const c=NAV.stack[NAV.stack.length-1];c.y=sc.scrollTop;NAV.stack.push(st);draw()}
+function pop(){closeMenus();NAV.stack.pop();if(!NAV.stack.length){const r=NAV.ret;NAV.ret=null;if(r)r();else toFeed();return}draw(true)}
+function backLabel(){return NAV.stack.length>1?'Voltar':NAV.retLabel}
+function redraw(){if(live())draw(true);else if(view==='com'&&window.SapLab&&SapLab.tab==='cv')SapLab.panel()}
+function draw(restore){const s=NAV.stack[NAV.stack.length-1];if(!s||s.v==='feed'){toFeed();return}const html=`<div class="cv" data-cv="${s.v}">${bk(backLabel())}${VIEW[s.v](s)}</div>`;
  screen(html,'exp',pop,()=>{AFTER[s.v]&&AFTER[s.v](s);loadImgs();if(restore&&s.y)sc.scrollTop=s.y})}
 
 /* ---------- peças ---------- */
@@ -76,12 +85,13 @@ function verified(p){const pl=placeOf(p),r=C.ref(p);
  if(pl)return `<div class="cv-ver"><p class="cv-k">${ic('check','h-3.5 w-3.5')}Informação verificada · SApólis</p><p>${esc(pl.t)}</p></div>`;
  return ''}
 
-function card(p,o){o=o||{};const a=C.profile(p.author)||{name:'?',color:'#666',handle:''},pl=placeOf(p),r=routeOf(p),les=lessonOf(p),R=les&&RM[les],own=p.author===C.ME;
+function card(p,o){o=o||{};const a=C.profile(p.author)||{name:'?',color:'#666',handle:''},pl=placeOf(p),r=routeOf(p),les=lessonOf(p),R=les&&RM[les],G=R&&R.g&&R.g[0],own=p.author===C.ME;
  const lc=C.likeCount(p.id),cc=C.comments(p.id).length,lk=C.liked(p.id),mk=C.marked(p.id);
  return `<article class="cvp${o.flash?' cv-new':''}" data-id="${p.id}" aria-label="Publicação de ${esc(a.name)}">
  <header class="cvp-h">${o.preview?av(a):`<button class="cv-avb" data-a="cvprof" data-id="${a.id}" aria-label="Ver perfil de ${esc(a.name)}">${av(a)}</button>`}
   <div class="cvp-who"><p class="cvp-n"><b>${esc(a.name)}</b>${tagBadge(a)}${p.local||o.preview?'<span class="cv-tag loc">Só neste aparelho</span>':''}</p>
    <p class="cvp-m">@${esc(a.handle)} · ${o.preview?'agora':ago(p.ts)}${pl?' · '+esc(pl.n):''}</p></div>
+  ${o.preview||own||a.me?'':folBtn(a.id,true)}
   ${o.preview?'':`<button class="cv-ic" data-a="cvmenu" data-id="${p.id}" aria-label="Mais opções da publicação" aria-haspopup="true" aria-expanded="false">${ic('dots','h-5 w-5')}</button>`}</header>
  ${media(p)}
  <div class="cvp-b"><p class="cv-type">${ic(TYPES[p.type].ic,'h-3.5 w-3.5')}${TYPES[p.type].n}</p>
@@ -89,7 +99,7 @@ function card(p,o){o=o||{};const a=C.profile(p.author)||{name:'?',color:'#666',h
   <p class="cv-k2">Relato${p.demo?' (exemplo)':' pessoal'}</p><p class="cvp-x">${esc(p.text)}</p>
   ${verified(p)}
   <div class="cvp-tags">${r?`<span class="pill on">${esc(r.n)}</span>`:''}${pl?`<button class="pill" data-a="cvplace" data-id="${pl.id}">${ic('pin','h-3.5 w-3.5')}${esc(pl.n)}</button>`:''}${p.type==='leitura'&&C.ref(p)&&C.ref(p).theme?`<span class="pill">${esc(C.ref(p).theme)}</span>`:''}</div>
-  ${R&&!o.preview?`<button class="cv-rel" data-a="cvles" data-r="${les}">${ic(R.ic,'h-4 w-4')}<span>Abrir atividade relacionada<b>Lição de ${esc(R.n)}</b></span>${ic('arrow','h-4 w-4')}</button>`:''}
+  ${R&&!o.preview?`<div class="cv-rels"><button class="cv-rel" data-a="cvles" data-r="${les}">${ic(R.ic,'h-4 w-4')}<span>Conteúdo relacionado<b>Lição de ${esc(R.n)}</b></span></button>${G?`<button class="cv-rel" data-a="cvmis" data-r="${les}" data-g="${G.id}">${ic('pad','h-4 w-4')}<span>Explorar missão relacionada<b>${esc(G.t)}</b></span></button>`:''}</div>`:''}
  </div>
  ${o.preview?'':`<footer class="cvp-a">
   <button class="cv-act${lk?' on':''}" data-a="cvlike" data-id="${p.id}" aria-pressed="${lk}" aria-label="Curtir. ${lc} curtida${lc==1?'':'s'}">${ic('heart','h-5 w-5')}<span>${lc}</span></button>
@@ -101,21 +111,13 @@ function card(p,o){o=o||{};const a=C.profile(p.author)||{name:'?',color:'#666',h
   `<button role="menuitem" data-a="cvhide" data-id="${p.id}">${ic('eye','h-4 w-4')}Ocultar publicação</button><button role="menuitem" data-a="cvrep" data-id="${p.id}">${ic('flag','h-4 w-4')}Denunciar</button><button role="menuitem" data-a="cvblock" data-id="${a.id}">${ic('lock','h-4 w-4')}Bloquear @${esc(a.handle)}</button>`}</div>
  </article>`}
 
+/* botão Seguir (mesma largura nos dois estados: não salta) */
+function folBtn(id,small){const fo=C.following(id);return `<button class="cv-fol${fo?' on':''}${small?' xs':''}" data-a="cvfollow" data-id="${id}" aria-pressed="${fo}">${fo?ic('check','h-4 w-4')+'Seguindo':ic('plus','h-4 w-4')+'Seguir'}</button>`}
 const empty=(t,d,btn)=>`<div class="cv-empty">${lume('think','h-[72px] w-[58px]',true)}<p class="cv-empty-t">${t}</p><p class="sub text-[14px]">${d}</p>${btn||''}</div>`;
 const note=()=>`<p class="cv-local">${ic('lock','h-4 w-4 shrink-0')}<span><b>Demonstração local.</b> Perfis de exemplo são fictícios. O que você publica, curte ou salva fica só neste navegador e ninguém mais vê.</span></p>`;
 
 /* ---------- telas ---------- */
 const VIEW={
-feed(s){const n=C.unseen();
- return `<header class="cv-top"><div class="min-w-0"><h1 class="h2">Comunidade Vision</h1><p class="sub mt-1">Descubra o que outras pessoas estão aprendendo.</p></div>
-  <div class="cv-tools"><button class="cv-ic" data-a="cvsearch" aria-label="Buscar">${ic('search','h-5 w-5')}</button>
-  <button class="cv-ic" data-a="cvnotif" aria-label="Notificações${n?': '+n+' nova'+(n>1?'s':''):''}">${ic('bell','h-5 w-5')}${n?`<span class="cv-dot">${n>9?'9+':n}</span>`:''}</button>
-  <button class="cv-ic cv-plus" data-a="cvnew" aria-label="Nova descoberta">${ic('plus','h-5 w-5')}</button></div></header>
- <div class="cv-lumi">${lume('happy','h-[58px] w-[48px]',true)}<p>${LUMI.feed}</p></div>
- <div class="cv-quick"><button data-a="cvmap">${ic('map','h-4 w-4')}Mapa de Descobertas</button><button data-a="cvsaved">${ic('mark','h-4 w-4')}Salvas</button><button data-a="cvme">${ic('user','h-4 w-4')}Meu perfil</button></div>
- <div class="cvf" role="tablist" aria-label="Filtrar publicações">${FILTERS.map(f=>`<button role="tab" data-a="cvfil" data-f="${f[0]}" aria-selected="${s.f===f[0]}" tabindex="${s.f===f[0]?0:-1}">${f[1]}</button>`).join('')}<span class="cvf-i" aria-hidden="true"></span></div>
- <div id="cvlist" role="tabpanel" aria-live="polite">${list(s)}</div>${note()}`},
-
 post(s){const p=C.post(s.id);if(!p)return empty('Publicação indisponível','Ela foi excluída ou ocultada.');
  const cs=C.comments(p.id);
  return `${card(p)}<section class="cv-cm" aria-labelledby="cvcm-h"><h2 id="cvcm-h" class="cv-h3">Comentários <span>${cs.length}</span></h2>
@@ -156,12 +158,16 @@ new(s){const d=s.draft;
   <div class="mt-4 grid grid-cols-2 gap-2.5"><button class="btn2" data-a="back">Editar</button><button class="btn" data-a="cvpub">Publicar neste aparelho</button></div>`},
 
 profile(s){const a=C.profile(s.id);if(!a)return empty('Perfil indisponível','');if(a.me)return VIEW.me(s);
- const bl=C.state.blocked.includes(a.id),fo=C.following(a.id),ps=bl?[]:C.posts({author:a.id});
+ const bl=C.state.blocked.includes(a.id),fo=C.following(a.id),all=bl?[]:C.posts({author:a.id}),t=s.t||'all',ps=t==='all'?all:all.filter(p=>p.type===t);
+ const pls=[...new Set(all.map(p=>p.place).filter(Boolean))].map(id=>PM[id]).filter(Boolean);
+ const PT=[['all','Publicações'],['lugar','Lugares'],['aprendizado','Descobertas'],['leitura','Leituras']];
  return `<section class="cv-pf">${av(a,'xl')}<h1 class="h2 mt-3">${esc(a.name)}</h1><p class="cvp-m">@${esc(a.handle)}</p>
   <p class="cv-fic">${ic('help','h-4 w-4 shrink-0')}Perfil fictício de demonstração: não é uma pessoa real.</p><p class="sub mt-2 text-[15px]">${esc(a.bio)}</p>
-  <p class="cv-stat"><b>${ps.length}</b> publicaç${ps.length==1?'ão':'ões'}</p>
-  ${bl?`<button class="btn2 mt-4" data-a="cvunblock" data-id="${a.id}">Desbloquear</button>`:`<button class="cv-fol${fo?' on':''}" data-a="cvfollow" data-id="${a.id}" aria-pressed="${fo}">${fo?ic('check','h-4 w-4')+'Seguindo':ic('plus','h-4 w-4')+'Seguir'}</button>`}</section>
-  ${bl?empty('Perfil bloqueado','Você não vê as publicações nem os comentários deste perfil.'):`<h2 class="cv-h3 mt-6">Publicações</h2>${ps.map(p=>card(p)).join('')}`}`},
+  <p class="cv-stat"><b>${all.length}</b> publicaç${all.length==1?'ão':'ões'}</p>
+  ${bl?`<button class="btn2 mt-4" data-a="cvunblock" data-id="${a.id}">Desbloquear</button>`:folBtn(a.id)}</section>
+  ${bl?empty('Perfil bloqueado','Você não vê as publicações nem os comentários deste perfil.'):`${pls.length?`<h2 class="cv-h3 mt-6">Lugares compartilhados</h2><div class="cv-pls wrap">${pls.map(p=>`<button data-a="cvplace" data-id="${p.id}"><span style="background:linear-gradient(140deg,${visC(p).a},${visC(p).b})">${ic(visIc(p),'h-5 w-5')}</span>${esc(p.n.split(' ·')[0])}</button>`).join('')}</div>`:''}
+  <div class="cv-ptab mt-6" role="tablist" aria-label="Filtrar publicações do perfil">${PT.map(([k,l])=>{const n=k==='all'?all.length:all.filter(p=>p.type===k).length;return `<button role="tab" data-a="cvptab" data-t="${k}" aria-selected="${t===k}">${l} <span class="tn">${n}</span></button>`}).join('')}</div>
+  ${ps.map(p=>card(p)).join('')||'<p class="sub mt-4 text-[14px]">Nada nesta seção.</p>'}`}`},
 
 me(){const my=C.posts({author:C.ME}),a=C.profile(C.ME),fol=C.state.follows.map(C.profile).filter(Boolean),bl=C.state.blocked.map(C.profile).filter(Boolean);
  return `<section class="cv-pf">${av(a,'xl')}<h1 class="h2 mt-3">${esc(a.name)}</h1><p class="cvp-m">Seu perfil na Comunidade Vision</p>
@@ -198,8 +204,19 @@ search(s){return `<h1 class="h2">Buscar</h1><form class="cv-sf" data-cvform="sea
 notif(){const L=C.state.notifs;return `<h1 class="h2">Notificações</h1><p class="sub mt-1">Somente o que aconteceu neste aparelho.</p>
  <ul class="cv-nl">${L.map(n=>`<li class="${n.seen?'':'new'}">${n.go?`<button data-a="cvgo" data-n="${n.id}">`:'<div>'}<span class="cv-ndot" aria-hidden="true"></span><span class="min-w-0 flex-1">${esc(n.t)}<span class="cvp-m block">${ago(n.ts)}</span></span>${n.go?'</button>':'</div>'}</li>`).join('')||`<li class="sub text-[14px]">Nenhuma notificação ainda.</li>`}</ul>`}};
 
+/* community.feed: mesmo feed, desenhado dentro da aba Comunidade (sem segunda implementação) */
+function panel(){const s=FEED,n=C.unseen();
+ return `<div class="cv cv-panel" data-cv="feed">
+ <div class="cv-bar2"><button class="cv-srch" data-a="cvsearch">${ic('search','h-5 w-5')}<span>Buscar descobertas, lugares, perfis</span></button>
+  <button class="cv-ic" data-a="cvnotif" aria-label="Notificações${n?': '+n+' nova'+(n>1?'s':''):''}">${ic('bell','h-5 w-5')}${n?`<span class="cv-dot">${n>9?'9+':n}</span>`:''}</button>
+  <button class="cv-ic cv-plus" data-a="cvnew" aria-label="Nova descoberta">${ic('plus','h-5 w-5')}</button></div>
+ <nav class="cv-short" aria-label="Atalhos da comunidade"><button data-a="cvsaved">${ic('mark','h-5 w-5')}<span>Salvas</span></button><button data-a="cvme">${ic('user','h-5 w-5')}<span>Meu perfil</span></button><button data-a="cvmap" aria-label="Mapa de Descobertas">${ic('map','h-5 w-5')}<span>Mapa</span></button></nav>
+ <div class="cvf" role="tablist" aria-label="Filtrar publicações">${FILTERS.map(f=>`<button role="tab" data-a="cvfil" data-f="${f[0]}" aria-selected="${s.f===f[0]}" tabindex="${s.f===f[0]?0:-1}">${f[1]}</button>`).join('')}<span class="cvf-i" aria-hidden="true"></span></div>
+ <div id="cvlist" role="tabpanel" aria-live="polite">${list(s)}</div>${note()}</div>`}
+function panelAfter(){requestAnimationFrame(()=>{slide(false);AFTER.feed(FEED)});loadImgs()}
+
 const AFTER={
- feed(s){slide(false);const n=s.flash;if(n){const el=document.querySelector(`.cvp[data-id="${n}"]`);s.flash=null;if(el&&!calm())el.animate([{opacity:0,translate:'0 14px'},{opacity:1,translate:'0 0'}],{duration:420,easing:spring()})}},
+ feed(s){slide(false);const n=s.flash;if(n)requestAnimationFrame(()=>{const e=document.querySelector(`.cvp[data-id="${n}"]`);if(e)e.scrollIntoView({block:'center',behavior:'auto'})});if(n){const el=document.querySelector(`.cvp[data-id="${n}"]`);s.flash=null;if(el&&!calm())el.animate([{opacity:0,translate:'0 14px'},{opacity:1,translate:'0 0'}],{duration:420,easing:spring()})}},
  post(s){if(s.focus){const i=$('#cvct');if(i)i.focus();s.focus=false}},
  new(s){const t=$('#cvtx');if(t){t.addEventListener('input',()=>{$('#cvn').textContent=t.value.length;s.draft.text=t.value})}
   const f=$('#cvfile');if(f)f.addEventListener('change',()=>{const x=f.files&&f.files[0];if(x)pickPhoto(x)})},
@@ -272,16 +289,19 @@ function openMap(id){const st=cur();visMap(id);BK=()=>{try{visStop&&visStop()}ca
 
 /* ---------- ações ---------- */
 Object.assign(A,{
- cvopen(){const y=sc.scrollTop;open(()=>{go('exp');requestAnimationFrame(()=>{sc.scrollTop=y})},'Explorar')},
- cvfromvis(b){const id=b.dataset.id,o=b.dataset.o||'map';open(()=>{VS.src=VS.src||'map';visDiscover(id,o)},'Descoberta')},
+ cvopen(){toFeed()},
+ cvfromvis(){toFeed()},
+ cvmural(b){push({v:'post',id:b.dataset.id})},
+ cvmis(b){const r=b.dataset.r,g=b.dataset.g;C.seen('lessons',r);checkAch();try{A.rg({dataset:{r,g}})}catch(e){toast('Não foi possível abrir a missão.')}},
+ cvptab(b){const s=cur();if(s.v!=='profile')return;s.t=b.dataset.t;tap();draw(true)},
  cvsharevis(b){const id=b.dataset.id,o=b.dataset.o||'map',ph=VS&&VS.photo&&VS.src==='cam'?VS.photo.blob:null;
   open(()=>visDiscover(id,o),'Descoberta',{v:'new',step:2,draft:{type:'lugar',place:id,suggested:o==='demo'||o==='ai',ok:false,text:'',visPhoto:ph}})},
- cvfil(b){const s=cur();if(s.v!=='feed'||s.f===b.dataset.f)return;s.f=b.dataset.f;tap();
+ cvfil(b){const s=FEED;if(s.f===b.dataset.f)return;s.f=b.dataset.f;tap();
   $$('.cvf [role=tab]').forEach(t=>{const on=t.dataset.f===s.f;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});slide(true);
   const l=$('#cvlist');l.innerHTML=list(s);loadImgs();if(!calm())l.animate([{opacity:0,translate:'0 8px'},{opacity:1,translate:'0 0'}],{duration:260,easing:'ease-out'})},
  cvlike(b){const on=C.toggleLike(b.dataset.id);tap();refreshCard(b.dataset.id);pop1(document.querySelector(`.cvp[data-id="${b.dataset.id}"] [data-a=cvlike]`))},
  cvmark(b){const id=b.dataset.id,on=C.toggleMark(id);tap();if(on)toast('Lumiri: '+LUMI.keep);else toast('Removido de Minhas descobertas salvas');
-  if(cur().v==='saved'){draw(true);return}refreshCard(id);pop1(document.querySelector(`.cvp[data-id="${id}"] [data-a=cvmark]`))},
+  if(cur().v==='saved'){redraw();return}refreshCard(id);pop1(document.querySelector(`.cvp[data-id="${id}"] [data-a=cvmark]`))},
  cvshare(b){const p=C.post(b.dataset.id);if(p)share(p)},
  cvpost(b){push({v:'post',id:b.dataset.id,focus:true})},
  cvprof(b){if(b.dataset.id===C.ME)return push({v:'me'});push({v:'profile',id:b.dataset.id})},
@@ -291,19 +311,21 @@ Object.assign(A,{
  cvonmap(b){openMap(b.dataset.id)},
  cvfollow(b){const id=b.dataset.id,on=C.toggleFollow(id),a=C.profile(id);tap();
   if(on)C.notif('Você começou a seguir '+a.name+' (perfil fictício)',{v:'profile',id});
-  toast(on?'Agora você segue '+a.name+'. As publicações aparecem em Seguindo.':'Você deixou de seguir '+a.name+'.');draw(true)},
+  toast(on?'Agora você segue '+a.name+'. As publicações aparecem em Seguindo.':'Você deixou de seguir '+a.name+'.');
+  $$(`[data-a=cvfollow][data-id="${id}"]`).forEach(x=>{x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);x.innerHTML=on?ic('check','h-4 w-4')+'Seguindo':ic('plus','h-4 w-4')+'Seguir';if(!calm())x.animate([{scale:.94},{scale:1}],{duration:320,easing:spring()})});
+  if(live()&&cur().v==='me')draw(true);else if(!live()&&FEED.f==='seg'){const l=$('#cvlist');if(l){l.innerHTML=list(FEED);loadImgs()}}},
  cvmenu(b){const m=document.getElementById('cvm-'+b.dataset.id);if(!m)return;const was=!m.hidden;closeMenus();if(was)return;m.hidden=false;b.setAttribute('aria-expanded','true');const f=m.querySelector('button');if(f)f.focus()},
  cvhide(b){C.state.hidden.push(b.dataset.id);C.save();toast('Publicação ocultada neste aparelho.');refreshCard(b.dataset.id)},
  cvrep(b){const m=b.closest('.cv-menu');m.innerHTML=`<p class="cv-k2 px-3 pt-2">Motivo da denúncia</p>${['Informação falsa','Conteúdo ofensivo','Dados pessoais expostos','Outro motivo'].map(r=>`<button role="menuitem" data-a="cvrep2" data-id="${b.dataset.id}" data-r="${r}">${r}</button>`).join('')}`;m.querySelector('button').focus()},
  cvrep2(b){C.report(b.dataset.id,b.dataset.r);toast('Denúncia registrada neste aparelho e publicação ocultada. Com um servidor, ela iria para a moderação.');refreshCard(b.dataset.id)},
- cvblock(b){const a=C.profile(b.dataset.id);C.block(b.dataset.id);toast('Você bloqueou '+a.name+'. Desbloqueie em Meu perfil.');draw(true)},
- cvunblock(b){C.unblock(b.dataset.id);toast('Perfil desbloqueado.');draw(true)},
+ cvblock(b){const a=C.profile(b.dataset.id);C.block(b.dataset.id);toast('Você bloqueou '+a.name+'. Desbloqueie em Meu perfil.');redraw()},
+ cvunblock(b){C.unblock(b.dataset.id);toast('Perfil desbloqueado.');redraw()},
  async cvdel(b){const m=b.closest('.cv-menu');if(!b.dataset.sure){b.dataset.sure='1';b.innerHTML=ic('trash','h-4 w-4')+'Toque de novo para excluir';return}
-  closeMenus();await C.remove(b.dataset.id);toast('Publicação excluída.');if(cur().v==='post'){pop();return}draw(true)},
+  closeMenus();await C.remove(b.dataset.id);toast('Publicação excluída.');if(live()&&cur().v==='post'){pop();return}redraw()},
  cvdelc(b){C.delComment(b.dataset.c);toast('Comentário excluído.');draw(true)},
  cvgo(b){const n=C.state.notifs.find(x=>x.id===b.dataset.n);if(n&&n.go)push(Object.assign({},n.go))},
  async cvclear(b){if(!b.dataset.sure){b.dataset.sure='1';b.innerHTML=ic('trash','h-4 w-4')+'Toque de novo para apagar tudo';return}
-  await C.clearAll();Object.keys(URLS).forEach(k=>{URL.revokeObjectURL(URLS[k]);delete URLS[k]});toast('Dados da Comunidade Vision apagados deste navegador.');NAV.stack=[{v:'feed',f:'para'}];draw()},
+  await C.clearAll();Object.keys(URLS).forEach(k=>{URL.revokeObjectURL(URLS[k]);delete URLS[k]});toast('Dados da Comunidade Vision apagados deste navegador.');FEED.f='para';toFeed();mural()},
  /* editor */
  cvnew(b){const pl=b&&b.dataset&&b.dataset.place;push(pl?{v:'new',step:2,draft:{type:'lugar',place:pl,text:''}}:{v:'new',step:1,draft:{type:null,text:''}})},
  cvtype(b){const s=cur();s.draft.type=b.dataset.t;tap();push({v:'new',step:2,draft:s.draft})},
@@ -315,7 +337,7 @@ Object.assign(A,{
  async cvpub(b){const s=cur(),d=s.draft;if(b.disabled)return;b.disabled=true;
   try{const r=await C.create(d,d.photo);C.notif('Você publicou uma descoberta'+(placeOf(r.post)?' sobre '+placeOf(r.post).n:''),{v:'post',id:r.post.id});
    checkAch();toast('Lumiri: '+LUMI.keep+(r.imgErr?' (A foto não pôde ser guardada.)':''));try{FX.play&&FX.play('done')}catch(e){}
-   while(NAV.stack.length&&cur().v==='new')NAV.stack.pop();if(!NAV.stack.length||cur().v!=='feed')NAV.stack.push({v:'feed',f:'para'});const f=cur();f.f='para';f.flash=r.post.id;f.y=0;draw()}
+   toFeed({f:'para',flash:r.post.id});mural()}
   catch(e){b.disabled=false;toast('Não foi possível publicar: '+(e.message||'erro desconhecido'))}}});
 
 /* formulários (comentário, editor, busca) */
@@ -327,7 +349,19 @@ document.addEventListener('submit',e=>{const f=e.target.closest('[data-cvform]')
 /* setas ← → nos filtros */
 document.addEventListener('keydown',e=>{const t=e.target.closest&&e.target.closest('.cvf [role=tab]');if(!t||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();
  const ts=[...t.parentNode.querySelectorAll('[role=tab]')],i=ts.indexOf(t),n=e.key==='Home'?0:e.key==='End'?ts.length-1:(i+(e.key==='ArrowRight'?1:-1)+ts.length)%ts.length;ts[n].focus();ts[n].click()});
-addEventListener('resize',()=>{if(cur()&&cur().v==='feed'&&view==='in')slide(false)});
+addEventListener('resize',()=>{if(view==='com')slide(false)});
 
-window.SapCV={open,get nav(){return NAV},get state(){return cur()},ACHS,checkAch,draw};
+/* mural da comunidade dentro do cartão SApólis Vision: reutiliza os mesmos dados (CVData) */
+function tile(p,big){const a=C.profile(p.author)||{},pl=placeOf(p),r=C.ref(p),lc=C.likeCount(p.id);
+ const th=p.img?`<img data-cvimg="${esc(p.img)}" alt="">`:p.type==='leitura'&&r?`<span class="cvm-cov" style="--a:${(routeOf(p)||{a:'#4C1D95'}).a}"><b>${esc(r.t)}</b></span>`:pl?`<span class="vart" style="${visCol(pl)}">${visArt(pl.id)}</span>`:`<span class="cvm-cov" style="--a:${(routeOf(p)||{a:'#4C1D95'}).a}">${ic('spark','h-5 w-5')}</span>`;
+ return `<button class="cvm-t${big?' big':''}" data-a="cvmural" data-id="${p.id}" aria-label="Publicação de ${esc(a.name)}${a.demo?' (perfil fictício)':''}${pl?' em '+esc(pl.n):''}: ${esc(p.text.slice(0,90))}">
+  <span class="cvm-th" aria-hidden="true">${th}</span><span class="cvm-b" aria-hidden="true"><span class="cvm-who">@${esc(a.handle)}${a.demo?' · exemplo':''}</span><span class="cvm-x">${esc(p.title||p.text)}</span><span class="cvm-l">${ic('heart','h-3.5 w-3.5')}${lc}${pl?` · ${esc(pl.n.split(' ·')[0])}`:''}</span></span></button>`}
+function mural(){const el=document.getElementById('cv-mural');if(!el)return;const L=C.posts({filter:'para'}).slice(0,3);
+ el.innerHTML=`<div class="cvm"><div class="cvm-top"><div class="min-w-0"><h3 class="cvm-h">O mural da comunidade</h3><p class="cvm-s">Descobertas, leituras e aprendizados sobre São Paulo. Perfis de exemplo são fictícios.</p></div></div>
+  ${L.length?`<div class="cvm-g">${L.map((p,i)=>tile(p,i===0)).join('')}</div>`:''}
+  <button data-a="cvopen" class="cvm-go">${ic('com','h-5 w-5')}Ver mais na comunidade${ic('arrow','h-4 w-4')}</button></div>`;loadImgs()}
+mural();
+{const e0=RV.exp;RV.exp=function(){const r=e0.apply(this,arguments);mural();return r}}
+
+window.SapCV={open,toFeed,panel,panelAfter,mural,get nav(){return NAV},get state(){return cur()},get feed(){return FEED},ACHS,checkAch,draw};
 })();

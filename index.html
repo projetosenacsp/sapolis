@@ -749,7 +749,7 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
 .dark .stp button[aria-current=step]{background:#F5F4F8;color:#17151D}
 .dark .tplay{background:rgba(245,244,248,.95);color:#17151D}
 </style>
-<link rel="stylesheet" href="lab/lab.css">
+<link rel="stylesheet" href="lab/lab.css?v=20261204c">
 <link rel="stylesheet" href="ilha/ilha.css">
 <link rel="stylesheet" href="motion/motion.css">
 <link rel="stylesheet" href="onboarding/onboarding.css">
@@ -757,8 +757,8 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
 <link rel="stylesheet" href="ui/carrossel.css">
 <link rel="stylesheet" href="ui/vivo.css">
 <link rel="stylesheet" href="ui/missoes.css">
-<link rel="stylesheet" href="ui/cvision.css">
-<link rel="stylesheet" href="ui/biblioteca.css">
+<link rel="stylesheet" href="ui/cvision.css?v=20261204c">
+<link rel="stylesheet" href="ui/biblioteca.css?v=20261204c">
 <link rel="stylesheet" href="ui/noir.css">
 </head>
 <body>
@@ -849,7 +849,7 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
       <div id="cont" class="mt-4 grid gap-3"></div>
       <!-- SAPÓLIS VISION: entrada (câmera + mapa) -->
       <section id="vis-entry" aria-labelledby="vis-h"></section>
-      <h2 class="h2 mt-10 text-[24px]">São Paulo em 7 Rotas</h2>
+      <h2 class="h2 mt-10 text-[24px]">Descubra São Paulo em 7 Rotas</h2>
       <div id="catrow" class="-mx-5 mt-4 flex snap-x gap-3 overflow-x-auto px-5 pb-2" style="scrollbar-width:none"></div>
       <h2 class="h2 mt-10 text-[24px]">Para você</h2>
       <div id="recs" class="mt-4 grid gap-3"></div>
@@ -1875,8 +1875,9 @@ function visEntry(){return `<h2 id="vis-h" class="h2 mt-10 text-[24px]">Descubra
   <div class="mt-3 flex items-end gap-3">${lume('happy','h-[86px] w-[70px]',true)}<p class="vbub">Que tal descobrir o que São Paulo pode ensinar hoje?</p></div>
   <h3 class="mt-4 text-[21px] leading-tight">Fotografe ou encontre um lugar e transforme a cidade em aula.</h3>
   <div class="mt-4 grid grid-cols-2 gap-2.5"><button data-a="vcam" class="vbtn"><span>${ic('camera','h-5 w-5')}</span>Explorar pela câmera</button><button data-a="vmap" class="vbtn"><span>${ic('map','h-5 w-5')}</span>Explorar no mapa</button></div>
-  <button data-a="cvopen" class="vbtn vcv mt-2.5 w-full"><span>${ic('com','h-5 w-5')}</span>Explorar Comunidade Vision</button>
-  <button data-a="vhow" class="mt-3 text-[13px] font-semibold text-white/85 underline underline-offset-2">Como funciona e privacidade</button></div>`}
+  </div>
+ <div id="cv-mural" class="mt-7"></div>
+ <button data-a="vhow" class="vhow-b mt-3"><span class="vhow-i">${ic('lock','h-5 w-5')}</span><span class="min-w-0 flex-1"><b>Como funciona e privacidade</b><small>Câmera, mapa e seus dados</small></span>${ic('arrow','h-4 w-4')}</button>`}
 
 /* ---------- Tela 1 · Descobrir (apresentação + privacidade) ---------- */
 function visHow(back){screen(`${bk(back?'Câmera':'Explorar')}<div class="flex items-end gap-3">${lume()}<div class="obb">Que tal descobrir o que São Paulo pode ensinar hoje?</div></div>
@@ -1884,7 +1885,7 @@ function visHow(back){screen(`${bk(back?'Câmera':'Explorar')}<div class="flex i
  <div class="mt-5 grid gap-3">
   <button data-a="vcam" class="glass press flex items-start gap-4 rounded-[24px] p-4 text-left"><span class="hex grid h-12 w-12 shrink-0 place-items-center text-white" style="background:var(--g)">${ic('camera','h-6 w-6')}</span><span><b class="block text-[17px]">Pela câmera</b><span class="sub block text-[14px]">Fotografe um lugar ou escolha uma foto da galeria. Você confirma a foto e o lugar antes de estudar.</span></span></button>
   <button data-a="vmap" class="glass press flex items-start gap-4 rounded-[24px] p-4 text-left"><span class="hex grid h-12 w-12 shrink-0 place-items-center text-white" style="background:var(--g)">${ic('map','h-6 w-6')}</span><span><b class="block text-[17px]">No mapa</b><span class="sub block text-[14px]">Navegue por ${PL.length} lugares educativos de São Paulo e filtre por disciplina.</span></span></button>
-  <button data-a="cvopen" class="glass press flex items-start gap-4 rounded-[24px] p-4 text-left"><span class="hex grid h-12 w-12 shrink-0 place-items-center text-white" style="background:var(--g)">${ic('com','h-6 w-6')}</span><span><b class="block text-[17px]">Comunidade Vision</b><span class="sub block text-[14px]">Veja e compartilhe descobertas, aprendizados e leituras. Demonstração: tudo fica só neste navegador.</span></span></button></div>
+  <button data-a="cvopen" class="glass press flex items-start gap-4 rounded-[24px] p-4 text-left"><span class="hex grid h-12 w-12 shrink-0 place-items-center text-white" style="background:var(--g)">${ic('com','h-6 w-6')}</span><span><b class="block text-[17px]">Comunidade</b><span class="sub block text-[14px]">Veja e compartilhe descobertas, aprendizados e leituras na aba Comunidade. Demonstração: tudo fica só neste navegador.</span></span></button></div>
  <div class="glass card mt-6 !p-4"><h2 class="text-[17px] font-bold">Reconhecimento automático</h2><p class="sub mt-1.5 text-[14px]">${VISION.available()?'Conectado: a foto é enviada ao serviço de reconhecimento somente depois que você confirmar.':'Ainda não está conectado nesta versão. Depois de fotografar, você escolhe o lugar na lista. O <b>modo demonstrativo</b> mostra o fluxo completo com lugares pré-cadastrados.'}</p></div>
  <div class="glass card mt-3 !p-4"><h2 class="text-[17px] font-bold">Privacidade</h2><ul class="mt-2 grid gap-2 text-[14px] leading-snug">
   <li class="flex gap-2">${ic('check','h-5 w-5 lil shrink-0')}<span>A câmera e a localização só são ativadas quando você toca no botão correspondente.</span></li>
@@ -2013,7 +2014,7 @@ function visDiscover(id,origin,conf){const p=PM[id];if(!p)return;visit('place',i
  <button class="btn mt-6 w-full" data-a="vles" data-r="${r}">Explorar ${R.n}${ic('arrow','h-4 w-4')}</button>
  <div class="mt-2.5 grid grid-cols-2 gap-2.5"><button class="btn2" data-a="vhist" aria-expanded="false" aria-controls="vhist">Conhecer a história</button><button class="btn2" data-a="vonmap" data-id="${id}">${ic('map','h-4 w-4')}Ver no mapa</button></div>
  <button class="btn2 mt-2.5 w-full" data-a="cvsharevis" data-id="${id}" data-o="${origin}">${ic('com','h-4 w-4')}Compartilhar descoberta</button>
- <button class="mt-3 w-full text-center text-[13.5px] font-semibold lil underline underline-offset-2" data-a="cvfromvis" data-id="${id}" data-o="${origin}">Ver o que a Comunidade Vision descobriu</button>
+ <button class="mt-3 w-full text-center text-[13.5px] font-semibold lil underline underline-offset-2" data-a="cvfromvis" data-id="${id}" data-o="${origin}">Ver descobertas na comunidade</button>
  <div id="vhist" class="glass card mt-4 !p-4" hidden><h3 class="text-[17px] font-bold">História</h3><p class="sub mt-2 text-[14.5px]">${p.h}</p></div>`,'exp',()=>from=='cam'?visCam():visMap())}
 
 Object.assign(A,{
@@ -2262,7 +2263,7 @@ setTimeout(()=>{if(cur=='idle'&&FLOW.state=='app')notify('Bruno ganhou 40 XP e p
 </script>
 <!-- SApólis Lab: Comunidade (Missões | Equipes | Evolução), missões e Estúdio -->
 <script src="lab/mecanicas.js"></script>
-<script src="lab/lab.js"></script>
+<script src="lab/lab.js?v=20261204c"></script>
 <!-- Ilha dinâmica: central de Recentes, Avisos, Música e Progresso -->
 <script src="ilha/ilha.js"></script>
 <!-- Movimento: molas no toque, na barra, nos balões e nas transições -->
@@ -2272,8 +2273,8 @@ setTimeout(()=>{if(cur=='idle'&&FLOW.state=='app')notify('Bruno ganhou 40 XP e p
 <script src="ui/carrossel.js"></script>
 <script src="ui/vivo.js"></script>
 <script src="ui/missoes.js"></script>
-<script src="ui/biblioteca.js"></script>
-<script src="ui/cvision-data.js"></script>
-<script src="ui/cvision.js"></script>
+<script src="ui/biblioteca.js?v=20261204c"></script>
+<script src="ui/cvision-data.js?v=20261204c"></script>
+<script src="ui/cvision.js?v=20261204c"></script>
 </body>
 </html>

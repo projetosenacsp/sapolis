@@ -57,18 +57,27 @@ const putDrafts=a=>{try{localStorage.setItem(DK,JSON.stringify(a));return true}c
 /* =========================================================
    COMUNIDADE
    ========================================================= */
-let TAB=(()=>{try{return localStorage.getItem('sapLabTab')||'mis'}catch(e){return'mis'}})(),seenCom=false,seenPod=false;
-const TABS=[['mis','Missões'],['eq','Equipes'],['evo','Evolução']];
+let TAB=(()=>{try{return localStorage.getItem('sapLabTab')||'cv'}catch(e){return'cv'}})(),seenCom=false,seenPod=false;
+/* Comunidade Vision é a seção principal; Missões, Equipes e Evolução continuam como seções internas */
+const TABS=[['cv','Comunidade'],['mis','Missões'],['eq','Equipes'],['evo','Evolução']];
+const hasCV=()=>!!(window.SapCV&&SapCV.panel);
 const stOf=m=>lab().p[m.id]||{i:0};
 const pctOf=m=>{const s=stOf(m);return s.done?100:Math.round(s.i/(m.etapas.length+1)*100)};
 
 function labCom(){const enter=view!=='com';lab();
- $l('#v-com').innerHTML=`<header class="lc-head ${enter&&!seenCom?'lc-in':''}"><div class="min-w-0"><h2 class="h2">Aprender é melhor juntos.</h2><p class="sub mt-1.5">Explore desafios, compartilhe ideias e evolua.</p></div>${lume('think','h-[78px] w-[62px]',1)}</header>
+ $l('#v-com').innerHTML=`<header class="lc-head ${enter&&!seenCom?'lc-in':''}"><div class="min-w-0"><h2 class="h2">Aprender é melhor juntos.</h2><p class="sub mt-1.5">Explore descobertas, compartilhe ideias e evolua.</p></div>${lume('think','h-[78px] w-[62px]',1)}</header>
  <div class="lseg lc-seg" role="tablist" aria-label="Áreas da Comunidade" style="--ix:${TABS.findIndex(t=>t[0]==TAB)}"><span class="lseg-th" aria-hidden="true"></span>${TABS.map(t=>`<button class="lseg-b" role="tab" id="lct-${t[0]}" data-a="lctab" data-t="${t[0]}" aria-selected="${t[0]==TAB}" aria-controls="lcp" tabindex="${t[0]==TAB?0:-1}">${t[1]}</button>`).join('')}</div>
  <div id="lcp" role="tabpanel" aria-labelledby="lct-${TAB}" class="${enter&&!seenCom?'lc-in':''}"></div>`;
- panel(enter);seenCom=true}
+ panel(enter);seenCom=true;requestAnimationFrame(()=>segThumb(false))}
+/* indicador violeta medido: desliza até a seção ativa (larguras diferentes) */
+function segThumb(anim){const s=$l('.lc-seg'),b=s&&s.querySelector('[aria-selected=true]'),t=s&&s.querySelector('.lseg-th');if(!b||!t||!b.offsetWidth)return;
+ t.style.transition=anim&&!FX.calm()?'':'none';t.style.width=b.offsetWidth+'px';t.style.translate=b.offsetLeft+'px 0';if(!anim){void t.offsetWidth;t.style.transition=''}
+ const l=b.offsetLeft-12,r=b.offsetLeft+b.offsetWidth+12;if(l<s.scrollLeft||r>s.scrollLeft+s.clientWidth)s.scrollTo({left:l,behavior:FX.calm()?'auto':'smooth'})}
+addEventListener('resize',()=>{if(view==='com')segThumb(false)});
 
-function panel(enter){const p=$l('#lcp');if(!p)return;p.setAttribute('aria-labelledby','lct-'+TAB);p.innerHTML=TAB=='eq'?pEq():TAB=='evo'?pEvo():pMis();if(TAB=='evo')podFx(enter)}
+function panel(enter){const p=$l('#lcp');if(!p)return;if(TAB=='cv'&&!hasCV())TAB='mis';p.setAttribute('aria-labelledby','lct-'+TAB);
+ if(TAB=='cv'){p.innerHTML=SapCV.panel();SapCV.panelAfter();return}
+ p.innerHTML=TAB=='eq'?pEq():TAB=='evo'?pEvo():pMis();if(TAB=='evo')podFx(enter)}
 
 const mini=(m,{draft}={})=>{const pc=draft?0:pctOf(m),s=draft?null:stOf(m);return `<button class="lc-mini press" ${draft?`data-a="lsedit" data-d="${m.id}"`:`data-a="lxopen" data-m="${m.id}"`} aria-label="${esc(m.titulo)}${draft?', rascunho':', '+pc+'% concluída'}">
  <span class="lc-mini-art"><img src="${IMG(m.area)}" alt="" decoding="async"></span><span class="lc-mini-tag">${draft?'Rascunho':(m.demo?'Demonstrativa':AREAS[m.area])}</span>
@@ -98,6 +107,7 @@ function pEvo(){const L=lab(),done=Object.values(L.p).filter(x=>x&&x.done).lengt
  const rk=[...FR.map(r=>({n:r[0],xp:r[1]})),{n:me(),xp:S.wk,me:1}].sort((a,b)=>b.xp-a.xp),pos=rk.findIndex(r=>r.me),ahead=pos>0?rk[pos-1]:null;
  const col=(r,p)=>`<li class="pcol p${p}" style="--d:${3-p}" aria-label="${p}º lugar: ${esc(r.n)}, ${r.xp} XP">${p==1?`<span class="pcrown" aria-hidden="true">${ic('crown','h-6 w-6')}</span>`:''}<span class="pav ${r.me?'me':''}" aria-hidden="true">${esc(r.n[0].toUpperCase())}</span><p class="pnm" aria-hidden="true">${esc(r.n)}</p><p class="pxp tn" aria-hidden="true">${r.xp} XP</p><div class="pblk" aria-hidden="true"><b>${p}</b></div></li>`;
  return `<div class="lc-stats lc-st" style="--d:0"><div class="lc-stat"><span class="lc-si" style="--c:#7C3AED">${ic('star','h-4 w-4')}</span><b class="tn">${S.wk}</b><span>XP na semana</span></div><div class="lc-stat"><span class="lc-si" style="--c:#F97316">${ic('flame','h-4 w-4')}</span><b class="tn">${streak()}</b><span>dias seguidos</span></div><div class="lc-stat"><span class="lc-si" style="--c:#10B981">${ic('check','h-4 w-4')}</span><b class="tn">${done}</b><span>missões feitas</span></div></div>
+ <div class="lc-acts lc-st" style="--d:1"><button class="lc-act press" data-a="lxopen" data-m="${DEMO.id}">${ic('play','h-5 w-5')}<span>Retomar missão</span></button><button class="lc-act press" data-a="nav" data-k="bib">${ic('book','h-5 w-5')}<span>Revisar conteúdos</span></button></div>
  <div class="lsec lc-st" style="--d:1"><h3>Para revisar</h3></div>
  <div class="lc-box lc-st" style="--d:1">${rv.length?`<ul class="lc-rv">${rv.map(t=>`<li>${ic('bolt','h-4 w-4 lil')}<span>${esc(t)}</span></li>`).join('')}</ul>`:`<p class="sub">Nada para revisar ainda. Os conceitos que você errar nas missões aparecem aqui.</p>`}</div>
  <div class="lsec lc-st" style="--d:2"><h3>Conquistas recentes</h3></div>
@@ -112,8 +122,8 @@ function pEvo(){const L=lab(),done=Object.values(L.p).filter(x=>x&&x.done).lengt
 function podFx(enter){if(seenPod)return;seenPod=true;FX.play('podium');if(!FX.calm())setTimeout(()=>{const a=$l('#v-com .p1 .pav');if(a&&view=='com')FX.burst(a,18)},1250)}
 
 function setTab(t,focus){if(!TABS.some(x=>x[0]==t)||t==TAB)return;const s=$l('.lc-seg'),o=TABS.findIndex(x=>x[0]==TAB),n=TABS.findIndex(x=>x[0]==t);TAB=t;try{localStorage.setItem('sapLabTab',t)}catch(e){}
- if(s){s.style.setProperty('--ix',o);requestAnimationFrame(()=>requestAnimationFrame(()=>s.style.setProperty('--ix',n)));s.querySelectorAll('[role=tab]').forEach(b=>{const on=b.dataset.t==t;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;if(on&&focus)b.focus()})}
- FX.tap();panel(false)}
+ if(s){s.querySelectorAll('[role=tab]').forEach(b=>{const on=b.dataset.t==t;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;if(on&&focus)b.focus()});segThumb(true)}
+ FX.tap();panel(false);const p=$l('#lcp');if(p&&!FX.calm())p.animate([{opacity:0,translate:`${n>o?16:-16}px 0`},{opacity:1,translate:'0 0'}],{duration:300,easing:getComputedStyle(document.documentElement).getPropertyValue('--spring').trim()||'ease-out'})}
 
 document.addEventListener('keydown',e=>{const b=e.target.closest&&e.target.closest('.lc-seg [role=tab]');if(!b)return;const i=TABS.findIndex(t=>t[0]==b.dataset.t);
  let j=e.key=='ArrowRight'?i+1:e.key=='ArrowLeft'?i-1:e.key=='Home'?0:e.key=='End'?TABS.length-1:null;if(j==null)return;e.preventDefault();j=(j+TABS.length)%TABS.length;setTab(TABS[j][0],true)});
@@ -354,9 +364,11 @@ Object.assign(A,{
 
 /* integração: a aba Comunidade passa a ser o hub do Lab (o rCom original continua no index.html, sem uso) */
 RV.com=labCom;
+{const nav0=A.nav;A.nav=b=>{if(b&&b.dataset&&b.dataset.k=='com'&&hasCV()){TAB='cv';try{localStorage.setItem('sapLabTab','cv')}catch(e){}}nav0(b)}}
 /* histórico da ilha: missões têm tipo próprio ('lab' já é o Laboratório de Redação). Converte entradas antigas. */
 HOPEN.mis=v=>{const m=findM(v);if(m)intro(m,false)};
 if(Array.isArray(S.hist)&&S.hist.some(h=>h.k=='lab'&&findM(h.v))){S.hist.forEach(h=>{if(h.k=='lab'&&findM(h.v)){const m=findM(h.v);h.k='mis';h.kw=m.kw;h.img=IMG(m.area)}});save()}
 if(typeof view!=='undefined'&&view==='com')labCom();
-window.SapLab={DEMO,labCom,validate,toMission};
+window.SapLab={DEMO,labCom,validate,toMission,panel:()=>panel(false),setTab:t=>setTab(t),get tab(){return TAB},
+ showFeed(){TAB='cv';try{localStorage.setItem('sapLabTab','cv')}catch(e){}go('com')}};
 })();

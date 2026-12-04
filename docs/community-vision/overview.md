@@ -12,7 +12,7 @@ A Comunidade Vision é uma rede social educativa **demonstrativa**. Ela é uma e
 | Item | Situação |
 |---|---|
 | SApólis Vision (câmera, mapa, descoberta, lições) | Continua igual. Ganhou apenas pontos de entrada. |
-| Comunidade tradicional (aba Comunidade) | Não foi tocada. |
+| Comunidade (aba Comunidade) | Desde 04/12/2026 o feed é a seção principal da aba, e Missões, Equipes e Evolução continuam como seções internas. Veja [integration](integration.md). |
 | Barra inferior com 5 abas | Sem aba nova. A Comunidade Vision é uma tela interna. |
 | Lumiri, identidade violeta, XP, áudio, fluxo de primeiro acesso | Preservados. |
 
@@ -42,3 +42,4 @@ A Comunidade Vision é uma rede social educativa **demonstrativa**. Ela é uma e
 | [privacy-and-safety](privacy-and-safety.md) | Privacidade e segurança |
 | [backend-roadmap](backend-roadmap.md) | Plano para um servidor |
 | [testing](testing.md) | Testes |
+| [integration](integration.md) | Integração com "Aprender é melhor juntos" (04/12/2026) |

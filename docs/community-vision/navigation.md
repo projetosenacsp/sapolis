@@ -1,3 +1,5 @@
+> **Atualizado em 04/12/2026:** o feed agora fica dentro da aba Comunidade. A tabela abaixo descreve a versão anterior; a navegação atual está em [integration](integration.md).
+
 # Navegação
 
 ## Entradas
