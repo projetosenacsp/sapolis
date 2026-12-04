@@ -1,0 +1,64 @@
+/* =========================================================
+   SApólis · Interface viva (03/12/2026)
+   Barra inferior, ícones, estados de cartões e carrosséis compactos.
+   Sem vidro, transparência de superfície ou desfoque. Movimento reduzido respeitado.
+   ========================================================= */
+
+/* ---------- barra inferior: toque elástico só no ícone (a barra não salta) ---------- */
+.nb svg{transition:transform var(--t-card,.4s) var(--spring,ease),scale 420ms var(--spring,ease),color .25s ease}
+.nb:active svg{scale:.84;transition-duration:.08s,.08s,.25s;transition-timing-function:ease-out}
+@media (hover:hover) and (pointer:fine){.nb:not([aria-current=page]):hover{color:var(--ink)}}
+
+/* ---------- ilha: número discreto de avisos novos (só quando há mais de um) ---------- */
+#isl.alerta[data-s=idle] .p-idle[data-n]::after,#isl.alerta[data-s=mini] .p-mini[data-n]::after{content:attr(data-n);width:auto;min-width:14px;height:14px;margin-left:-7px;padding:0 3px;box-sizing:border-box;border-radius:99px;font:800 9px/14px var(--ui);color:#fff;text-align:center}
+
+/* ---------- "Continue de onde parou": cartões não passam da margem ---------- */
+#cont>*{min-width:0}
+
+/* ---------- 7 Rotas: encaixe ao deslizar e selo de concluída ---------- */
+#catrow{scroll-snap-type:x mandatory;scroll-padding-inline:20px;overscroll-behavior-x:contain}
+#catrow>*{scroll-snap-align:start}
+.rbadge{position:absolute;right:10px;top:10px;z-index:2;display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 9px 0 7px;border-radius:99px;background:#fff;color:#4C1D95;font-size:11px;font-weight:700;box-shadow:0 6px 14px -8px rgba(0,0,0,.6)}
+.rbadge .ic{width:12px;height:12px}
+
+/* ---------- carrossel compacto: Missões e desafios ---------- */
+.rail{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;margin:0 -20px;padding:4px 20px 10px;scroll-padding-inline:20px;overscroll-behavior-x:contain;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.mr-card{flex:0 0 150px;scroll-snap-align:start;display:flex;flex-direction:column;padding:6px;border-radius:24px;text-align:left;background:var(--glass);border:1px solid var(--gb);box-shadow:var(--sh)}
+.mr-art{position:relative;display:block;aspect-ratio:1/1;border-radius:18px;overflow:hidden;background:#1E0B45}
+.mr-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mr-t{display:block;margin:10px 6px 0;font-size:15px;font-weight:650;line-height:1.2;letter-spacing:-.01em;min-height:2.4em}
+.mr-s{display:flex;align-items:center;gap:6px;margin:8px 6px 4px;font-size:12px;font-weight:700;color:var(--mute)}
+.mr-s .ic{width:14px;height:14px;flex:none}
+.mr-s .seg{flex:1;height:5px}
+/* estados: disponível (neutro), em andamento (barra), concluído (selo violeta), bloqueado (cadeado + requisito) */
+.mr-card.is-done .mr-s{color:var(--lil)}
+.mr-card.is-going .mr-s{color:var(--ink)}
+.mr-more{flex:0 0 120px;justify-content:center;align-items:center;gap:10px;text-align:center}
+.mr-more .mr-go{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--chip);border:1px solid var(--gb);color:var(--lil)}
+.mr-more .mr-go .ic{width:20px;height:20px}
+
+@media (prefers-reduced-motion:reduce){.nb svg{transition:none}}
+
+/* telas estreitas: o cartão inteiro já é o botão, então o rótulo da ação some para o título caber */
+@media (max-width:359px){#cont>button>span.btn,#cont>button>span.pill{display:none}}
+
+/* ---------- São Paulo em Movimento: cartões horizontais com ilustração à direita ---------- */
+.spr{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;margin:0 -20px;padding:4px 20px 10px;scroll-padding-inline:20px;overscroll-behavior-x:contain;scrollbar-width:none}
+.spr::-webkit-scrollbar{display:none}
+.spc{flex:0 0 calc(100% - 34px);scroll-snap-align:start;display:flex;align-items:stretch;gap:14px;min-height:178px;padding:18px 14px 18px 20px;border-radius:28px;background:var(--glass);border:1px solid var(--gb);box-shadow:var(--sh)}
+.spc-tx{display:flex;flex-direction:column;min-width:0;flex:1}
+.spc-k{margin:0;font-size:13px;font-weight:500;color:var(--mute)}
+.spc-t{margin:4px 0 0;font-size:20px;font-weight:650;line-height:1.15;letter-spacing:-.015em}
+.spc-d{margin:6px 0 0;font-size:13.5px;line-height:1.35;color:var(--mute);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.spc-a{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;white-space:nowrap;text-align:left;margin-top:auto;padding:12px 0 0;font-size:15px;font-weight:650;color:#6D28D9}
+.dark .spc-a{color:#B794FF}
+.spc-a .ic{width:15px;height:15px}
+.spc-a[aria-pressed=true]{color:var(--mute)}
+.spc-a[aria-pressed=true] .ic{color:#16A34A}
+.dark .spc-a[aria-pressed=true] .ic{color:#4ADE80}
+.spc-art{position:relative;flex:0 0 118px;align-self:center;height:142px;border-radius:20px;overflow:hidden;background:#2A1656}
+.spc-art svg{display:block;width:100%;height:100%}
+.spc-b{position:absolute;right:8px;top:8px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;color:#5B21B6;box-shadow:0 4px 10px -4px rgba(0,0,0,.5)}
+.spc-b .ic{width:15px;height:15px}
+@media (max-width:359px){.spc-art{flex-basis:92px;height:120px}.spc-t{font-size:18px}}

@@ -692,7 +692,7 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
 .thsel button[aria-checked=true]{border-color:var(--v);background:rgba(124,58,237,.1)}
 .dark .thsel button[aria-checked=true]{border-color:#F5F4F8;background:rgba(255,255,255,.12)}
 .thsw{display:block;width:44px;height:30px;border-radius:9px;box-shadow:inset 0 0 0 1px rgba(128,128,140,.35)}
-.thsw-dark{background:radial-gradient(80% 90% at 50% 10%,#6B3BC2,#2A1252 60%,#170A30)}
+.thsw-dark{background:radial-gradient(70% 70% at 70% 30%,#985BFF 0 22%,transparent 23%),#09080D}
 .thsw-mono{background:linear-gradient(135deg,#0E0E10 50%,#F5F5F5 50%)}
 .thsw-light{background:linear-gradient(160deg,#FFFFFF,#ECE4FB)}
 
@@ -754,6 +754,10 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
 <link rel="stylesheet" href="motion/motion.css">
 <link rel="stylesheet" href="onboarding/onboarding.css">
 <link rel="stylesheet" href="ui/refine.css">
+<link rel="stylesheet" href="ui/carrossel.css">
+<link rel="stylesheet" href="ui/vivo.css">
+<link rel="stylesheet" href="ui/missoes.css">
+<link rel="stylesheet" href="ui/noir.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -825,10 +829,16 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
     <!-- EXPLORAR (página inicial) -->
     <section id="v-exp" class="view" aria-label="Explorar">
       <h1 class="sr-only">Seu mundo digital. Sua próxima evolução começa pelo conhecimento.</h1>
-      <div class="cov relative rounded-[34px] p-0" style="--a:#4C1D95;--b:#C4B5FD;box-shadow:0 30px 50px -26px rgba(91,33,245,.7)">
-        <div class="hhero"><img src="capas/lumiri-miste.jpg" alt="Lumiri segurando um orbe de energia roxa ao lado das capas de Português, Matemática e Geografia" draggable="false" decoding="async"><p id="hwel" class="hwel" role="img" aria-label="Prepare-se para a melhor forma de aprender sobre o Enem."></p></div>
-        <button data-a="nav" data-k="bib" class="btn hglow absolute bottom-4 left-5" style="background:#fff;color:#2E1065">Explorar</button>
-      </div>
+      <!-- carrossel principal (ui/carrossel.js): cartão 1 é o destaque da Lumiri; os demais vêm de dados reais -->
+      <section class="hcar" aria-roledescription="carrossel" aria-label="Destaques para você">
+        <div id="hctrack" class="hc-track" tabindex="0" aria-label="Destaques. Use as setas do teclado para navegar.">
+          <article class="hc-card hc-lumi" data-k="lumi" aria-roledescription="destaque" aria-label="Boas-vindas da Lumiri">
+            <div class="hhero"><img src="capas/lumiri-miste.jpg" alt="Lumiri segurando um orbe de energia roxa ao lado das capas de Português, Matemática e Geografia" draggable="false" decoding="async"><p id="hwel" class="hwel" role="img" aria-label="Prepare-se para a melhor forma de aprender sobre o Enem."></p></div>
+            <button data-a="nav" data-k="bib" class="btn hglow absolute bottom-4 left-5" style="background:#fff;color:#2E1065">Explorar</button>
+          </article>
+        </div>
+        <div class="hc-ui"><button id="hcprev" class="hc-arr" aria-label="Destaque anterior"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button><div id="hcdots" class="hc-dots"></div><button id="hcnext" class="hc-arr" aria-label="Próximo destaque"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+      </section>
       <div class="glass card mt-5 flex items-center gap-4">
         <span class="hex grid h-16 w-16 shrink-0 place-items-center text-white" style="background:linear-gradient(160deg,#5B21B6,#8B5CF6)"><span class="lvv ser text-[26px] leading-none">2</span></span>
         <div class="min-w-0 flex-1"><p class="tn text-[15px] font-bold">Level <span class="lvv">2</span> • <span class="xpv">1237</span> XP</p><div class="seg mt-2.5"><i class="pf" style="width:0"></i></div><p class="mut mt-2 text-[13px]"><span class="fal"></span></p></div>
@@ -842,7 +852,8 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
       <h2 class="h2 mt-10 text-[24px]">Para você</h2>
       <div id="recs" class="mt-4 grid gap-3"></div>
       <h2 class="h2 mt-10 text-[24px]">Missões e desafios</h2>
-      <div class="mt-4 grid grid-cols-2 gap-3"><button data-a="game" data-g="rel" class="gcard hcard press flex min-h-[132px] flex-col justify-between rounded-[24px] p-4 text-left"><img src="capas/jogo-rel.jpg" alt="" decoding="sync" style="object-position:88% 50%"><span class="gshade" aria-hidden="true"></span><span class="relative"><span class="block text-[17px] font-semibold leading-tight">Desafio relâmpago</span><span class="mt-1 block text-[13px] text-white/85">3 questões rápidas</span></span><span class="relative text-[13px] font-semibold">Jogar agora<svg class="ic cta-ar" aria-hidden="true"><use href="#i-arrow"/></svg></span></button><button data-a="nav" data-k="des" class="gcard hcard press flex min-h-[132px] flex-col justify-between rounded-[24px] p-4 text-left"><img src="capas/jogo-puz.jpg" alt="" decoding="sync" style="object-position:78% 50%"><span class="gshade" aria-hidden="true"></span><span class="relative"><span class="block text-[17px] font-semibold leading-tight">Missões pela Cidade</span><span class="mt-1 block text-[13px] text-white/85">5 jogos para resolver</span></span><span class="relative text-[13px] font-semibold">Ver missões<svg class="ic cta-ar" aria-hidden="true"><use href="#i-arrow"/></svg></span></button></div>
+      <!-- carrossel compacto com os 5 minijogos e o estado de cada um (ui/vivo.js) -->
+      <div id="mrail" class="rail mt-4" aria-label="Minijogos. Deslize para ver mais."></div>
       <h2 class="h2 mt-10 text-[24px]">São Paulo em Movimento</h2>
       <div id="sp" class="mt-4 grid gap-3"></div>
       <h2 class="h2 mt-10 text-[24px]">Trilhas para focar</h2>
@@ -1291,8 +1302,8 @@ function model(host,done){const seen=new Set();let cur=null,fired=false;
 /* ---------- tema ---------- */
 function paint(){const d=root.classList.contains('dark');$('#theme').setAttribute('aria-label',d?'Ativar fundo branco':'Ativar modo escuro');$('#theme').setAttribute('aria-pressed',!d)}
 /* troca de tema com transição: círculo que se expande a partir do botão (View Transitions); senão, esmaecimento das cores */
-/* modos: 'light' (branco), 'dark' (roxo original), 'mono' (preto e branco). O botão do topo alterna entre o branco e o último modo escuro escolhido. */
-const THEMES=[['dark','Roxo original'],['mono','Preto e branco'],['light','Branco']];
+/* modos: 'light' (branco), 'dark' (preto e violeta; antes roxo), 'mono' (preto e branco). O botão do topo alterna entre o branco e o último modo escuro escolhido. */
+const THEMES=[['dark','Preto e violeta'],['mono','Preto e branco'],['light','Branco']];
 const curTheme=()=>root.classList.contains('dark')?(root.classList.contains('mono')?'mono':'dark'):'light';
 function applyTheme(t){root.classList.toggle('dark',t!='light');root.classList.toggle('mono',t=='mono');try{localStorage.setItem('sap-theme',t);if(t!='light')localStorage.setItem('sap-dark',t)}catch(e){}paint();$$('[data-a=thm]').forEach(b=>b.setAttribute('aria-checked',String(b.dataset.t==t)))}
 function setTheme(){applyTheme(curTheme()=='light'?'dark':'light')}
@@ -1548,7 +1559,7 @@ function refresh(){const L=lvl(),b0=L*500;$$('.lvv').forEach(e=>e.textContent=L)
 /* capas de área do conhecimento (pacote capas_areas_conhecimento, WebP 256) */
 const AREA={mat:'matematica',red:'redacao',bio:'biologia',fis:'fisica',qui:'quimica',geo:'geografia',por:'portugues',hist:'historia'};
 const areaImg=id=>AREA[id]?`capas/areas/${AREA[id]}.webp`:null;
-const miniCard=r=>{const a=areaImg(r.id);return `<button data-a="route" data-r="${r.id}" class="press shrink-0 text-left" style="width:152px" aria-label="${r.n}: ${prog(r)}% concluído"><div class="bcov acov ${a?'':'bgrad'}" style="--a:${r.a};--b:${r.b};aspect-ratio:1;border-radius:22px">${a?`<img src="${a}" alt="" decoding="sync">`:''}<span class="bshade" aria-hidden="true"></span><p class="btit" style="font-size:17px">${r.n}</p></div><div class="mt-2 flex items-center gap-2">${bar(prog(r),'flex-1')}<span class="tn text-[12px] font-bold">${prog(r)}%</span></div><p class="bpl cta mt-1.5">${cta(r)}<svg class="ic cta-ar" aria-hidden="true"><use href="#i-arrow"/></svg></p></button>`};
+const miniCard=r=>{const a=areaImg(r.id);return `<button data-a="route" data-r="${r.id}" class="press shrink-0 text-left" style="width:152px" aria-label="${r.n}: ${prog(r)}% concluído"><div class="bcov acov ${a?'':'bgrad'}" style="--a:${r.a};--b:${r.b};aspect-ratio:1;border-radius:22px">${a?`<img src="${a}" alt="" decoding="sync">`:''}<span class="bshade" aria-hidden="true"></span>${prog(r)>=100?`<span class="rbadge">${ic('check','ic')}Concluída</span>`:''}<p class="btit" style="font-size:17px">${r.n}</p></div><div class="mt-2 flex items-center gap-2">${bar(prog(r),'flex-1')}<span class="tn text-[12px] font-bold">${prog(r)}%</span></div><p class="bpl cta mt-1.5">${cta(r)}<svg class="ic cta-ar" aria-hidden="true"><use href="#i-arrow"/></svg></p></button>`};
 const contCard=(at,r,title,sub,p,label,prim)=>`<button ${at} class="glass press flex items-center gap-3.5 rounded-[26px] p-4 text-left">${areaImg(r.id)?`<span class="athumb" aria-hidden="true"><img src="${areaImg(r.id)}" alt="" decoding="sync"></span>`:`<span class="cov hex grid h-12 w-12 shrink-0 place-items-center" style="--a:${r.a};--b:${r.b}">${ic(r.ic,'h-5 w-5')}</span>`}<div class="min-w-0 flex-1"><p class="truncate text-[17px] font-semibold">${title}</p><p class="mut text-[13px]">${sub}</p><div class="seg mt-2"><i style="width:${p}%"></i></div></div><span class="${prim?'btn !min-h-[38px] !px-3.5 !text-[13px]':'pill'} shrink-0">${label}</span></button>`;
 function rExp(){
  const hd=S.done['les:hist'],nx=ORDER.map(k=>RM[k]).filter(r=>prog(r)>0&&prog(r)<100).sort((a,b)=>prog(b)-prog(a))[0]||S.ob.subj.map(k=>RM[k]).find(r=>r&&prog(r)<100)||RM.mat;
@@ -2185,7 +2196,7 @@ document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.id=='fin'){e
 const GUIDE_KEY='sap-guide';
 const guideDone=()=>flowDone('tut');
 const GSTEPS=[
- {go:'exp',el:()=>$('#v-exp > .cov'),m:'happy',t:'Conheça sua página inicial',d:'Este é seu espaço! Aqui você encontra suas atividades e continua de onde parou.'},
+ {go:'exp',el:()=>$('#v-exp > .hcar'),m:'happy',t:'Conheça sua página inicial',d:'Este é seu espaço! Aqui você encontra suas atividades e continua de onde parou.'},
  {go:'exp',el:()=>$('#v-exp > .glass.card'),m:'cheer',t:'Seu progresso e XP',d:'Cada atividade concluída ajuda você a evoluir. Acompanhe suas conquistas por aqui!'},
  {go:'bib',el:()=>$('#v-bib .lcard'),m:'think',t:'Biblioteca ENEM',d:'Escolha uma matéria e descubra conteúdos do ENEM conectados a lugares de São Paulo.',cta:'Explorar próxima função'},
  {go:'exp',el:()=>$('#vis-entry .vcard .grid'),m:'happy',t:'SApólis Vision',d:'Fotografe um lugar ou explore o mapa para descobrir o que São Paulo pode ensinar!'},
@@ -2252,5 +2263,8 @@ setTimeout(()=>{if(cur=='idle'&&FLOW.state=='app')notify('Bruno ganhou 40 XP e p
 <script src="motion/motion.js"></script>
 <!-- Efeitos sonoros: Lumiri Sound Pack (assets/sapolis/sounds) -->
 <script src="audio/sons.js"></script>
+<script src="ui/carrossel.js"></script>
+<script src="ui/vivo.js"></script>
+<script src="ui/missoes.js"></script>
 </body>
 </html>

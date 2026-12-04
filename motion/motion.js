@@ -19,7 +19,9 @@ const SKIP='.lx-pc,.lx-opt,.lx-node,.lx-ev,.lx-ev *,.lx-slot,.lx-rg,.nb,input,te
 let cur=null;
 const amount=el=>{const r=el.getBoundingClientRect(),a=r.width*r.height;return a>60000?.985:a>14000?.97:a>2500?.955:.9};
 
-function down(e){if(calm()||e.button>0)return;const el=e.target.closest(SEL);if(!el||el.disabled||el.closest(SKIP)||el.matches(SKIP))return;
+function down(e){if(calm()||e.button>0)return;let el=e.target.closest(SEL);if(!el||el.disabled||el.closest(SKIP)||el.matches(SKIP))return;
+ /* carrossel principal: o botão cobre o cartão inteiro, então quem comprime é o cartão */
+ const hc=el.closest('.hc-card');if(hc)el=hc;
  release();const s=amount(el);el.getAnimations&&el.getAnimations().forEach(a=>{if(a.id=='m-press'||a.id=='m-rel')a.cancel()});
  const an=el.animate([{scale:1},{scale:s}],{duration:120,easing:'cubic-bezier(.2,0,0,1)',fill:'forwards'});an.id='m-press';cur={el,an,s}}
 function release(){if(!cur)return;const {el,an,s}=cur;cur=null;const now=+(getComputedStyle(el).scale)||s;
@@ -46,8 +48,8 @@ const CARD_A=new Set(['route','les','game','lxopen','rg','path','lab','lsedit'])
 let lastCard=null;
 /* fase de captura: mede o cartão ANTES de a ação trocar a tela */
 document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('[data-a]');if(!el||!CARD_A.has(el.dataset.a))return;
- const r=el.getBoundingClientRect();if(r.width<120||r.height<60){lastCard=null;return}// botões pequenos não "crescem"
- lastCard={r,rad:parseFloat(getComputedStyle(el).borderTopLeftRadius)||20,t:performance.now()}},true);
+ const box=el.closest('.hc-card')||el,r=box.getBoundingClientRect();if(r.width<120||r.height<60){lastCard=null;return}// botões pequenos não "crescem"
+ lastCard={r,rad:parseFloat(getComputedStyle(box).borderTopLeftRadius)||20,t:performance.now()}},true);
 function expand(el,c){const b=el.getBoundingClientRect();if(!b.width)return;el.style.animation='none';
  const t=Math.max(0,c.r.top-b.top),l=Math.max(0,c.r.left-b.left),r=Math.max(0,b.right-c.r.right),bo=Math.max(0,b.bottom-c.r.bottom);
  el.animate([{clipPath:`inset(${t}px ${r}px ${bo}px ${l}px round ${c.rad}px)`},{clipPath:'inset(0px 0px 0px 0px round 0px)'}],{duration:380,easing:SOFT});

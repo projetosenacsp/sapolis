@@ -10,7 +10,7 @@
 
 /* 1. Títulos de aba: um único tamanho, peso e entrelinha */
 #sc .lhead,
-#v-des>h2.h2:first-child,
+#v-des>h2.h2:first-child,#v-des .ds-top h2.h2,
 #v-com .lc-head .h2,
 #v-per h1.ptitle{font-size:var(--fs-tab)!important;font-weight:800;letter-spacing:-.03em;line-height:1.06}
 
