@@ -32,15 +32,39 @@ const SPART=[
 const SPIC={'História':'book','Cultura':'star','Urbanismo':'trend'};
 let spX=0;// posição da rolagem: o Explorar é redesenhado ao ganhar XP
 function sp(){const el=document.getElementById('sp');if(!el||typeof SP==='undefined')return;
- el.className='mt-4';
- el.innerHTML=`<div class="spr" aria-label="São Paulo em Movimento. Deslize para ver mais.">${SP.map((p,i)=>{const v=!!S.done['sp:'+i];
-  return `<article class="spc"><div class="spc-tx"><p class="spc-k">${esc(p[1])} · +40 XP</p><h3 class="spc-t">${esc(p[0])}</h3><p class="spc-d">${esc(p[2])}</p>
-   <button data-a="visit" data-i="${i}" class="spc-a" aria-pressed="${v}">${v?ic('check','ic')+'Visitado':'Registrar visita'}</button></div>
-   <div class="spc-art" aria-hidden="true">${SPART[i]||''}<span class="spc-b">${ic(SPIC[p[1]]||'pin','ic')}</span></div></article>`}).join('')}</div>`;
- const r=el.firstElementChild;if(spX)r.scrollLeft=spX;r.addEventListener('scroll',()=>{spX=r.scrollLeft},{passive:true})}
+ const n=SP.filter((_,i)=>S.done['sp:'+i]).length;
+ el.className='mt-1';
+ el.innerHTML=`<p class="sph">Seu histórico de lugares desbloqueados<span class="sph-n">${n} de ${SP.length}</span></p>
+ <div class="spr" tabindex="0" aria-label="Histórico de lugares desbloqueados: ${n} de ${SP.length}. Deslize para o lado para ver mais.">${SP.map((p,i)=>{const v=!!S.done['sp:'+i];
+  return `<article class="spc${v?' is-on':' is-off'}" aria-label="${esc(p[0])}: ${v?'desbloqueado':'ainda bloqueado'}"><div class="spc-tx"><p class="spc-k">${v?'Desbloqueado':'Bloqueado'} · ${esc(p[1])}</p><h3 class="spc-t">${esc(p[0])}</h3><p class="spc-d">${esc(p[2])}</p>
+   <button data-a="visit" data-i="${i}" class="spc-a" aria-pressed="${v}">${v?ic('check','ic')+'Visitado':'Registrar visita · +40 XP'}</button></div>
+   <div class="spc-art" aria-hidden="true">${SPART[i]||''}<span class="spc-b">${ic(v?(SPIC[p[1]]||'pin'):'lock','ic')}</span></div></article>`}).join('')}</div>
+ <div class="spd" aria-hidden="true">${SP.map((_,i)=>`<i data-i="${i}"></i>`).join('')}</div>`;
+ const r=el.querySelector('.spr'),dots=[...el.querySelectorAll('.spd i')];
+ const mark=()=>{const c=[...r.children],x=r.scrollLeft+20;let k=0;c.forEach((e,i)=>{if(e.offsetLeft-r.offsetLeft<=x+40)k=i});if(r.scrollLeft+r.clientWidth>=r.scrollWidth-4)k=c.length-1;dots.forEach((d,i)=>d.classList.toggle('on',i===k))};
+ if(spX)r.scrollLeft=spX;mark();r.addEventListener('scroll',()=>{spX=r.scrollLeft;mark()},{passive:true});
+ r.addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();const w=(r.firstElementChild||{offsetWidth:300}).offsetWidth+12;r.scrollBy({left:e.key==='ArrowRight'?w:-w,behavior:FX.calm()?'auto':'smooth'})});
+ dragScroll(r)}
 
-const _r=RV.exp;RV.exp=function(){const v=_r.apply(this,arguments);rail();sp();return v};
-if(document.readyState!=='loading'){rail();sp()}else document.addEventListener('DOMContentLoaded',()=>{rail();sp()});
+/* arrastar para o lado com o mouse (no celular o deslize já é nativo) — vale para todos os carrosséis compactos */
+let DG=null,dragMoved=false;
+function dragScroll(el){if(!el||el.dataset.drag)return;el.dataset.drag='1';
+ el.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;DG={el,x:e.clientX,s:el.scrollLeft};dragMoved=false});
+ el.addEventListener('click',e=>{if(dragMoved){e.preventDefault();e.stopPropagation();dragMoved=false}},true)}
+window.addEventListener('pointermove',e=>{if(!DG)return;const el=DG.el,dx=e.clientX-DG.x;if(!dragMoved&&Math.abs(dx)<6)return;
+ if(!dragMoved){dragMoved=true;el.style.scrollSnapType='none';el.style.cursor='grabbing';el.style.userSelect='none'}el.scrollLeft=DG.s-dx});
+window.addEventListener('pointerup',()=>{if(!DG)return;const el=DG.el;DG=null;if(!dragMoved)return;el.style.cursor='';el.style.userSelect='';
+ /* encaixa no cartão mais próximo, com movimento suave */
+ const pad=parseFloat(getComputedStyle(el).scrollPaddingLeft)||0,base=el.getBoundingClientRect().left+pad;let best=0,bd=1e9;
+ [...el.children].forEach(c=>{const d=c.getBoundingClientRect().left-base;if(Math.abs(d)<bd){bd=Math.abs(d);best=d}});
+ el.scrollBy({left:best,behavior:FX.calm()?'auto':'smooth'});setTimeout(()=>{el.style.scrollSnapType=''},420);
+ /* o clique que vem logo após o arraste é ignorado; depois disso, cliques voltam ao normal */
+ setTimeout(()=>{dragMoved=false},60)});
+const dragAll=()=>document.querySelectorAll('#v-exp .rail,#v-exp #catrow,#v-des .qa').forEach(dragScroll);
+
+const _r=RV.exp;RV.exp=function(){const v=_r.apply(this,arguments);rail();sp();dragAll();return v};
+const _d=RV.des;RV.des=function(){const v=_d.apply(this,arguments);dragAll();return v};
+if(document.readyState!=='loading'){rail();sp();dragAll()}else document.addEventListener('DOMContentLoaded',()=>{rail();sp();dragAll()});
 
 /* ilha: conta avisos novos no indicador do diamante (só mostra número se houver 2 ou mais) */
 const isl=document.getElementById('isl');
