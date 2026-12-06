@@ -1,0 +1,77 @@
+/* =========================================================
+   SApólis · Refinamento de design e movimento (05/12/2026)
+   Base: docs/design-system/auditoria-refinamento-2026-12.md
+   Carregado por último. Para reverter, remova o <link> e o <script> de "polish".
+   Regras: só transform/opacity em movimento, nada de vidro ou desfoque,
+   no máximo um laço ambiente por tela, hover só com mouse.
+   ========================================================= */
+
+/* ---------- C4 · fundo: manchas estáticas (antes: desfoque de 70 px animado sem parar) ---------- */
+.blob{filter:none!important;animation:none!important;background:radial-gradient(closest-side,var(--blob,#8B7CA8),rgba(139,124,168,0))!important;transform:scale(1.5)}
+.blob+.blob{--blob:#857399}
+
+/* ---------- sem vidro: superfícies opacas não precisam de desfoque por trás ---------- */
+.glass,#nav,.side{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+#modal{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(8,4,16,.72)!important}
+
+/* ---------- C5 · "Continue de onde parou": seta circular no lugar do botão de texto ---------- */
+.cgo{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;background:var(--chip,#F1EEF8);color:var(--ink,#1A1325);border:1px solid var(--gb)}
+.cgo.on{background:linear-gradient(140deg,#5B21B6,#7C3AED);color:#fff;border-color:transparent;box-shadow:0 10px 20px -10px rgba(91,33,182,.8)}
+.cgo .ic{transition:translate var(--t-ui,200ms) var(--ease-out)}
+@media (hover:hover) and (pointer:fine){#cont button:hover .cgo .ic{translate:2px 0}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- S1 · nível compacto dentro de "Continue" ---------- */
+.lvrow{padding:14px 16px}
+.lvrow .seg{margin-top:8px}
+.lvrow .mut{margin-top:6px;font-size:12.5px}
+
+/* ---------- S5 · Perfil › Minha jornada: lista de linhas ---------- */
+.jlist{display:grid;margin:4px -6px -6px;border-top:1px solid var(--gb)}
+.jrow{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 6px;border-radius:14px;font-size:15px;font-weight:600;text-align:left;color:inherit}
+.jrow+.jrow{border-top:1px solid var(--gb);border-radius:0}
+.jrow>.ic:last-child{flex:none;opacity:.55;transition:translate var(--t-ui,200ms) var(--ease-out)}
+.jrow-i{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:11px;background:#EDE9FE;color:#5B21B6}
+.dark .jrow-i{background:#241B36;color:#C4B5FD}
+@media (hover:hover) and (pointer:fine){.jrow:hover>.ic:last-child{translate:3px 0}}
+.jrow:focus-visible{outline:2px solid var(--v,#7C3AED);outline-offset:2px}
+
+/* ---------- C3 · topo integrado: faixa sólida atrás da ilha quando a tela rola ---------- */
+#top::before{content:"";position:absolute;inset:0 0 auto 0;height:78px;z-index:-1;pointer-events:none;opacity:0;
+ background:linear-gradient(var(--topc) 0,var(--topc) 64%,var(--topc0) 100%);transition:opacity var(--t-ui,200ms) var(--ease-out)}
+#top.scrolled::before{opacity:1}
+:root{--topc:#F1ECFA;--topc0:rgba(241,236,250,0)}
+html.mono:not(.dark){--topc:#F4F4F7;--topc0:rgba(244,244,247,0)}
+html.dark{--topc:#170A30;--topc0:rgba(23,10,48,0)}
+html.dark:not(.mono){--topc:#09080D;--topc0:rgba(9,8,13,0)}
+html.dark.mono{--topc:#141417;--topc0:rgba(20,20,23,0)}
+
+/* ---------- C8 · sem "transition: all" ---------- */
+#toast{transition:opacity var(--t-ui) var(--ease-out),transform var(--t-card) var(--spring)}
+/* saída mais rápida que a entrada */
+#toast.opacity-0{transition-duration:var(--t-exit),var(--t-exit)}
+#modal:not(.on){transition-duration:160ms}
+
+/* ---------- S6 · laços contínuos: tocam e param ---------- */
+.hglow{animation-iteration-count:2}
+.hglow::after{animation-iteration-count:2}
+.opt.sel{animation-iteration-count:1}
+
+/* ---------- S7 · alerta da ilha: um pulso discreto; o halo para depois de ~9 s; o ponto rosa fica ---------- */
+@keyframes iblink2{50%{scale:1.06;filter:brightness(1.25)}}
+#isl.alerta.blink[data-s=idle],#isl.alerta.blink[data-s=mini]{animation:gemb 6s ease-in-out infinite,iblink2 .6s var(--ease-out) 1,ihalo 2.2s .6s ease-in-out 4}
+#isl.alerta:not(.blink)[data-s=idle],#isl.alerta:not(.blink)[data-s=mini]{animation:gemb 6s ease-in-out infinite,ihalo 2.2s ease-in-out 4}
+.rm #isl.alerta[data-s=idle],.rm #isl.alerta[data-s=mini]{animation:none}
+@media (prefers-reduced-motion:reduce){#isl.alerta[data-s=idle],#isl.alerta[data-s=mini]{animation:none}}
+
+/* ---------- C9 · hover que mexe em posição: só com mouse (no toque, o efeito "grudava") ---------- */
+@media not all and (hover:hover){
+ .tcta:hover svg,.lc-next:hover .lc-go,.lc-mini:hover .lc-mini-art img{transform:none}
+}
+
+/* ---------- XP: o número conta junto com a ilha ---------- */
+.xpv.counting{font-variant-numeric:tabular-nums}
+
+/* movimento reduzido: nada desta camada se move */
+.rm #top::before,.rm .cgo .ic,.rm .jrow>.ic:last-child{transition:none}
+@media (prefers-reduced-motion:reduce){#top::before,.cgo .ic,.jrow>.ic:last-child{transition:none}}

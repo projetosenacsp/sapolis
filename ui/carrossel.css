@@ -6,16 +6,19 @@
    Sem vidro, transparência de superfície ou desfoque.
    ========================================================= */
 .hcar{position:relative;display:block;width:calc(100% + 40px);max-width:none;margin:0 -20px}
-.hc-track{display:flex;width:100%;box-sizing:border-box;gap:10px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:6px 36px 34px;scroll-padding-inline:36px;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch;outline:none;touch-action:pan-x pan-y}
-.hc-track::-webkit-scrollbar{display:none}
+/* trilho: os cartões são posicionados pelo carrossel.js (transform), sem rolagem nativa.
+   pan-y: a página continua rolando na vertical; o arrasto horizontal é do carrossel */
+.hc-track{--peek:36px;position:relative;height:calc((100vw - 72px) * 1.16 + 40px);max-height:520px;overflow:hidden;touch-action:pan-y;outline:none;-webkit-tap-highlight-color:transparent}
 .hc-track:focus-visible{outline:2px solid var(--v);outline-offset:-2px;border-radius:30px}
-.hc-track.drag{scroll-snap-type:none;cursor:grabbing;user-select:none}
+.hc-track.drag{cursor:grabbing;user-select:none;-webkit-user-select:none}
 @media (hover:hover) and (pointer:fine){.hc-track{cursor:grab}}
 
-.hc-card{--k:0;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;aspect-ratio:1/1.16;border-radius:30px;overflow:hidden;color:#fff;background:#140D1F;isolation:isolate;
- scale:calc(1 - var(--k) * .06);transform-origin:50% 55%;box-shadow:0 20px 30px -24px rgba(20,8,44,.7);will-change:scale}
+.hc-card{position:absolute;top:6px;left:var(--peek);width:calc(100% - 2 * var(--peek));display:flex;flex-direction:column;justify-content:flex-end;padding:20px;aspect-ratio:1/1.16;border-radius:30px;overflow:hidden;color:#fff;background:#140D1F;isolation:isolate;
+ transform-origin:50% 55%;box-shadow:0 20px 30px -24px rgba(20,8,44,.7);will-change:transform;backface-visibility:hidden}
 .hc-card.on{box-shadow:0 22px 34px -24px rgba(91,33,245,.55)}
 .dark .hc-card.on{box-shadow:0 22px 34px -24px rgba(121,56,235,.5)}
+/* profundidade: os vizinhos escurecem conforme se afastam do centro (opacidade calculada no JS; superfície sólida, sem vidro) */
+.hc-dim{position:absolute;inset:0;z-index:5;border-radius:inherit;background:#07040D;opacity:0;pointer-events:none}
 .hc-card>img.hc-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;-webkit-user-drag:none;user-select:none;pointer-events:none}
 .hc-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(14,8,26,.94) 0%,rgba(14,8,26,.72) 34%,rgba(14,8,26,0) 64%)}
 .hc-tag{position:absolute;left:18px;top:18px;display:inline-flex;align-items:center;gap:8px;max-width:calc(100% - 36px);padding:6px 12px 6px 6px;border-radius:99px;background:#fff;color:#2E1065;font-size:12px;font-weight:700;line-height:1;box-shadow:0 8px 18px -10px rgba(0,0,0,.6)}
@@ -28,7 +31,7 @@
 .hc-p{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:12px;font-weight:700}
 .hc-p .seg{flex:1;height:6px;background:rgba(255,255,255,.22)}
 .hc-p .seg>i{background:#C4A3FF}
-.hc-cta{position:static;align-self:flex-start;margin-top:14px;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px;border-radius:99px;background:#fff;color:#2E1065;font-size:14px;font-weight:700}
+.hc-cta{position:static;align-self:flex-start;margin-top:14px;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 18px;border-radius:99px;background:#fff;color:#2E1065;font-size:14px;font-weight:700;touch-action:manipulation}
 /* o cartão inteiro responde ao toque pelo botão principal (área ampliada) */
 .hc-cta::after{content:"";position:absolute;inset:0;border-radius:30px}
 .hc-cta .ic{width:16px;height:16px}
@@ -44,20 +47,21 @@
 .hc-vis .tsky,.hc-vis .vsky{position:absolute;left:0;right:0;bottom:30%;width:100%;height:46%;z-index:-2}
 .hc-vis .hc-lume{position:absolute;right:16px;top:58px;z-index:-1}
 
-/* indicador de página e setas (setas só com mouse) */
+/* indicador de página: pontos fixos + uma pílula que desliza (sem mudar largura = sem salto de layout) */
 .hc-ui{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:-20px}
-.hc-dots{display:flex;align-items:center;gap:6px}
-.hc-dot{width:8px;height:8px;padding:0;border-radius:99px;background:var(--seg);transition:width .35s var(--spring,ease),background-color .25s ease}
-.hc-dot[aria-current=true]{width:22px;background:#7C3AED}
-.dark .hc-dot[aria-current=true]{background:#985BFF}
-.hc-dot::before{content:"";display:block;margin:-10px -4px;height:28px}
-.hc-arr{display:none;width:34px;height:34px;border-radius:50%;place-items:center;background:var(--chip);border:1px solid var(--gb);color:var(--ink);transition:scale .15s ease}
-.hc-arr:disabled{opacity:.35;cursor:default}
-.hc-arr:not(:disabled):active{scale:.92}
+.hc-dots{position:relative;display:flex;align-items:center;gap:6px}
+.hc-dot{position:relative;z-index:1;width:8px;height:8px;padding:0;border-radius:99px;background:var(--seg)}
+.hc-dot::before{content:"";display:block;margin:-18px -3px;height:44px}
+.hc-th{position:absolute;left:0;top:50%;width:22px;height:8px;margin-top:-4px;border-radius:99px;background:#7C3AED;z-index:2;pointer-events:none;will-change:transform}
+.dark .hc-th{background:#985BFF}
+.hc-arr{display:none;width:34px;height:34px;border-radius:50%;place-items:center;background:var(--chip);border:1px solid var(--gb);color:var(--ink);touch-action:manipulation}
 .hc-arr .ic{width:16px;height:16px}
 @media (hover:hover) and (pointer:fine){.hc-arr{display:grid}}
+/* pausar/retomar o avanço automático: visível em qualquer aparelho */
+.hc-arr.hc-pp{display:grid;width:36px;height:36px;margin-left:2px}
+.hc-pp[hidden]{display:none}
+.hc-pp::before{content:"";position:absolute;inset:-4px}
+.hc-pp{position:relative}
+.hc-arr:focus-visible{outline:2px solid var(--v);outline-offset:2px}
 
-@media (prefers-reduced-motion:reduce){
- .hc-card{scale:1}
- .hc-dot{transition:none}
-}
+@media (prefers-reduced-motion:reduce){.hc-card{will-change:auto}}

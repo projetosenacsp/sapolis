@@ -21,3 +21,6 @@ node_modules/
 # Logs e temporários
 *.log
 *.tmp
+
+# Projeto separado (repositório próprio, 411 MB): não versionar aqui
+OpenMAIC/

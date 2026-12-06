@@ -313,9 +313,18 @@ html.dark .vhow-i{background:#211B2C}
  .cvm-go:hover{translate:0 -2px;box-shadow:0 22px 34px -14px rgba(109,40,217,.85)}
  .cvm-go:hover .ic:last-child,.vhow-b:hover>.ic:last-child{translate:4px 0}
 }
-.cvm-t:active,.cvm-go:active,.vhow-b:active,.vbtn:active{scale:.97;translate:0 0}
+.cvm-t:active,.cvm-go:active,.vhow-b:active,.vbtn:active{translate:0 0}
 .cvm-go:focus-visible,.vhow-b:focus-visible,.cvm-t:focus-visible{outline:3px solid #A78BFA;outline-offset:3px}
 /* entrada suave do botão da comunidade (uma vez) */
 .cvm-go{animation:cvmIn .5s .24s var(--spring,ease-out) backwards}
 html.rm .cvm-go,html.rm .cvm-t,html.rm .vhow-b,html.rm .vbtn{animation:none;transition:none}
 @media (prefers-reduced-motion:reduce){.cvm-go,.cvm-t,.vhow-b,.vbtn{animation:none;transition:none}}
+
+/* Refinamento 05/12: o selo "Perfil fictício" fica na linha do @usuário, e o nome tem prioridade de largura */
+.cvp-m .cv-tag{margin-right:6px;vertical-align:1px}
+/* uma linha de rótulo só: tipo + natureza do relato (antes eram duas linhas em caixa-alta) */
+.cv-type2{margin-left:4px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--cm);font-size:12px}
+.cv-type+.cvp-x,.cv-type+.cvp-t{margin-top:6px}
+/* atalhos compactos: uma faixa baixa de pílulas (antes eram blocos de 58 px) */
+.cv-short{gap:6px;margin-top:8px}
+.cv-short button{flex-direction:row;gap:6px;min-height:38px;padding:0 8px;border-radius:99px;font-size:12.5px}

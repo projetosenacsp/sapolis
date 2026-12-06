@@ -89,14 +89,14 @@ function card(p,o){o=o||{};const a=C.profile(p.author)||{name:'?',color:'#666',h
  const lc=C.likeCount(p.id),cc=C.comments(p.id).length,lk=C.liked(p.id),mk=C.marked(p.id);
  return `<article class="cvp${o.flash?' cv-new':''}" data-id="${p.id}" aria-label="Publicação de ${esc(a.name)}">
  <header class="cvp-h">${o.preview?av(a):`<button class="cv-avb" data-a="cvprof" data-id="${a.id}" aria-label="Ver perfil de ${esc(a.name)}">${av(a)}</button>`}
-  <div class="cvp-who"><p class="cvp-n"><b>${esc(a.name)}</b>${tagBadge(a)}${p.local||o.preview?'<span class="cv-tag loc">Só neste aparelho</span>':''}</p>
-   <p class="cvp-m">@${esc(a.handle)} · ${o.preview?'agora':ago(p.ts)}${pl?' · '+esc(pl.n):''}</p></div>
+  <div class="cvp-who"><p class="cvp-n"><b>${esc(a.name)}</b>${p.local||o.preview?'<span class="cv-tag loc">Só neste aparelho</span>':''}</p>
+   <p class="cvp-m">${tagBadge(a)}@${esc(a.handle)} · ${o.preview?'agora':ago(p.ts)}${pl?' · '+esc(pl.n):''}</p></div>
   ${o.preview||own||a.me?'':folBtn(a.id,true)}
   ${o.preview?'':`<button class="cv-ic" data-a="cvmenu" data-id="${p.id}" aria-label="Mais opções da publicação" aria-haspopup="true" aria-expanded="false">${ic('dots','h-5 w-5')}</button>`}</header>
  ${media(p)}
- <div class="cvp-b"><p class="cv-type">${ic(TYPES[p.type].ic,'h-3.5 w-3.5')}${TYPES[p.type].n}</p>
+ <div class="cvp-b"><p class="cv-type">${ic(TYPES[p.type].ic,'h-3.5 w-3.5')}${TYPES[p.type].n}<span class="cv-type2">· Relato${p.demo?' de exemplo':' pessoal'}</span></p>
   ${p.title?`<h3 class="cvp-t">${esc(p.title)}</h3>`:''}
-  <p class="cv-k2">Relato${p.demo?' (exemplo)':' pessoal'}</p><p class="cvp-x">${esc(p.text)}</p>
+  <p class="cvp-x">${esc(p.text)}</p>
   ${verified(p)}
   <div class="cvp-tags">${r?`<span class="pill on">${esc(r.n)}</span>`:''}${pl?`<button class="pill" data-a="cvplace" data-id="${pl.id}">${ic('pin','h-3.5 w-3.5')}${esc(pl.n)}</button>`:''}${p.type==='leitura'&&C.ref(p)&&C.ref(p).theme?`<span class="pill">${esc(C.ref(p).theme)}</span>`:''}</div>
   ${R&&!o.preview?`<div class="cv-rels"><button class="cv-rel" data-a="cvles" data-r="${les}">${ic(R.ic,'h-4 w-4')}<span>Conteúdo relacionado<b>Lição de ${esc(R.n)}</b></span></button>${G?`<button class="cv-rel" data-a="cvmis" data-r="${les}" data-g="${G.id}">${ic('pad','h-4 w-4')}<span>Explorar missão relacionada<b>${esc(G.t)}</b></span></button>`:''}</div>`:''}

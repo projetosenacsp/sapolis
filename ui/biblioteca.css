@@ -15,16 +15,6 @@ html.mono .bx{--bv:currentColor;--bp:#333}
 .bx-lumi p{margin:0 0 8px;padding:9px 13px;border-radius:16px 16px 16px 4px;background:var(--be);border:1px solid var(--bb);font-size:14px;font-weight:600;line-height:1.3;color:var(--ink)}
 
 /* destaques (prévia de cada área) */
-.bx-sts{margin:18px -20px 0}
-.bx-strow{display:flex;gap:14px;overflow-x:auto;padding:4px 20px 6px;scroll-padding-inline:20px;scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain}
-.bx-strow::-webkit-scrollbar{display:none}
-.bx-st{flex:none;display:flex;flex-direction:column;align-items:center;gap:6px;width:70px;scroll-snap-align:start}
-.bx-ring{position:relative;display:block;width:68px;height:68px;padding:3px;border-radius:50%;background:conic-gradient(var(--bv) calc(var(--p)*1%),#F0ABFC calc(var(--p)*1%) 100%);transition:scale .3s var(--spring,ease)}
-.bx-ring.seen{background:conic-gradient(var(--bv) calc(var(--p)*1%),var(--bb) calc(var(--p)*1%) 100%)}
-.bx-ring img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--bg)}
-.bx-st:active .bx-ring{scale:.92}
-.bx-ok{position:absolute;right:0;bottom:0;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--bp);color:#fff;box-shadow:0 0 0 2px var(--bg)}
-.bx-stl{font-size:11.5px;font-weight:650;line-height:1.2;color:var(--ink);max-width:70px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
 /* destaque principal (editorial) */
 .bx-hero{position:relative;display:block;width:100%;min-height:330px;margin-top:16px;border-radius:30px;overflow:hidden;text-align:left;color:#fff;background:linear-gradient(160deg,var(--a),#150C24);box-shadow:0 26px 44px -28px rgba(41,16,82,.8)}
@@ -148,3 +138,76 @@ html.dark .bx-pf{box-shadow:none}
 html.rm .bx *,html.rm .bxs *{animation:none!important;transition:none!important}
 
 @media (max-width:359px){.bx-hero-t{font-size:28px}}
+
+/* =========================================================
+   Destaques do Conhecimento (05/12/2026)
+   Círculos colecionáveis: arte com mais presença, arco fino de progresso,
+   selo discreto de estado. Sem anéis coloridos grossos.
+   ========================================================= */
+.bx-top .bx-sub{margin-top:6px}
+.bx-lumi{gap:6px;margin-top:12px}
+.bx-lumi p{padding:8px 12px;font-size:13.5px;font-weight:600;max-width:30ch;background:var(--be);border-color:transparent}
+.bx-sts{margin:14px -20px 0}
+.bx-strow{display:flex;gap:12px;overflow-x:auto;padding:8px 20px 6px;scroll-padding-inline:20px;scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain;
+ -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
+.bx-strow::-webkit-scrollbar{display:none}
+.bx-st{flex:none;display:flex;flex-direction:column;align-items:center;gap:8px;width:74px;padding:2px 0 4px;scroll-snap-align:start;border-radius:20px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.bx-st:focus-visible{outline:2px solid var(--bv);outline-offset:2px}
+
+/* o "story": aro na cor da área, folga clara e miniatura com brilho suave */
+.bx-ring{--ring:conic-gradient(from 200deg,var(--a,#7C3AED),var(--b,#C4B5FD),#F5D0FE,var(--a,#7C3AED));
+ position:relative;display:block;width:70px;height:70px;padding:0;border-radius:50%;background:var(--ring);
+ box-shadow:0 8px 18px -10px color-mix(in srgb,var(--a,#7C3AED) 80%,transparent);
+ transition:box-shadow var(--t-ui,200ms) ease}
+/* folga entre o aro e a foto (cor do fundo do app) */
+.bx-ring::after{content:"";position:absolute;inset:2.5px;z-index:0;border-radius:50%;background:var(--bg)}
+/* miniatura: funciona com a marcação nova (.bx-ring-a) e com a antiga (img direto no aro) */
+.bx-ring-a,.bx-ring>img{position:absolute;inset:5.5px;z-index:1;display:block;width:auto;height:auto;border-radius:50%;overflow:hidden;background:linear-gradient(160deg,var(--a,#5B21B6),#1E0B3A)}
+.bx-ring>img{width:calc(100% - 11px);height:calc(100% - 11px);object-fit:cover;border:0}
+.bx-ring-a img{display:block;width:100%;height:100%;object-fit:cover;scale:1.16;transition:scale 260ms var(--ease-out)}
+/* brilho de "vidro de bolinha": luz suave no alto, sem transparência na superfície */
+.bx-ring-a::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 2px 0 rgba(255,255,255,.35),inset 0 -6px 10px -6px rgba(20,8,44,.45);pointer-events:none}
+
+/* estados */
+.bx-ring.is-doing{--ring:conic-gradient(var(--a,#7C3AED) 0,var(--b,#C4B5FD) calc(var(--p)*1%),var(--bb) calc(var(--p)*1%) 100%)}
+.bx-ring.is-done{--ring:conic-gradient(from 200deg,var(--a,#7C3AED),var(--b,#C4B5FD),var(--a,#7C3AED))}
+/* já vista e não iniciada: aro calmo, sem chamar atenção */
+.bx-ring.is-new:not(.is-fresh){--ring:conic-gradient(from 200deg,color-mix(in srgb,var(--a,#7C3AED) 35%,var(--bb)),color-mix(in srgb,var(--b,#C4B5FD) 45%,var(--bb)),color-mix(in srgb,var(--a,#7C3AED) 35%,var(--bb)));box-shadow:none}
+.bx-st.sel .bx-ring{box-shadow:0 0 0 3px var(--bg),0 0 0 4.5px color-mix(in srgb,var(--bv) 55%,transparent),0 10px 20px -10px color-mix(in srgb,var(--a,#7C3AED) 85%,transparent)}
+.bx-ok{position:absolute;z-index:2;right:-2px;bottom:-2px;display:grid;place-items:center;width:21px;height:21px;border-radius:50%;background:linear-gradient(140deg,var(--a,#6D28D9),var(--b,#A78BFA));color:#fff;box-shadow:0 0 0 2.5px var(--bg)}
+.bx-nw{position:absolute;z-index:2;left:50%;bottom:-7px;translate:-50% 0;padding:2px 7px;border-radius:99px;background:linear-gradient(140deg,#7C3AED,#A855F7);color:#fff;font-size:9.5px;font-weight:800;letter-spacing:.02em;line-height:1.25;box-shadow:0 0 0 2.5px var(--bg)}
+.bx-stl{font-size:12px;font-weight:600;line-height:1.2;color:color-mix(in srgb,var(--ink) 82%,transparent);max-width:74px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color var(--t-ui,200ms) ease}
+.bx-st.sel .bx-stl{color:var(--bv);font-weight:750}
+
+/* toque e mouse: a miniatura "respira" (a compressão do botão vem do motion.js) */
+.bx-st:active .bx-ring-a img{scale:1.24}
+@media (hover:hover) and (pointer:fine){.bx-st:hover .bx-ring-a img{scale:1.24}.bx-st:hover .bx-ring{box-shadow:0 12px 22px -10px color-mix(in srgb,var(--a,#7C3AED) 90%,transparent)}}
+/* ligação visual entre a faixa e o cartão principal */
+.bx-sts+.bx-hero{margin-top:12px}
+.bx-back{display:inline-flex;align-items:center;gap:6px;min-height:40px;margin-top:6px;padding:0 4px;font-size:13px;font-weight:700;color:var(--bv)}
+
+/* prévia em telas curtas */
+.bxs-step{margin:0;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#C4A3FF}
+.bxs-body>.bx-chip{align-self:flex-start;margin-top:10px}
+.bxs-lead{margin:10px 0 0;font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1.12;text-wrap:balance}
+.bxs-body .bxs-d{font-size:15px;line-height:1.45}
+.bxs-caps{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.bxs-caps span{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:99px;background:#1C1230;border:1px solid #3A2A57;font-size:13px;font-weight:600}
+.bxs-caps .ic{color:#C4A3FF}
+.bxs-ctx{margin:8px 0 0;font-size:14px;line-height:1.4;color:#D9CEF5}
+.bxs-q{margin:8px 0 0;font-size:19px;font-weight:700;line-height:1.25}
+.bxs-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.bxs-o{min-height:48px;padding:8px 10px;border-radius:14px;background:#1C1230;border:1.5px solid #3A2A57;color:#fff;font-size:15px;font-weight:700;transition:background-color var(--t-ui,200ms) ease,border-color var(--t-ui,200ms) ease}
+.bxs-o.right{background:#14532D;border-color:#4ADE80}
+.bxs-o.wrong{background:#4C1D2B;border-color:#FB7185}
+.bxs-o:disabled{cursor:default}
+.bxs-fb{min-height:1.4em;margin:10px 0 0;font-size:14px;line-height:1.4;color:#EDE6FF}
+.bxs-ft{position:relative;z-index:3;display:flex;justify-content:space-between;gap:10px;padding:0 20px 18px}
+.bxs-nb{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:99px;background:#1C1230;border:1px solid #3A2A57;color:#fff;font-size:14px;font-weight:700;touch-action:manipulation}
+.bxs-nb.on{margin-left:auto;background:#fff;color:#1E0B3A;border-color:#fff}
+.bxs-nb[disabled]{visibility:hidden}
+.bxs-nb:focus-visible,.bxs-o:focus-visible,.bxs-cta:focus-visible,.bxs-x:focus-visible{outline:2px solid #C4A3FF;outline-offset:2px}
+.bxs-body{padding-bottom:12px}
+.bxs-bars span{transition:background-color var(--t-ui,200ms) ease}
+html.rm .bx-ring-a img{transition:none}
+@media (prefers-reduced-motion:reduce){.bx-ring-a img{transition:none}}

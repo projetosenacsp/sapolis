@@ -2,12 +2,10 @@
    SApólis · Ilha dinâmica (central compacta). A ilha é escura nos dois modos.
    ========================================================= */
 /* mais compacta: largura máxima e alturas menores; transições de 200–300 ms */
-#isl{transition:width .3s var(--sp),height .3s var(--sp),border-radius .3s var(--sp),transform .3s var(--sp),top .3s var(--sp),box-shadow .3s ease}
 #isl[data-s=hist],#isl[data-s=music],#isl[data-s=xp],#isl[data-s=prev],#isl[data-s=notif]{--w:min(100%,360px)}
 #isl[data-s=hist]{--r:28px}
 #isl[data-s=music]{--h:84px;--r:28px}#isl[data-s=xp]{--h:92px;--r:28px}#isl[data-s=prev]{--h:84px;--r:28px}#isl[data-s=notif]{--h:64px;--r:26px}
 #isl[data-s=hist] .p-hist,#isl[data-s=music] .p-music,#isl[data-s=xp] .p-xp,#isl[data-s=prev] .p-prev,#isl[data-s=notif] .p-notif{transition-delay:.08s}
-.pane{transition:opacity .18s,transform .26s var(--sp)}
 #isl[data-s=prev] #pv-t{font-size:17px}#isl[data-s=xp] .xpn{font-size:28px}
 .p-xp svg{width:56px;height:56px}
 .p-notif>span{flex-shrink:0}

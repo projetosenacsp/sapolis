@@ -50,7 +50,7 @@ html:not(.dark) .blob{opacity:.17!important}html:not(.dark) body{background:radi
 .sw[aria-checked=true]{background:#7C3AED}.sw[aria-checked=true]::after{transform:translateX(18px)}
 /* cápsula */
 #top{position:absolute;inset:0 0 auto 0;z-index:30;padding:12px 16px 0;pointer-events:none}
-#isl{--w:42px;--h:42px;--r:34%;position:relative;top:0;margin:0 auto;width:var(--w);height:var(--h);border-radius:var(--r);overflow:hidden;background:#0A0512;color:#fff;pointer-events:auto;box-shadow:0 14px 30px -12px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.12);transition:width .6s var(--sp),height .6s var(--sp),border-radius .6s var(--sp),transform .6s var(--sp),top .6s var(--sp),box-shadow .4s ease}
+#isl{--w:42px;--h:42px;--r:34%;position:relative;top:0;margin:0 auto;width:var(--w);height:var(--h);border-radius:var(--r);overflow:hidden;background:#0A0512;color:#fff;pointer-events:auto;box-shadow:0 14px 30px -12px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.12)}
 /* inativa: a própria ilha vira o losango líquido da logo; ao abrir, gira e se estica */
 #isl::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s ease;background:radial-gradient(60% 50% at 30% 26%,rgba(228,210,255,.95),rgba(228,210,255,0) 58%),radial-gradient(75% 75% at 80% 82%,rgba(139,92,246,.95),rgba(139,92,246,0) 62%),radial-gradient(50% 40% at 85% 25%,rgba(196,160,255,.35),rgba(196,160,255,0) 70%),linear-gradient(135deg,#2B1456 0%,#090313 52%,#1E0C3D 100%)}
 #isl::after{content:"";position:absolute;left:24%;top:4%;width:42%;height:12%;border-radius:99px;pointer-events:none;opacity:0;transition:opacity .3s ease;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.85) 45%,rgba(255,255,255,0));transform:rotate(-45deg) translate(-2px,8px);filter:blur(.6px)}
@@ -750,16 +750,19 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
 .dark .tplay{background:rgba(245,244,248,.95);color:#17151D}
 </style>
 <link rel="stylesheet" href="lab/lab.css?v=20261204c">
-<link rel="stylesheet" href="ilha/ilha.css">
-<link rel="stylesheet" href="motion/motion.css">
+<link rel="stylesheet" href="ilha/ilha.css?v=20261205b">
+<link rel="stylesheet" href="motion/motion.css?v=20261205b">
 <link rel="stylesheet" href="onboarding/onboarding.css">
 <link rel="stylesheet" href="ui/refine.css">
-<link rel="stylesheet" href="ui/carrossel.css">
+<link rel="stylesheet" href="ui/carrossel.css?v=20261205b">
 <link rel="stylesheet" href="ui/vivo.css">
-<link rel="stylesheet" href="ui/missoes.css">
-<link rel="stylesheet" href="ui/cvision.css?v=20261204c">
-<link rel="stylesheet" href="ui/biblioteca.css?v=20261204c">
+<link rel="stylesheet" href="ui/missoes.css?v=20261205d">
+<link rel="stylesheet" href="ui/cvision.css?v=20261205b">
+<link rel="stylesheet" href="ui/biblioteca.css?v=20261205b">
 <link rel="stylesheet" href="ui/noir.css">
+<link rel="stylesheet" href="ui/polish.css?v=20261205b">
+<link rel="stylesheet" href="ui/revisao.css?v=20261205d">
+<link rel="stylesheet" href="ui/elevacao.css?v=20261205d">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -839,20 +842,19 @@ html:not(.dark) body{background:radial-gradient(60% 50% at 50% 28%,#F1EDF9,#E3E1
             <button data-a="nav" data-k="bib" class="btn hglow absolute bottom-4 left-5" style="background:#fff;color:#2E1065">Explorar</button>
           </article>
         </div>
-        <div class="hc-ui"><button id="hcprev" class="hc-arr" aria-label="Destaque anterior"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button><div id="hcdots" class="hc-dots"></div><button id="hcnext" class="hc-arr" aria-label="Próximo destaque"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+        <div class="hc-ui"><button id="hcprev" class="hc-arr" aria-label="Destaque anterior"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button><div id="hcdots" class="hc-dots"></div><button id="hcnext" class="hc-arr" aria-label="Próximo destaque"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button><button id="hcplay" class="hc-arr hc-pp" aria-pressed="false" aria-label="Pausar avanço automático dos destaques"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg></button></div><p id="hcstat" class="sr-only" aria-live="polite"></p>
       </section>
-      <div class="glass card mt-5 flex items-center gap-4">
-        <span class="hex grid h-16 w-16 shrink-0 place-items-center text-white" style="background:linear-gradient(160deg,#5B21B6,#8B5CF6)"><span class="lvv ser text-[26px] leading-none">2</span></span>
+      <h2 class="h2 mt-10 text-[24px]">Continue de onde parou</h2>
+      <div class="glass card lvrow mt-4 flex items-center gap-3.5">
+        <span class="hex grid h-12 w-12 shrink-0 place-items-center text-white" style="background:linear-gradient(160deg,#5B21B6,#8B5CF6)"><span class="lvv ser text-[21px] leading-none">2</span></span>
         <div class="min-w-0 flex-1"><p class="tn text-[15px] font-bold">Level <span class="lvv">2</span> • <span class="xpv">1237</span> XP</p><div class="seg mt-2.5"><i class="pf" style="width:0"></i></div><p class="mut mt-2 text-[13px]"><span class="fal"></span></p></div>
       </div>
-      <h2 class="h2 mt-10 text-[24px]">Continue de onde parou</h2>
-      <div id="cont" class="mt-4 grid gap-3"></div>
+      <div id="cont" class="mt-3 grid gap-3"></div>
+      <section id="recs" aria-labelledby="rv-h"></section>
       <!-- SAPÓLIS VISION: entrada (câmera + mapa) -->
       <section id="vis-entry" aria-labelledby="vis-h"></section>
       <h2 class="h2 mt-10 text-[24px]">Descubra São Paulo em 7 Rotas</h2>
       <div id="catrow" class="-mx-5 mt-4 flex snap-x gap-3 overflow-x-auto px-5 pb-2" style="scrollbar-width:none"></div>
-      <h2 class="h2 mt-10 text-[24px]">Para você</h2>
-      <div id="recs" class="mt-4 grid gap-3"></div>
       <h2 class="h2 mt-10 text-[24px]">Missões e desafios</h2>
       <!-- carrossel compacto com os 5 minijogos e o estado de cada um (ui/vivo.js) -->
       <div id="mrail" class="rail mt-4" aria-label="Minijogos. Deslize para ver mais."></div>
@@ -1426,8 +1428,8 @@ function rPer(){const L=lvl(),b0=L*500,n=streak(),d=new Date(),dow=(d.getDay()+6
  const nd=R.filter(r=>S.done['les:'+r.id]).length;
  $('#v-per').innerHTML=`<div class="flex items-start justify-between gap-3"><div class="min-w-0"><h1 class="ptitle text-[38px] leading-[1.06]">${greet()}</h1><p class="sub mt-2.5">${cap1(d.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'}))} · ${today?'ofensiva garantida hoje':'conclua uma atividade quando quiser'}</p></div>${lume('happy','h-[84px] w-[68px]',1)}</div>
  <div class="glass card mt-6"><div class="flex items-center gap-3.5"><span class="hex grid h-12 w-12 place-items-center text-white" style="background:linear-gradient(160deg,#FB7185,#7C3AED)">${ic('flame','h-6 w-6')}</span><div><h2 class="text-[20px]">Ofensiva Diária</h2><p class="mut tn text-[13px]">${n} ${n==1?'dia':'dias'} seguidos</p></div></div><div class="mt-5 grid grid-cols-7 gap-1.5">${wk}</div></div>
- <div class="relative mt-5 overflow-hidden rounded-[32px] p-6 text-white" style="background:radial-gradient(90% 80% at 100% 0%,rgba(196,181,253,.7),transparent 60%),linear-gradient(135deg,#4C1D95,#6D28D9 85%);box-shadow:0 30px 50px -24px rgba(91,33,245,.7),inset 0 1px 0 rgba(255,255,255,.3)">
-  <div class="flex items-center gap-5"><span class="hex grid h-[84px] w-[84px] shrink-0 place-items-center" style="background:linear-gradient(160deg,rgba(255,255,255,.4),rgba(26,16,37,.55))"><span class="ser text-[36px] leading-none">${L}</span></span><div><p class="text-[15px] font-semibold text-white/85">Level ${L} •</p><p class="ser tn mt-0.5 text-[40px] leading-none">${S.xp} <span class="font-sans text-[18px] font-bold tracking-normal text-white/80">XP</span></p></div></div>
+ <div class="relative mt-5 overflow-hidden rounded-[32px] p-6 text-white" style="background:radial-gradient(90% 80% at 100% 0%,rgba(196,181,253,.7),transparent 60%),linear-gradient(135deg,#4C1D95,#6D28D9 85%);box-shadow:var(--el-2),inset 0 1px 0 rgba(255,255,255,.3)">
+  <div class="flex items-center gap-5"><span class="hex grid h-[84px] w-[84px] shrink-0 place-items-center" style="background:linear-gradient(160deg,rgba(255,255,255,.4),rgba(26,16,37,.55))"><span class="ser text-[36px] leading-none">${L}</span></span><div><p class="text-[15px] font-semibold text-white/85">Level ${L}</p><p class="ser tn mt-0.5 text-[40px] leading-none">${S.xp} <span class="font-sans text-[18px] font-bold tracking-normal text-white/80">XP</span></p></div></div>
   <div class="mt-6 h-4 overflow-hidden rounded-full" style="background:rgba(26,16,37,.5);box-shadow:inset 0 2px 4px rgba(0,0,0,.35)" role="progressbar" aria-label="Progresso para o próximo level" aria-valuemin="0" aria-valuemax="500" aria-valuenow="${S.xp-b0}"><div class="h-full rounded-full" style="width:0;background:linear-gradient(90deg,#fff,#E9D5FF);box-shadow:0 0 18px rgba(255,255,255,.6);transition:width 1.2s cubic-bezier(.16,1,.3,1)" data-w="${(S.xp-b0)/5}"></div></div>
   <div class="tn mt-2.5 flex justify-between text-[12px] font-semibold text-white/85"><span>Level ${L} · ${b0}</span><span>Level ${L+1} · ${b0+500}</span></div><p class="mt-4 text-[14px] font-semibold">Faltam ${b0+500-S.xp} XP para o Level ${L+1}</p></div>
  <h3 class="mt-9 text-[22px]">Conquistas <span class="achn tn">${ACH.filter(a=>S.ach[a[0]]).length}/${ACH.length}</span></h3><div class="achg">${ACH.map((a,i)=>{const u=S.ach[a[0]];return `<button class="acht ${u?'on':''}" data-a="achi" data-i="${i}" aria-label="${a[1]}: ${u?'conquistada':'bloqueada. '+a[2]}"><span class="achb" aria-hidden="true"><span class="achx">${ic(a[3]=='sigma'?'m':a[3],'h-[22px] w-[22px]')}</span>${u?'':`<span class="achl">${ic('lock','h-3 w-3')}</span>`}</span><span class="achm">${a[1]}</span></button>`}).join('')}</div>
@@ -1562,13 +1564,11 @@ function refresh(){const L=lvl(),b0=L*500;$$('.lvv').forEach(e=>e.textContent=L)
 const AREA={mat:'matematica',red:'redacao',bio:'biologia',fis:'fisica',qui:'quimica',geo:'geografia',por:'portugues',hist:'historia'};
 const areaImg=id=>AREA[id]?`capas/areas/${AREA[id]}.webp`:null;
 const miniCard=r=>{const a=areaImg(r.id);return `<button data-a="route" data-r="${r.id}" class="press shrink-0 text-left" style="width:152px" aria-label="${r.n}: ${prog(r)}% concluído"><div class="bcov acov ${a?'':'bgrad'}" style="--a:${r.a};--b:${r.b};aspect-ratio:1;border-radius:22px">${a?`<img src="${a}" alt="" decoding="sync">`:''}<span class="bshade" aria-hidden="true"></span>${prog(r)>=100?`<span class="rbadge">${ic('check','ic')}Concluída</span>`:''}<p class="btit" style="font-size:17px">${r.n}</p></div><div class="mt-2 flex items-center gap-2">${bar(prog(r),'flex-1')}<span class="tn text-[12px] font-bold">${prog(r)}%</span></div><p class="bpl cta mt-1.5">${cta(r)}<svg class="ic cta-ar" aria-hidden="true"><use href="#i-arrow"/></svg></p></button>`};
-const contCard=(at,r,title,sub,p,label,prim)=>`<button ${at} class="glass press flex items-center gap-3.5 rounded-[26px] p-4 text-left">${areaImg(r.id)?`<span class="athumb" aria-hidden="true"><img src="${areaImg(r.id)}" alt="" decoding="sync"></span>`:`<span class="cov hex grid h-12 w-12 shrink-0 place-items-center" style="--a:${r.a};--b:${r.b}">${ic(r.ic,'h-5 w-5')}</span>`}<div class="min-w-0 flex-1"><p class="truncate text-[17px] font-semibold">${title}</p><p class="mut text-[13px]">${sub}</p><div class="seg mt-2"><i style="width:${p}%"></i></div></div><span class="${prim?'btn !min-h-[38px] !px-3.5 !text-[13px]':'pill'} shrink-0">${label}</span></button>`;
+const contCard=(at,r,title,sub,p,label,prim)=>`<button ${at} class="glass press flex items-center gap-3.5 rounded-[26px] p-4 text-left">${areaImg(r.id)?`<span class="athumb" aria-hidden="true"><img src="${areaImg(r.id)}" alt="" decoding="sync"></span>`:`<span class="cov hex grid h-12 w-12 shrink-0 place-items-center" style="--a:${r.a};--b:${r.b}">${ic(r.ic,'h-5 w-5')}</span>`}<div class="min-w-0 flex-1"><p class="truncate text-[17px] font-semibold">${title}</p><p class="mut text-[13px]">${sub}</p><div class="seg mt-2"><i style="width:${p}%"></i></div></div><span class="cgo${prim?' on':''}" aria-hidden="true">${ic('arrow','h-4 w-4')}</span><span class="sr-only">${label}</span></button>`;
 function rExp(){
  const hd=S.done['les:hist'],nx=ORDER.map(k=>RM[k]).filter(r=>prog(r)>0&&prog(r)<100).sort((a,b)=>prog(b)-prog(a))[0]||S.ob.subj.map(k=>RM[k]).find(r=>r&&prog(r)<100)||RM.mat;
  $('#cont').innerHTML=contCard('data-a="les" data-st="1"',HC,'Revolução Francesa',hd?'Lição concluída':'Compreender · linha do tempo',hd?100:40,hd?'Rever lição':'Continuar lição',!hd)+contCard(`data-a="route" data-r="${nx.id}"`,nx,nx.n,place(nx),prog(nx),cta(nx),hd);
  $('#catrow').innerHTML=[...ORDER.map(k=>RM[k]),HC].map(miniCard).join('');
- const low=[...ORDER.map(k=>RM[k])].filter(r=>prog(r)<100).sort((a,b)=>prog(a)-prog(b))[0],rc=S.rev.slice(0,2).map(r=>{const [d,...t]=r.t.split(': ');return ['Rever '+t.join(': ').replace(/^./,c=>c.toLowerCase()),d+' · revisão '+r.d,r.r||'hist']});const pr=S.ob.subj.map(k=>k=='hist'?HC:RM[k]).filter(r=>r&&prog(r)<100).slice(0,2).map(r=>['Explorar '+r.n,'Você priorizou '+r.n+' · '+place(r),r.id]);if(S.ob.goals.includes('red'))pr.push(['Treinar Redação','Seu objetivo: melhorar a redação','lab']);if(S.ob.level=='dif')pr.push(['Jogar relâmpago','Para praticar questões mais difíceis','rel']);if(low&&!pr.length)pr.push(['Explorar '+low.n,place(low)+' · '+prog(low)+'% concluído',low.id]);rc.splice(1,0,...pr);
- $('#recs').innerHTML=rc.slice(0,3).map(r=>`<button ${r[2]=='lab'?'data-a="lab"':r[2]=='rel'?'data-a="game" data-g="rel"':`data-a="route" data-r="${r[2]}"`} class="glass press flex items-center gap-3.5 rounded-[24px] p-4 text-left"><span class="hex grid h-11 w-11 shrink-0 place-items-center bg-[#6D28D9] text-white">${ic('bolt')}</span><div class="min-w-0 flex-1"><p class="text-[16px] font-semibold">${r[0]}</p><p class="mut text-[13px]">${r[1]}</p></div><span class="lil text-[20px]">›</span></button>`).join('');
  $('#sp').innerHTML=SP.map((p,i)=>{const v=S.done['sp:'+i];return `<div class="glass flex items-center gap-4 rounded-[26px] p-4"><span class="cov hex grid h-14 w-14 shrink-0 place-items-center" style="--a:#4338CA;--b:#C4B5FD">${ic('pin','h-6 w-6')}</span><div class="min-w-0 flex-1"><p class="ser text-[19px] leading-tight">${p[0]}</p><p class="lil text-[13px] font-semibold">${p[1]} · +40 XP</p><p class="mut mt-1 text-[13px] leading-snug">${p[2]}</p></div><button data-a="visit" data-i="${i}" class="pill shrink-0" aria-pressed="${!!v}">${v?ic('check','h-3.5 w-3.5')+'Visitado':'Registrar'}</button></div>`}).join('')}
 function rCom(){const rk=[...FR,[' eu',S.wk]].sort((a,b)=>b[1]-a[1]),me=rk.findIndex(r=>r[0]==' eu'),enter=view!=='com',ahead=me>0?rk[me-1]:null,an=enter?'in':'';
  const nm=r=>r[0]==' eu'?(nick()||'Você'):r[0],isMe=r=>r[0]==' eu';
@@ -1673,7 +1673,7 @@ function obFinish(){const first=FLOW.state=='preferences';S.ob.done=true;save();
  if(first)flowAdvance('prefs');                      /* primeiro acesso: segue para o tutorial */
  else{obClose();go('per');toast('Preferências atualizadas')}   /* edição pelo Perfil: volta ao Perfil */
  refresh()}
-function obSummary(){const ob=S.ob;return `<div class="glass card mt-4 !p-4 grid gap-3"><div><p class="mut text-[13px]">Objetivo</p><p class="text-[15px] font-semibold leading-snug">${ob.goals.length?ob.goals.map(g=>obLabel(OBG,g)).join(' · '):'Ainda não definido'}</p></div><div><p class="mut text-[13px]">Disciplinas prioritárias</p><p class="text-[15px] font-semibold">${ob.subj.length?ob.subj.map(k=>obLabel(OBS,k)).join(', '):'Todas por igual'}</p></div><div><p class="mut text-[13px]">Estudo por dia</p><p class="text-[15px] font-semibold">${ob.time?ob.time+' minutos · flexível':'Sem meta definida'}</p></div><button class="btn2 w-full" data-a="obedit">Editar preferências</button><button class="btn2 w-full" data-a="tour">Rever apresentação</button><button class="btn2 w-full" data-a="gtour">Rever tutorial</button></div>`}
+function obSummary(){const ob=S.ob;return `<div class="glass card mt-4 !p-4 grid gap-3"><div><p class="mut text-[13px]">Objetivo</p><p class="text-[15px] font-semibold leading-snug">${ob.goals.length?ob.goals.map(g=>obLabel(OBG,g)).join(' · '):'Ainda não definido'}</p></div><div><p class="mut text-[13px]">Disciplinas prioritárias</p><p class="text-[15px] font-semibold">${ob.subj.length?ob.subj.map(k=>obLabel(OBS,k)).join(', '):'Todas por igual'}</p></div><div><p class="mut text-[13px]">Estudo por dia</p><p class="text-[15px] font-semibold">${ob.time?ob.time+' minutos · flexível':'Sem meta definida'}</p></div><div class="jlist"><button class="jrow" data-a="obedit"><span class="jrow-i">${ic('pen','h-4 w-4')}</span><span class="min-w-0 flex-1">Editar preferências</span>${ic('arrow','h-4 w-4')}</button><button class="jrow" data-a="tour"><span class="jrow-i">${ic('play','h-4 w-4')}</span><span class="min-w-0 flex-1">Rever apresentação</span>${ic('arrow','h-4 w-4')}</button><button class="jrow" data-a="gtour"><span class="jrow-i">${ic('help','h-4 w-4')}</span><span class="min-w-0 flex-1">Rever tutorial</span>${ic('arrow','h-4 w-4')}</button></div></div>`}
 
 /* ---------- Apresentação: 7 telas antes do questionário ---------- */
 const TOUR_KEY='sap-tour';
@@ -1869,7 +1869,7 @@ function visArt(id){const W='rgba(255,255,255,',g=(a)=>W+a+')',u='vc'+(++VU);let
  return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${s}</svg>`}
 
 /* ---------- entrada na página inicial ---------- */
-function visEntry(){return `<h2 id="vis-h" class="h2 mt-10 text-[24px]">Descubra São Paulo</h2><p class="sub mt-1.5">A cidade também é sua sala de aula.</p>
+function visEntry(){return `<h2 id="vis-h" class="h2 mt-10 text-[24px]">A cidade é sua sala de aula</h2>
  <div class="vcard cov mt-4 rounded-[32px] p-5" style="--a:#4C1D95;--b:#A78BFA;box-shadow:0 30px 50px -26px rgba(76,29,149,.8)">${TSKY.replace('class="tsky"','class="vsky absolute"')}
   <span class="vbadge">${ic('scan','h-4 w-4')}SApólis Vision</span>
   <div class="mt-3 flex items-end gap-3">${lume('happy','h-[86px] w-[70px]',true)}<p class="vbub">Que tal descobrir o que São Paulo pode ensinar hoje?</p></div>
@@ -2270,11 +2270,13 @@ setTimeout(()=>{if(cur=='idle'&&FLOW.state=='app')notify('Bruno ganhou 40 XP e p
 <script src="motion/motion.js"></script>
 <!-- Efeitos sonoros: Lumiri Sound Pack (assets/sapolis/sounds) -->
 <script src="audio/sons.js"></script>
-<script src="ui/carrossel.js"></script>
+<script src="ui/carrossel.js?v=20261205b"></script>
 <script src="ui/vivo.js"></script>
-<script src="ui/missoes.js"></script>
-<script src="ui/biblioteca.js?v=20261204c"></script>
+<script src="ui/missoes.js?v=20261205e"></script>
+<script src="ui/biblioteca.js?v=20261205b"></script>
 <script src="ui/cvision-data.js?v=20261204c"></script>
-<script src="ui/cvision.js?v=20261204c"></script>
+<script src="ui/cvision.js?v=20261205b"></script>
+<script src="ui/polish.js?v=20261205b"></script>
+<script src="ui/revisao.js?v=20261205d"></script>
 </body>
 </html>
