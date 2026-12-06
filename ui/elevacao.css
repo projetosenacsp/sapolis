@@ -1,0 +1,87 @@
+/* SApólis · Elevação, sombras e brilhos (05/12/2026)
+   Carregado por último. Uma escala única no lugar das sombras roxas pesadas e dos halos permanentes.
+
+   Hierarquia
+   --el-1  cartão comum ............ quase só borda (claro) · nada (escuro)
+   --el-2  botão / cartão com imagem  profundidade mínima
+   --el-3  pop-up / flutuante ........ sombra suave de sobreposição
+   Brilho  só em estado ativo (ilha tocando) ou temporário (recompensa, .glow).
+
+   Claro: sombras neutras (tom frio, baixa opacidade), nunca manchas roxas.
+   Escuro: superfícies e bordas fazem a separação; sombra só onde algo flutua. */
+:root{
+ --el-c:24 18 38;/* cor-base das sombras no claro (grafite levemente frio) */
+ --el-1:0 1px 2px rgb(var(--el-c)/.04),0 2px 8px -3px rgb(var(--el-c)/.06);
+ --el-2:0 1px 2px rgb(var(--el-c)/.06),0 6px 14px -6px rgb(var(--el-c)/.14);
+ --el-3:0 2px 6px rgb(var(--el-c)/.06),0 18px 36px -14px rgb(var(--el-c)/.2);
+ --el-hi:inset 0 1px 0 rgb(255 255 255/.9);
+}
+html.dark,html.dark:not(.mono),html.dark.mono{
+ --el-1:none;
+ --el-2:0 1px 2px rgb(0 0 0/.35);
+ --el-3:0 16px 36px -14px rgb(0 0 0/.7);
+ --el-hi:inset 0 1px 0 rgb(255 255 255/.05);
+}
+
+/* superfícies (.glass e afins usam --sh): cartão comum */
+html:not(.dark),html.mono:not(.dark){--sh:var(--el-1),var(--el-hi)}
+html.dark,html.dark:not(.mono),html.dark.mono{--sh:var(--el-hi)}
+
+/* ---------- cartões com imagem ---------- */
+.hc-card,.hc-card.on,.dark .hc-card.on{box-shadow:var(--el-2)}/* carrossel: sem halo violeta sob o cartão central */
+.athumb{box-shadow:var(--el-2),inset 0 0 0 1px rgb(255 255 255/.12)}/* miniaturas: sem mancha roxa embaixo */
+.athumb.athumb-lg{box-shadow:var(--el-2),0 0 0 2px rgb(255 255 255/.2)}
+.bcov,.gcard,.lhero,.bx-hero,.bx-pf{box-shadow:var(--el-2)}
+html.dark:not(.mono) .gcard,html.dark .bx-hero,html.dark .bx-pf,.dark .bcov,.dark .lhero{box-shadow:none}
+.dh-card{box-shadow:var(--el-2)}
+.dark .dh-card{box-shadow:none}
+/* Lumiri sobre o card de Missões: sombra que segue a silhueta, mais curta e leve */
+.dh-lumi{filter:drop-shadow(0 6px 8px rgb(10 0 30/.3))}
+
+/* ---------- botões ---------- */
+.cgo.on{box-shadow:0 1px 2px rgb(46 16 101/.25)}
+.dark .btn,.dark .tcta,.dark #tour.hero .tcta,
+html.dark:not(.mono) .btn,html.dark:not(.mono) .tcta,html.dark:not(.mono) #tour.hero .tcta,
+.dark #tour:not(.hero) .tcta,html.dark:not(.mono) #tour:not(.hero) .tcta{box-shadow:var(--el-2)}
+#tour.hero .tcta{box-shadow:var(--el-2)}
+/* item ativo da barra: cor e posição bastam, sem halo */
+#nind,html.dark:not(.mono) #nind{box-shadow:0 1px 3px rgb(46 16 101/.2)}
+html.dark #nind,html.dark:not(.mono) #nind{box-shadow:none}
+
+/* ---------- flutuantes ---------- */
+#nav,.side,html.dark:not(.mono) #nav,html.dark:not(.mono) .side{box-shadow:var(--el-3)}/* a barra flutua: sobreposição, não cartão */
+.gt-pop,.dark .gt-pop,html.dark:not(.mono) .gt-pop{box-shadow:var(--el-3)}
+.tbub{box-shadow:var(--el-3)}
+html.dark:not(.mono) .tpanel{box-shadow:0 0 0 1px var(--nx-line),var(--el-3)}
+html.dark:not(.mono) .lc-next{box-shadow:var(--el-3)}
+
+/* ilha aberta: sobreposição suave (antes, sombra preta a 60% também no tema claro) */
+#isl{box-shadow:var(--el-3),inset 0 0 0 1px rgb(255 255 255/.12)}
+/* ---------- ilha: sombra curta que acompanha o losango; halo só quando toca música ---------- */
+#isl[data-s=idle],#isl[data-s=mini]{box-shadow:inset 0 1.5px 2px rgb(255 255 255/.7),inset 0 -3px 6px rgb(167 139 250/.6),inset 3px 0 4px rgb(255 255 255/.14),0 3px 8px rgb(10 0 30/.35)}
+#isl[data-s=idle]:hover,#isl[data-s=mini]:hover{box-shadow:inset 0 1.5px 2px rgb(255 255 255/.7),inset 0 -3px 6px rgb(167 139 250/.6),inset 3px 0 4px rgb(255 255 255/.14),0 4px 10px rgb(10 0 30/.4)}
+.playing #isl[data-s=idle],.playing #isl[data-s=mini]{box-shadow:inset 0 1.5px 2px rgb(255 255 255/.7),inset 0 -3px 6px rgb(167 139 250/.6),0 3px 8px rgb(10 0 30/.35),0 0 14px rgb(167 139 250/.45)}
+.igem{box-shadow:inset 0 1px 1.5px rgb(255 255 255/.7),inset 0 -2px 4px rgb(167 139 250/.55),inset 2px 0 3px rgb(255 255 255/.14),0 2px 5px rgb(0 0 0/.45)}
+.playing .igem{box-shadow:inset 0 1px 1.5px rgb(255 255 255/.7),inset 0 -2px 4px rgb(167 139 250/.55),0 2px 5px rgb(0 0 0/.45),0 0 10px rgb(167 139 250/.45)}
+
+/* ---------- ícones: sem brilho permanente ---------- */
+.acht.on .achx{box-shadow:inset 0 0 0 1px rgb(106 72 194/.14),var(--el-1)}
+.dark .acht.on .achx{box-shadow:inset 0 0 0 1px rgb(255 255 255/.12)}
+.dark .tico{filter:drop-shadow(0 6px 10px rgb(0 0 0/.45))}
+/* stories da Biblioteca: o anel colorido já destaca; a sombra fica curta e suave */
+.bx-ring{box-shadow:0 4px 10px -6px color-mix(in srgb,var(--a,#7C3AED) 55%,transparent)}
+.bx-ring.is-new:not(.is-fresh){box-shadow:none}
+.bx-st.sel .bx-ring{box-shadow:0 0 0 3px var(--bg),0 0 0 4.5px color-mix(in srgb,var(--bv) 55%,transparent),0 4px 10px -6px color-mix(in srgb,var(--a,#7C3AED) 60%,transparent)}
+@media (hover:hover) and (pointer:fine){.bx-st:hover .bx-ring{box-shadow:0 6px 12px -6px color-mix(in srgb,var(--a,#7C3AED) 60%,transparent)}}
+.dark .bx-ring{box-shadow:none}
+.dark .bx-st.sel .bx-ring{box-shadow:0 0 0 3px var(--bg),0 0 0 4.5px color-mix(in srgb,var(--bv) 55%,transparent)}
+
+/* ---------- Lumiri: o neon do tema escuro vira um brilho curto que segue a silhueta ---------- */
+.dark .lumiri .ln{filter:drop-shadow(0 0 6px rgb(244 114 182/.35))}
+.dark .tlu{filter:drop-shadow(0 0 10px rgb(217 70 239/.3))}
+
+/* ---------- tutorial: gema e pop-up sem pulso de luz constante ---------- */
+.tgem{animation:none;box-shadow:0 0 0 6px rgb(196 160 255/.18),0 8px 18px -6px rgb(46 16 101/.45)}
+.dark .tcen{box-shadow:0 0 0 8px rgb(137 54 240/.12),0 0 0 9px rgb(196 181 253/.16)}
+.dark .tsc1 .tdisc{box-shadow:inset 0 0 0 1px rgb(196 181 253/.12)}
+.tcrown{box-shadow:0 0 0 2px rgb(233 182 75/.7)}

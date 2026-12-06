@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "sapolis.flashcard.matematica.001.01",
+    "mission_id": "sapolis.mission.matematica.001",
+    "discipline": "matematica",
+    "theme": "Geometria e escala",
+    "front": "Na escala 1:200, quanto vale 1 cm do desenho na realidade?",
+    "back": "200 cm, ou seja, 2 m.",
+    "explanation": "A escala compara desenho e realidade usando a mesma unidade.",
+    "hint": "Escreva primeiro em cm e só depois converta para m.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar escala com um exemplo: na planta 1:50, quanto vale 1 cm?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.001.02",
+    "mission_id": "sapolis.mission.matematica.001",
+    "discipline": "matematica",
+    "theme": "Geometria e escala",
+    "front": "Se a escala passa de 1:100 para 1:200, o desenho do mesmo prédio fica maior ou menor?",
+    "back": "Menor: cada centímetro passa a representar o dobro da medida real.",
+    "explanation": "Quanto maior o número da escala, mais reduzido fica o desenho.",
+    "hint": "Pense em quantos cm reais cabem em 1 cm de desenho.",
+    "difficulty": "medio",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar escala com um exemplo: na planta 1:50, quanto vale 1 cm?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.001.03",
+    "mission_id": "sapolis.mission.matematica.001",
+    "discipline": "matematica",
+    "theme": "Geometria e escala",
+    "front": "Uma parede de 6 m é desenhada na escala 1:50. Quanto ela mede no papel?",
+    "back": "12 cm.",
+    "explanation": "6 m = 600 cm; 600 ÷ 50 = 12 cm.",
+    "hint": "Converta 6 m para centímetros antes de dividir.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 600/50 = 12"
+    ],
+    "review_suggestion": "Vamos revisar escala com um exemplo: na planta 1:50, quanto vale 1 cm?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.001.04",
+    "mission_id": "sapolis.mission.matematica.001",
+    "discipline": "matematica",
+    "theme": "Geometria e escala",
+    "front": "Uma maquete na escala 1:100 tem piso de 3 cm². Por que a área real não é 300 cm²?",
+    "back": "Porque a área cresce com o quadrado da escala: 3 × 100² = 30 000 cm² = 3 m².",
+    "explanation": "Comprimento e largura são ampliados 100 vezes cada; a área, 100 × 100 vezes.",
+    "hint": "Área tem duas dimensões.",
+    "difficulty": "avancado",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "calculo: 3*100**2 = 30000"
+    ],
+    "review_suggestion": "Vamos revisar escala com um exemplo: na planta 1:50, quanto vale 1 cm?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.001.05",
+    "mission_id": "sapolis.mission.matematica.001",
+    "discipline": "matematica",
+    "theme": "Geometria e escala",
+    "front": "Ana dividiu 6 m por 50 e escreveu “0,12 cm”. Qual foi o erro?",
+    "back": "O resultado 0,12 está em metros (0,12 m = 12 cm), não em centímetros.",
+    "explanation": "A unidade do resultado é a mesma da medida usada na conta.",
+    "hint": "Confira a unidade antes de escrever a resposta.",
+    "difficulty": "medio",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar escala com um exemplo: na planta 1:50, quanto vale 1 cm?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.002.01",
+    "mission_id": "sapolis.mission.matematica.002",
+    "discipline": "matematica",
+    "theme": "Porcentagem",
+    "front": "Quanto é 15% de R$ 80,00?",
+    "back": "R$ 12,00.",
+    "explanation": "15% = 0,15; 0,15 × 80 = 12.",
+    "hint": "Calcule 10% e 5% e some.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 0.15*80 = 12"
+    ],
+    "review_suggestion": "Vamos revisar porcentagens com um exemplo? Quanto é 10% de R$ 50,00?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.002.02",
+    "mission_id": "sapolis.mission.matematica.002",
+    "discipline": "matematica",
+    "theme": "Porcentagem",
+    "front": "Um desconto de 20% seguido de outro de 10% equivale a 30%?",
+    "back": "Não: equivale a 28%.",
+    "explanation": "O segundo desconto incide sobre o preço já reduzido: 0,8 × 0,9 = 0,72.",
+    "hint": "Multiplique os fatores, não some as taxas.",
+    "difficulty": "medio",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "calculo: 1-0.8*0.9 = 0.28"
+    ],
+    "review_suggestion": "Vamos revisar porcentagens com um exemplo? Quanto é 10% de R$ 50,00?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.002.03",
+    "mission_id": "sapolis.mission.matematica.002",
+    "discipline": "matematica",
+    "theme": "Porcentagem",
+    "front": "O que significa multiplicar um preço por 0,85?",
+    "back": "Aplicar um desconto de 15%.",
+    "explanation": "Pagar 85% do valor é deixar de pagar 15%.",
+    "hint": "Compare 0,85 com 1,00.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar porcentagens com um exemplo? Quanto é 10% de R$ 50,00?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.002.04",
+    "mission_id": "sapolis.mission.matematica.002",
+    "discipline": "matematica",
+    "theme": "Porcentagem",
+    "front": "Um preço sobe 10% e depois cai 10%. Volta ao valor inicial?",
+    "back": "Não: fica 1% menor (× 1,1 × 0,9 = × 0,99).",
+    "explanation": "A queda de 10% incide sobre um valor maior.",
+    "hint": "Teste com R$ 100,00.",
+    "difficulty": "avancado",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "calculo: 1.1*0.9 = 0.99"
+    ],
+    "review_suggestion": "Vamos revisar porcentagens com um exemplo? Quanto é 10% de R$ 50,00?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.002.05",
+    "mission_id": "sapolis.mission.matematica.002",
+    "discipline": "matematica",
+    "theme": "Porcentagem",
+    "front": "Por que “leve mais, pague menos” pode não ser economia?",
+    "back": "Porque só compensa se você usar tudo antes de estragar ou vencer.",
+    "explanation": "Economia real depende da quantidade necessária, não só do preço por unidade.",
+    "hint": "Pense em desperdício.",
+    "difficulty": "medio",
+    "reasoning_type": "interpretacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar porcentagens com um exemplo? Quanto é 10% de R$ 50,00?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.003.01",
+    "mission_id": "sapolis.mission.matematica.003",
+    "discipline": "matematica",
+    "theme": "Grandezas e medidas",
+    "front": "Como se calcula a velocidade média?",
+    "back": "Distância total ÷ tempo total.",
+    "explanation": "vm = Δs ÷ Δt, considerando o percurso inteiro.",
+    "hint": "Pense em “quanto andou por unidade de tempo”.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto tempo vai de 9h50 a 10h25?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.003.02",
+    "mission_id": "sapolis.mission.matematica.003",
+    "discipline": "matematica",
+    "theme": "Grandezas e medidas",
+    "front": "Partida 7h48 e chegada 8h21. Quanto durou o trajeto?",
+    "back": "33 minutos.",
+    "explanation": "De 7h48 a 8h00 são 12 min; de 8h00 a 8h21, mais 21.",
+    "hint": "Passe pela hora cheia.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 12+21 = 33"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto tempo vai de 9h50 a 10h25?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.003.03",
+    "mission_id": "sapolis.mission.matematica.003",
+    "discipline": "matematica",
+    "theme": "Grandezas e medidas",
+    "front": "Quanto é 15 minutos em horas?",
+    "back": "0,25 h.",
+    "explanation": "15 ÷ 60 = 0,25.",
+    "hint": "Uma hora tem 60 minutos.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto tempo vai de 9h50 a 10h25?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.003.04",
+    "mission_id": "sapolis.mission.matematica.003",
+    "discipline": "matematica",
+    "theme": "Grandezas e medidas",
+    "front": "Por que a média das velocidades dos trechos pode errar a velocidade média da viagem?",
+    "back": "Porque os trechos têm durações diferentes; o que vale é distância total ÷ tempo total.",
+    "explanation": "Um trecho rápido e curto pesa menos que um lento e longo.",
+    "hint": "Compare os tempos de cada trecho.",
+    "difficulty": "avancado",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto tempo vai de 9h50 a 10h25?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.003.05",
+    "mission_id": "sapolis.mission.matematica.003",
+    "discipline": "matematica",
+    "theme": "Grandezas e medidas",
+    "front": "Se uma rota é mais longa, mas sem trânsito, ela pode ser mais rápida?",
+    "back": "Sim: o tempo depende da distância e da velocidade média.",
+    "explanation": "t = d ÷ v: uma distância maior com velocidade bem maior pode levar menos tempo.",
+    "hint": "Use t = d ÷ v nas duas rotas.",
+    "difficulty": "medio",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto tempo vai de 9h50 a 10h25?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.004.01",
+    "mission_id": "sapolis.mission.matematica.004",
+    "discipline": "matematica",
+    "theme": "Porcentagem e grandezas",
+    "front": "Quantos litros há em 1 m³?",
+    "back": "1 000 litros.",
+    "explanation": "Um cubo de 1 m de lado comporta 1 000 L.",
+    "hint": "1 L equivale a 1 dm³.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Reduzir 20% de 300 L dá quanto?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.004.02",
+    "mission_id": "sapolis.mission.matematica.004",
+    "discipline": "matematica",
+    "theme": "Porcentagem e grandezas",
+    "front": "O consumo caiu de 150 L para 120 L por dia. Qual foi a redução percentual?",
+    "back": "20%.",
+    "explanation": "Redução de 30 L sobre 150 L: 30 ÷ 150 = 0,2.",
+    "hint": "Divida a redução pelo valor inicial.",
+    "difficulty": "medio",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 30/150 = 0.2"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Reduzir 20% de 300 L dá quanto?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.004.03",
+    "mission_id": "sapolis.mission.matematica.004",
+    "discipline": "matematica",
+    "theme": "Porcentagem e grandezas",
+    "front": "Por que comparar o consumo por pessoa, e não o total da casa?",
+    "back": "Porque famílias maiores naturalmente usam mais água no total.",
+    "explanation": "O consumo per capita permite comparações justas.",
+    "hint": "Pense numa casa com 2 e outra com 6 pessoas.",
+    "difficulty": "medio",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Reduzir 20% de 300 L dá quanto?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.004.04",
+    "mission_id": "sapolis.mission.matematica.004",
+    "discipline": "matematica",
+    "theme": "Porcentagem e grandezas",
+    "front": "Um banho de 10 min num chuveiro de 9 L/min gasta quanto?",
+    "back": "90 litros.",
+    "explanation": "9 × 10 = 90 L.",
+    "hint": "Vazão × tempo.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 9*10 = 90"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Reduzir 20% de 300 L dá quanto?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.004.05",
+    "mission_id": "sapolis.mission.matematica.004",
+    "discipline": "matematica",
+    "theme": "Porcentagem e grandezas",
+    "front": "Diminuir 30 L num consumo de 150 L é “reduzir 30%”?",
+    "back": "Não: é reduzir 20%, porque a porcentagem é calculada sobre 150.",
+    "explanation": "30 litros não é o mesmo que 30%.",
+    "hint": "Porcentagem é sempre em relação a um total.",
+    "difficulty": "avancado",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Reduzir 20% de 300 L dá quanto?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.005.01",
+    "mission_id": "sapolis.mission.matematica.005",
+    "discipline": "matematica",
+    "theme": "Matemática financeira",
+    "front": "Qual a fórmula dos juros simples?",
+    "back": "J = C × i × t.",
+    "explanation": "Capital vezes taxa vezes tempo, com taxa e tempo na mesma unidade.",
+    "hint": "C, i e t.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto são os juros de R$ 100,00 a 5% ao mês por 2 meses?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.005.02",
+    "mission_id": "sapolis.mission.matematica.005",
+    "discipline": "matematica",
+    "theme": "Matemática financeira",
+    "front": "Quanto rendem R$ 500,00 a 2% ao mês por 5 meses (juros simples)?",
+    "back": "R$ 50,00 de juros.",
+    "explanation": "500 × 0,02 × 5 = 50.",
+    "hint": "Calcule 2% de 500 e multiplique por 5.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 500*0.02*5 = 50"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto são os juros de R$ 100,00 a 5% ao mês por 2 meses?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.005.03",
+    "mission_id": "sapolis.mission.matematica.005",
+    "discipline": "matematica",
+    "theme": "Matemática financeira",
+    "front": "Taxa de 12% ao ano por 6 meses: qual taxa usar na fórmula?",
+    "back": "6% (meio ano), ou 1% ao mês por 6 meses.",
+    "explanation": "Taxa e tempo precisam estar na mesma unidade.",
+    "hint": "Converta meses em anos ou a taxa anual em mensal.",
+    "difficulty": "medio",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto são os juros de R$ 100,00 a 5% ao mês por 2 meses?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.005.04",
+    "mission_id": "sapolis.mission.matematica.005",
+    "discipline": "matematica",
+    "theme": "Matemática financeira",
+    "front": "6 parcelas de R$ 46,00 por um produto de R$ 240,00: quanto se paga a mais?",
+    "back": "R$ 36,00, ou 15% a mais.",
+    "explanation": "6 × 46 = 276; 276 − 240 = 36; 36 ÷ 240 = 0,15.",
+    "hint": "Calcule o total das parcelas.",
+    "difficulty": "medio",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "calculo: 6*46-240 = 36"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto são os juros de R$ 100,00 a 5% ao mês por 2 meses?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.005.05",
+    "mission_id": "sapolis.mission.matematica.005",
+    "discipline": "matematica",
+    "theme": "Matemática financeira",
+    "front": "Por que o parcelamento com juros pode comprometer o orçamento futuro?",
+    "back": "Porque o total pago fica maior e as parcelas ocupam a renda dos próximos meses.",
+    "explanation": "A dívida consome dinheiro que poderia ir para outras necessidades.",
+    "hint": "Pense nos meses seguintes.",
+    "difficulty": "avancado",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto são os juros de R$ 100,00 a 5% ao mês por 2 meses?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.006.01",
+    "mission_id": "sapolis.mission.matematica.006",
+    "discipline": "matematica",
+    "theme": "Porcentagem e estatística",
+    "front": "4 500 vacinados numa população-alvo de 5 000: qual a cobertura?",
+    "back": "90%.",
+    "explanation": "4 500 ÷ 5 000 = 0,9.",
+    "hint": "Divida e multiplique por 100.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 4500/5000 = 0.9"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? De 60% para 75%, quantos pontos percentuais?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.006.02",
+    "mission_id": "sapolis.mission.matematica.006",
+    "discipline": "matematica",
+    "theme": "Porcentagem e estatística",
+    "front": "A cobertura passou de 80% para 90%. Quantos pontos percentuais ela subiu?",
+    "back": "10 pontos percentuais.",
+    "explanation": "Diferença direta entre as porcentagens.",
+    "hint": "Subtraia 80 de 90.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? De 60% para 75%, quantos pontos percentuais?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.006.03",
+    "mission_id": "sapolis.mission.matematica.006",
+    "discipline": "matematica",
+    "theme": "Porcentagem e estatística",
+    "front": "E em termos relativos, quanto a cobertura subiu de 80% para 90%?",
+    "back": "12,5%.",
+    "explanation": "10 ÷ 80 = 0,125.",
+    "hint": "Divida o aumento pelo valor inicial.",
+    "difficulty": "avancado",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "calculo: 10/80 = 0.125"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? De 60% para 75%, quantos pontos percentuais?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.006.04",
+    "mission_id": "sapolis.mission.matematica.006",
+    "discipline": "matematica",
+    "theme": "Porcentagem e estatística",
+    "front": "Por que a cobertura usa a população-alvo, e não a população total?",
+    "back": "Porque cada vacina é indicada para um grupo; usar o total distorce o resultado.",
+    "explanation": "Incluir quem não deveria tomar a vacina reduz a cobertura de forma artificial.",
+    "hint": "Pense numa vacina infantil.",
+    "difficulty": "medio",
+    "reasoning_type": "interpretacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? De 60% para 75%, quantos pontos percentuais?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.006.05",
+    "mission_id": "sapolis.mission.matematica.006",
+    "discipline": "matematica",
+    "theme": "Porcentagem e estatística",
+    "front": "Um bairro com 2 000 vacinados “vacinou mais” que outro com 1 500?",
+    "back": "Não necessariamente: depende do tamanho de cada população-alvo.",
+    "explanation": "Números absolutos não mostram a proporção atendida.",
+    "hint": "Compare as coberturas, não só os totais.",
+    "difficulty": "medio",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? De 60% para 75%, quantos pontos percentuais?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.007.01",
+    "mission_id": "sapolis.mission.matematica.007",
+    "discipline": "matematica",
+    "theme": "Escala cartográfica",
+    "front": "Na escala 1:25 000, quanto vale 1 cm do mapa?",
+    "back": "250 m.",
+    "explanation": "25 000 cm = 250 m.",
+    "hint": "Divida por 100 para ter metros.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 25000/100 = 250"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Na escala 1:50 000, quanto vale 1 cm?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.007.02",
+    "mission_id": "sapolis.mission.matematica.007",
+    "discipline": "matematica",
+    "theme": "Escala cartográfica",
+    "front": "Qual escala mostra mais detalhes: 1:1 000 ou 1:1 000 000?",
+    "back": "1:1 000.",
+    "explanation": "Cada cm representa uma distância real menor, então cabe mais detalhe.",
+    "hint": "Compare quanto 1 cm vale em cada uma.",
+    "difficulty": "medio",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Na escala 1:50 000, quanto vale 1 cm?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.007.03",
+    "mission_id": "sapolis.mission.matematica.007",
+    "discipline": "matematica",
+    "theme": "Escala cartográfica",
+    "front": "Por que a escala gráfica continua correta quando o mapa é ampliado na tela?",
+    "back": "Porque a barra aumenta na mesma proporção que o mapa.",
+    "explanation": "A escala numérica impressa deixa de valer se o mapa for redimensionado.",
+    "hint": "Pense no zoom do celular.",
+    "difficulty": "avancado",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Na escala 1:50 000, quanto vale 1 cm?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.007.04",
+    "mission_id": "sapolis.mission.matematica.007",
+    "discipline": "matematica",
+    "theme": "Escala cartográfica",
+    "front": "8 cm num mapa 1:25 000 correspondem a quantos km?",
+    "back": "2 km.",
+    "explanation": "8 × 250 m = 2 000 m.",
+    "hint": "Ache primeiro o valor de 1 cm.",
+    "difficulty": "medio",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 8*250 = 2000"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Na escala 1:50 000, quanto vale 1 cm?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.007.05",
+    "mission_id": "sapolis.mission.matematica.007",
+    "discipline": "matematica",
+    "theme": "Escala cartográfica",
+    "front": "A distância medida com régua no mapa é sempre a distância a pé?",
+    "back": "Não: é a distância em linha reta; pelas ruas o caminho costuma ser maior.",
+    "explanation": "Ruas fazem curvas e desvios.",
+    "hint": "Imagine o trajeto real.",
+    "difficulty": "medio",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Na escala 1:50 000, quanto vale 1 cm?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.008.01",
+    "mission_id": "sapolis.mission.matematica.008",
+    "discipline": "matematica",
+    "theme": "Probabilidade e combinatória",
+    "front": "Quantos resultados há ao lançar dois dados comuns?",
+    "back": "36.",
+    "explanation": "6 possibilidades para cada dado: 6 × 6.",
+    "hint": "Use o princípio multiplicativo.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 6*6 = 36"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a chance de tirar um número par num dado?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.008.02",
+    "mission_id": "sapolis.mission.matematica.008",
+    "discipline": "matematica",
+    "theme": "Probabilidade e combinatória",
+    "front": "Qual a probabilidade de a soma de dois dados ser 7?",
+    "back": "1/6.",
+    "explanation": "Há 6 pares com soma 7 entre 36 resultados.",
+    "hint": "Liste (1,6), (2,5)…",
+    "difficulty": "medio",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 6/36"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a chance de tirar um número par num dado?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.008.03",
+    "mission_id": "sapolis.mission.matematica.008",
+    "discipline": "matematica",
+    "theme": "Probabilidade e combinatória",
+    "front": "Após cinco caras seguidas, a chance de coroa no próximo lance é maior?",
+    "back": "Não: continua 1/2.",
+    "explanation": "Os lançamentos são independentes; a moeda não tem memória.",
+    "hint": "O que muda fisicamente na moeda?",
+    "difficulty": "medio",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a chance de tirar um número par num dado?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.008.04",
+    "mission_id": "sapolis.mission.matematica.008",
+    "discipline": "matematica",
+    "theme": "Probabilidade e combinatória",
+    "front": "Qual a probabilidade de três caras em três lançamentos?",
+    "back": "1/8.",
+    "explanation": "(1/2) × (1/2) × (1/2) = 1/8.",
+    "hint": "Multiplique probabilidades de eventos independentes.",
+    "difficulty": "medio",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "calculo: 0.5**3 = 0.125"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a chance de tirar um número par num dado?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.008.05",
+    "mission_id": "sapolis.mission.matematica.008",
+    "discipline": "matematica",
+    "theme": "Probabilidade e combinatória",
+    "front": "Um jogo custa R$ 2,00 e paga R$ 10,00 com probabilidade 1/36. Compensa jogar muitas vezes?",
+    "back": "Não: o valor esperado é cerca de R$ 0,28 por jogada, bem menor que R$ 2,00.",
+    "explanation": "Em média, perde-se cerca de R$ 1,72 por jogada.",
+    "hint": "Calcule prêmio × probabilidade.",
+    "difficulty": "avancado",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "calculo: 10/36 ≈ 0.28"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a chance de tirar um número par num dado?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.009.01",
+    "mission_id": "sapolis.mission.matematica.009",
+    "discipline": "matematica",
+    "theme": "Estatística",
+    "front": "Qual é a mediana de 3, 8, 5, 9, 4?",
+    "back": "5.",
+    "explanation": "Ordenando: 3, 4, 5, 8, 9; o valor central é 5.",
+    "hint": "Ordene antes de procurar o meio.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a mediana de 2, 9, 4, 7, 5?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.009.02",
+    "mission_id": "sapolis.mission.matematica.009",
+    "discipline": "matematica",
+    "theme": "Estatística",
+    "front": "Por que a mediana é mais resistente a valores extremos que a média?",
+    "back": "Porque depende só da posição central, não do tamanho dos valores extremos.",
+    "explanation": "Um valor muito alto ou muito baixo muda a soma, mas não a posição do meio.",
+    "hint": "Teste trocando 9 por 90.",
+    "difficulty": "medio",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a mediana de 2, 9, 4, 7, 5?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.009.03",
+    "mission_id": "sapolis.mission.matematica.009",
+    "discipline": "matematica",
+    "theme": "Estatística",
+    "front": "Um conjunto pode ter mais de uma moda?",
+    "back": "Sim, se dois ou mais valores empatarem como os mais frequentes.",
+    "explanation": "Também pode não ter moda, se nenhum valor se repetir.",
+    "hint": "Conte as repetições.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a mediana de 2, 9, 4, 7, 5?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.009.04",
+    "mission_id": "sapolis.mission.matematica.009",
+    "discipline": "matematica",
+    "theme": "Estatística",
+    "front": "Prova com peso 2 e nota 6; trabalho com peso 1 e nota 9. Qual a média ponderada?",
+    "back": "7.",
+    "explanation": "(6 × 2 + 9 × 1) ÷ 3 = 21 ÷ 3 = 7.",
+    "hint": "Divida pela soma dos pesos.",
+    "difficulty": "medio",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: (12+9)/3 = 7"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a mediana de 2, 9, 4, 7, 5?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.009.05",
+    "mission_id": "sapolis.mission.matematica.009",
+    "discipline": "matematica",
+    "theme": "Estatística",
+    "front": "Um aluno calculou a média ponderada dividindo pela quantidade de notas. Qual o erro?",
+    "back": "Na média ponderada divide-se pela soma dos pesos.",
+    "explanation": "Cada nota “conta” tantas vezes quanto o seu peso.",
+    "hint": "Veja o denominador.",
+    "difficulty": "avancado",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a mediana de 2, 9, 4, 7, 5?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.010.01",
+    "mission_id": "sapolis.mission.matematica.010",
+    "discipline": "matematica",
+    "theme": "Funções",
+    "front": "Em f(x) = 2x + 5, o que significa o 2?",
+    "back": "Quanto o valor aumenta a cada unidade de x (a taxa de variação).",
+    "explanation": "É o custo por km na corrida.",
+    "hint": "Compare f(1) e f(2).",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Em f(x) = 3x + 1, quanto vale f(4)?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.010.02",
+    "mission_id": "sapolis.mission.matematica.010",
+    "discipline": "matematica",
+    "theme": "Funções",
+    "front": "E o 5, em f(x) = 2x + 5?",
+    "back": "O valor inicial: f(0) = 5.",
+    "explanation": "É a parte fixa, cobrada mesmo com x = 0.",
+    "hint": "Substitua x por 0.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Em f(x) = 3x + 1, quanto vale f(4)?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.010.03",
+    "mission_id": "sapolis.mission.matematica.010",
+    "discipline": "matematica",
+    "theme": "Funções",
+    "front": "Se a for negativo, como é o gráfico da função afim?",
+    "back": "Uma reta decrescente.",
+    "explanation": "A cada unidade de x, f diminui.",
+    "hint": "Pense no saldo de um cartão de transporte sendo usado.",
+    "difficulty": "medio",
+    "reasoning_type": "interpretacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Em f(x) = 3x + 1, quanto vale f(4)?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.010.04",
+    "mission_id": "sapolis.mission.matematica.010",
+    "discipline": "matematica",
+    "theme": "Funções",
+    "front": "Corrida de 5 km custa R$ 15,00 e de 10 km custa R$ 25,00. Por que não é o dobro?",
+    "back": "Porque há uma parte fixa de R$ 5,00 que não dobra.",
+    "explanation": "Só a parte variável é proporcional à distância.",
+    "hint": "Calcule f(0).",
+    "difficulty": "avancado",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "calculo: 5+2*5=15; 5+2*10=25"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Em f(x) = 3x + 1, quanto vale f(4)?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.010.05",
+    "mission_id": "sapolis.mission.matematica.010",
+    "discipline": "matematica",
+    "theme": "Funções",
+    "front": "Plano A: 30 + 2x. Plano B: 6x. Para quantas aulas os planos custam igual?",
+    "back": "7,5 aulas, ou seja, entre 7 e 8.",
+    "explanation": "30 + 2x = 6x ⇒ x = 7,5.",
+    "hint": "Iguale as duas leis.",
+    "difficulty": "avancado",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 30/(6-2) = 7.5"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Em f(x) = 3x + 1, quanto vale f(4)?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.011.01",
+    "mission_id": "sapolis.mission.matematica.011",
+    "discipline": "matematica",
+    "theme": "Funções",
+    "front": "Se a < 0, a parábola tem concavidade para cima ou para baixo?",
+    "back": "Para baixo, e o vértice é um ponto de máximo.",
+    "explanation": "O termo −x² domina para valores grandes de x.",
+    "hint": "Pense no salto: sobe e desce.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Onde está o vértice de f(x) = −x² + 6x?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.011.02",
+    "mission_id": "sapolis.mission.matematica.011",
+    "discipline": "matematica",
+    "theme": "Funções",
+    "front": "Como se encontra a abscissa do vértice?",
+    "back": "x = −b ÷ (2a).",
+    "explanation": "É o eixo de simetria da parábola.",
+    "hint": "Use os coeficientes a e b.",
+    "difficulty": "medio",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Onde está o vértice de f(x) = −x² + 6x?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.011.03",
+    "mission_id": "sapolis.mission.matematica.011",
+    "discipline": "matematica",
+    "theme": "Funções",
+    "front": "Em h(t) = −5t² + 4t, em que instantes a altura é zero?",
+    "back": "t = 0 e t = 0,8 s.",
+    "explanation": "−5t² + 4t = t(−5t + 4) = 0.",
+    "hint": "Coloque t em evidência.",
+    "difficulty": "medio",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 4/5 = 0.8"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Onde está o vértice de f(x) = −x² + 6x?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.011.04",
+    "mission_id": "sapolis.mission.matematica.011",
+    "discipline": "matematica",
+    "theme": "Funções",
+    "front": "Por que o tempo até o ponto mais alto é metade do tempo de voo nesse modelo?",
+    "back": "Porque a parábola é simétrica em relação ao vértice.",
+    "explanation": "Subida e descida levam o mesmo tempo quando partida e chegada estão na mesma altura.",
+    "hint": "Compare 0,4 s e 0,8 s.",
+    "difficulty": "avancado",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Onde está o vértice de f(x) = −x² + 6x?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.011.05",
+    "mission_id": "sapolis.mission.matematica.011",
+    "discipline": "matematica",
+    "theme": "Funções",
+    "front": "Um aluno disse que a altura máxima de h(t) = −5t² + 4t é 4 m. Qual o erro?",
+    "back": "Ele leu o coeficiente b como altura; o máximo é h(0,4) = 0,8 m.",
+    "explanation": "É preciso calcular o valor da função no vértice.",
+    "hint": "Substitua t = 0,4.",
+    "difficulty": "avancado",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "calculo: -5*0.16+1.6 = 0.8"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Onde está o vértice de f(x) = −x² + 6x?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.012.01",
+    "mission_id": "sapolis.mission.matematica.012",
+    "discipline": "matematica",
+    "theme": "Grandezas e matemática financeira",
+    "front": "Qual a diferença entre kW e kWh?",
+    "back": "kW mede potência; kWh mede energia (potência × tempo).",
+    "explanation": "A conta cobra a energia consumida, em kWh.",
+    "hint": "Repare no “h” de hora.",
+    "difficulty": "medio",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto consome um aparelho de 2 kW ligado por 3 horas?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.012.02",
+    "mission_id": "sapolis.mission.matematica.012",
+    "discipline": "matematica",
+    "theme": "Grandezas e matemática financeira",
+    "front": "Uma lâmpada de 10 W fica ligada 5 h por dia durante 30 dias. Quanto consome?",
+    "back": "1,5 kWh.",
+    "explanation": "0,01 kW × 150 h = 1,5 kWh.",
+    "hint": "Converta W para kW.",
+    "difficulty": "medio",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 0.01*150 = 1.5"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto consome um aparelho de 2 kW ligado por 3 horas?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.012.03",
+    "mission_id": "sapolis.mission.matematica.012",
+    "discipline": "matematica",
+    "theme": "Grandezas e matemática financeira",
+    "front": "Por que uma geladeira, mesmo menos potente que o chuveiro, pode pesar na conta?",
+    "back": "Porque fica ligada o tempo todo, acumulando energia.",
+    "explanation": "Energia depende da potência e também do tempo de uso.",
+    "hint": "Compare horas de uso por dia.",
+    "difficulty": "avancado",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto consome um aparelho de 2 kW ligado por 3 horas?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.012.04",
+    "mission_id": "sapolis.mission.matematica.012",
+    "discipline": "matematica",
+    "theme": "Grandezas e matemática financeira",
+    "front": "15 kWh a R$ 0,80 por kWh custam quanto?",
+    "back": "R$ 12,00.",
+    "explanation": "15 × 0,80 = 12.",
+    "hint": "Energia × tarifa.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 15*0.8 = 12"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto consome um aparelho de 2 kW ligado por 3 horas?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.012.05",
+    "mission_id": "sapolis.mission.matematica.012",
+    "discipline": "matematica",
+    "theme": "Grandezas e matemática financeira",
+    "front": "Alguém dividiu 1 500 W por 60 para achar o consumo de 1 hora. Qual foi o erro?",
+    "back": "Potência por hora já é energia: 1 500 W por 1 h = 1,5 kWh; não se divide por 60.",
+    "explanation": "Divide-se por 60 só para converter minutos em horas.",
+    "hint": "Pense na unidade de cada número.",
+    "difficulty": "avancado",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto consome um aparelho de 2 kW ligado por 3 horas?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.013.01",
+    "mission_id": "sapolis.mission.matematica.013",
+    "discipline": "matematica",
+    "theme": "Geometria plana",
+    "front": "Quantos m² tem 1 hectare?",
+    "back": "10 000 m².",
+    "explanation": "Um quadrado de 100 m × 100 m.",
+    "hint": "Pense num quadrado de 100 m de lado.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a área e o perímetro de um quadrado de 8 m de lado?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.013.02",
+    "mission_id": "sapolis.mission.matematica.013",
+    "discipline": "matematica",
+    "theme": "Geometria plana",
+    "front": "158 hectares equivalem a quantos m²?",
+    "back": "1 580 000 m².",
+    "explanation": "158 × 10 000.",
+    "hint": "Multiplique por 10 000.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 158*10000 = 1580000"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a área e o perímetro de um quadrado de 8 m de lado?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.013.03",
+    "mission_id": "sapolis.mission.matematica.013",
+    "discipline": "matematica",
+    "theme": "Geometria plana",
+    "front": "Se o lado de um quadrado dobra, o que acontece com a área?",
+    "back": "Fica 4 vezes maior.",
+    "explanation": "A área depende do lado ao quadrado: (2L)² = 4L².",
+    "hint": "Teste com L = 3.",
+    "difficulty": "medio",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a área e o perímetro de um quadrado de 8 m de lado?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.013.04",
+    "mission_id": "sapolis.mission.matematica.013",
+    "discipline": "matematica",
+    "theme": "Geometria plana",
+    "front": "Dois canteiros têm 60 m de perímetro. Eles têm a mesma área?",
+    "back": "Não necessariamente: 20 m × 10 m dá 200 m²; 15 m × 15 m dá 225 m².",
+    "explanation": "O mesmo contorno pode envolver áreas diferentes.",
+    "hint": "Teste formatos diferentes.",
+    "difficulty": "medio",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "calculo: 20*10=200; 15*15=225"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a área e o perímetro de um quadrado de 8 m de lado?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.013.05",
+    "mission_id": "sapolis.mission.matematica.013",
+    "discipline": "matematica",
+    "theme": "Geometria plana",
+    "front": "Alguém somou os lados de um terreno e disse que achou a área. Qual o erro?",
+    "back": "Somar os lados dá o perímetro, não a área.",
+    "explanation": "Para retângulos, a área é base × altura.",
+    "hint": "Perímetro mede contorno; área mede superfície.",
+    "difficulty": "basico",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual a área e o perímetro de um quadrado de 8 m de lado?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.014.01",
+    "mission_id": "sapolis.mission.matematica.014",
+    "discipline": "matematica",
+    "theme": "Proporção e porcentagem",
+    "front": "Uma porção de 30 g tem 6 g de açúcar. Quanto há em 100 g?",
+    "back": "20 g.",
+    "explanation": "6 ÷ 30 = 0,2; 0,2 × 100 = 20.",
+    "hint": "Calcule quanto açúcar há em 1 g.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 6/30*100 = 20"
+    ],
+    "review_suggestion": "Vamos revisar proporção com um exemplo? Se 50 g têm 8 g de proteína, quanto há em 100 g?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.014.02",
+    "mission_id": "sapolis.mission.matematica.014",
+    "discipline": "matematica",
+    "theme": "Proporção e porcentagem",
+    "front": "Por que comparar rótulos “por porção” pode enganar?",
+    "back": "Porque as porções podem ter tamanhos diferentes.",
+    "explanation": "Comparar por 100 g usa a mesma base.",
+    "hint": "Uma porção pode ser 25 g e a outra 40 g.",
+    "difficulty": "medio",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar proporção com um exemplo? Se 50 g têm 8 g de proteína, quanto há em 100 g?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.014.03",
+    "mission_id": "sapolis.mission.matematica.014",
+    "discipline": "matematica",
+    "theme": "Proporção e porcentagem",
+    "front": "Se você come o dobro da porção indicada, o que acontece com os nutrientes consumidos?",
+    "back": "Também dobram.",
+    "explanation": "A relação é diretamente proporcional.",
+    "hint": "Pense em duas porções.",
+    "difficulty": "basico",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar proporção com um exemplo? Se 50 g têm 8 g de proteína, quanto há em 100 g?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.014.04",
+    "mission_id": "sapolis.mission.matematica.014",
+    "discipline": "matematica",
+    "theme": "Proporção e porcentagem",
+    "front": "Bebida A: 22 g de açúcar em 200 mL. Bebida B: 30 g em 350 mL. Qual tem mais açúcar por 100 mL?",
+    "back": "A: 11 g por 100 mL, contra cerca de 8,6 g da B.",
+    "explanation": "22 ÷ 2 = 11; 30 ÷ 3,5 ≈ 8,57.",
+    "hint": "Leve as duas para 100 mL.",
+    "difficulty": "avancado",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "calculo: 22/2 = 11; 30/3.5 ≈ 8.57"
+    ],
+    "review_suggestion": "Vamos revisar proporção com um exemplo? Se 50 g têm 8 g de proteína, quanto há em 100 g?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.014.05",
+    "mission_id": "sapolis.mission.matematica.014",
+    "discipline": "matematica",
+    "theme": "Proporção e porcentagem",
+    "front": "Qual o primeiro passo para comparar dois produtos pelo rótulo?",
+    "back": "Colocar os valores na mesma base (por 100 g ou 100 mL).",
+    "explanation": "Só assim a comparação é justa.",
+    "hint": "Mesma unidade, mesma quantidade.",
+    "difficulty": "medio",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar proporção com um exemplo? Se 50 g têm 8 g de proteína, quanto há em 100 g?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.015.01",
+    "mission_id": "sapolis.mission.matematica.015",
+    "discipline": "matematica",
+    "theme": "Razão e proporção",
+    "front": "Como calcular o preço por kg?",
+    "back": "Dividir o preço pela massa em kg.",
+    "explanation": "Preço por kg = preço ÷ massa.",
+    "hint": "Converta g para kg.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? 2 kg por R$ 9,00 dão quanto por kg?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.015.02",
+    "mission_id": "sapolis.mission.matematica.015",
+    "discipline": "matematica",
+    "theme": "Razão e proporção",
+    "front": "Uma bandeja de 500 g custa R$ 4,00. Qual o preço por kg?",
+    "back": "R$ 8,00.",
+    "explanation": "4 ÷ 0,5 = 8.",
+    "hint": "500 g é meio quilo.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 4/0.5 = 8"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? 2 kg por R$ 9,00 dão quanto por kg?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.015.03",
+    "mission_id": "sapolis.mission.matematica.015",
+    "discipline": "matematica",
+    "theme": "Razão e proporção",
+    "front": "3 kg por R$ 15,00 ou 1 kg por R$ 6,00: qual é mais barato por kg?",
+    "back": "3 kg por R$ 15,00: R$ 5,00 por kg.",
+    "explanation": "15 ÷ 3 = 5 < 6.",
+    "hint": "Calcule o preço por kg de cada um.",
+    "difficulty": "basico",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "calculo: 15/3 = 5"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? 2 kg por R$ 9,00 dão quanto por kg?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.015.04",
+    "mission_id": "sapolis.mission.matematica.015",
+    "discipline": "matematica",
+    "theme": "Razão e proporção",
+    "front": "Quando a oferta maior deixa de ser economia?",
+    "back": "Quando parte do produto estraga antes de ser usada.",
+    "explanation": "Se você jogar fora 1 kg dos 3 kg, pagou R$ 7,50 por kg usado.",
+    "hint": "Pense em alimentos perecíveis.",
+    "difficulty": "medio",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "calculo: 15/2 = 7.5"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? 2 kg por R$ 9,00 dão quanto por kg?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.matematica.015.05",
+    "mission_id": "sapolis.mission.matematica.015",
+    "discipline": "matematica",
+    "theme": "Razão e proporção",
+    "front": "Alguém comparou R$ 4,00 por 500 g com R$ 6,00 por kg e achou a bandeja mais barata. Qual o erro?",
+    "back": "Comparou bases diferentes: a bandeja sai a R$ 8,00 o kg.",
+    "explanation": "Os preços precisam estar na mesma unidade.",
+    "hint": "Converta tudo para R$ por kg.",
+    "difficulty": "medio",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? 2 kg por R$ 9,00 dão quanto por kg?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  }
+]

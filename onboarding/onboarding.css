@@ -1,0 +1,69 @@
+/* =========================================================
+   SApólis · refinamento da apresentação (7 telas)
+   Mesmas telas, mesmo fluxo e mesmas artes. Muda composição, enquadramento e movimento.
+   Usa os tokens de motion/motion.css. Sem vidro, transparência nova ou desfoque.
+   ========================================================= */
+
+/* transição entre telas: desliza e aparece com mola amortecida */
+.ts.in-r,.ts.in-l{animation-duration:var(--t-card,320ms);animation-timing-function:var(--spring-soft,cubic-bezier(.22,1,.36,1))}
+
+/* palco das telas 3 a 6: o conjunto ocupa o centro do espaço livre (sem vazio só embaixo) */
+.tgrp{display:flex;flex-direction:column;margin:auto 0;padding:10px 0 6px}
+.tgrp>.tmed{margin-top:8px}
+.tbcap{display:flex;justify-content:center;margin:12px 0 0}
+.tbcap .tai{position:static;inset:auto;transform:none;display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;border-radius:99px;background:var(--tcard);color:var(--tm);border:1px solid var(--tbd);box-shadow:none;font-size:11.5px;font-weight:700}
+.thint{margin:8px 0 0;text-align:center;font-size:12.5px;color:var(--tm)}
+
+/* Tela 1: Lumiri um pouco maior e entrada com mola */
+#tour .tsc1{height:clamp(260px,47vh,430px)}
+#tour .tsc1 .tlu{animation:tfl1 4.2s ease-in-out infinite,tLuIn 520ms var(--spring) both}
+@keyframes tLuIn{from{opacity:0;scale:.9}}
+#tour .t1h{font-size:29px}
+
+/* Tela 2: halo violeta no lugar do disco branco; miniaturas assimétricas */
+#tour .tcen{background:radial-gradient(circle at 50% 36%,#F4ECFF 0%,#DCC8FF 58%,#B794F6 100%);box-shadow:0 0 0 7px #EFE5FF,0 0 0 8px rgba(112,40,216,.14),0 22px 40px -18px rgba(76,29,149,.55)}
+.dark #tour .tcen{background:radial-gradient(circle at 50% 36%,#5B2EA6 0%,#3B1A72 60%,#24104A 100%);box-shadow:0 0 0 7px #2A1450,0 0 0 8px rgba(196,181,253,.18),0 22px 40px -18px rgba(0,0,0,.6)}
+.ttile{animation-timing-function:var(--spring)}
+.tt-run{rotate:-5deg}.tt-puz{rotate:4deg}.tt-cards{rotate:3deg}.tt-audio{rotate:-4deg}
+.ttile .tart{box-shadow:0 14px 26px -14px rgba(41,16,82,.55)}
+
+/* Tela 3: moldura de celular na arte do Running */
+#tour .trun{border:5px solid #1C0C38;border-radius:36px;box-shadow:0 28px 50px -26px rgba(41,16,82,.7),0 0 0 1px rgba(112,40,216,.18)}
+.dark #tour .trun{border-color:#0E0620}
+
+/* Tela 4: cadeia de conceitos que se encaixa ao entrar */
+.tchain{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 0;margin-top:14px}
+.tconc{display:inline-flex;align-items:center;height:30px;padding:0 10px;border-radius:11px;white-space:nowrap;background:var(--tcard);color:var(--tc);border:1.5px solid rgba(112,40,216,.35);font-size:12.5px;font-weight:700;animation:tPcIn var(--t-card) var(--spring) backwards;animation-delay:calc(220ms + var(--k) * 170ms)}
+.tlk{display:block;width:14px;height:2px;border-radius:2px;background:#8936F0;transform-origin:left;animation:tLkIn 200ms var(--spring-soft) backwards;animation-delay:calc(330ms + var(--k) * 170ms)}
+@keyframes tPcIn{from{opacity:0;translate:0 10px;scale:.9}}
+@keyframes tLkIn{from{transform:scaleX(0)}}
+
+/* Tela 5: as 3 cartas da arte original em leque */
+.tfan{position:relative;height:clamp(250px,40vh,340px);margin-top:10px}
+.tcard{position:absolute;left:50%;top:8%;width:min(37%,150px);aspect-ratio:485/740;border-radius:14px;padding:0;
+ background:#2A1450 url(../cartas-fotossintese.png.jpeg) no-repeat;background-size:316% auto;background-position:var(--x) 42%;
+ box-shadow:0 18px 30px -14px rgba(41,16,82,.6),0 0 0 1px rgba(112,40,216,.2);
+ transform-origin:50% 115%;translate:calc(-50% + (var(--k) - 1) * 56%) 0;rotate:calc((var(--k) - 1) * 8deg);z-index:1;
+ transition:translate var(--t-card) var(--spring),rotate var(--t-card) var(--spring),scale var(--t-card) var(--spring),box-shadow .2s ease;
+ animation:tCardIn var(--t-card) var(--spring) backwards;animation-delay:calc(120ms + var(--k) * 90ms)}
+.tcard:nth-child(2){z-index:2}
+.tcard[aria-pressed=true]{z-index:3;scale:1.07;rotate:0deg;translate:calc(-50% + (var(--k) - 1) * 56%) -6%;box-shadow:0 26px 40px -16px rgba(41,16,82,.75),0 0 0 2px #8936F0}
+.tcard:focus-visible{outline:3px solid #8936F0;outline-offset:3px}
+@keyframes tCardIn{from{opacity:0;translate:-50% 24px;rotate:0deg}}
+
+/* Tela 6: ondas sonoras decorativas, só na entrada (sem player e sem animação infinita) */
+.twave{display:flex;align-items:center;justify-content:center;gap:3px;height:46px;margin-top:12px}
+.twave i{display:block;width:4px;height:var(--h);border-radius:3px;background:linear-gradient(180deg,#B794F6,#7028D8);transform-origin:center;animation:tWv 420ms var(--spring) backwards;animation-delay:calc(160ms + var(--k) * 18ms)}
+@keyframes tWv{from{transform:scaleY(.12);opacity:.3}}
+
+/* Tela 7: checklist entra em sequência; balão com entrada de gota */
+.tchk li{animation:tPcIn var(--t-card) var(--spring) backwards}
+.tchk li:nth-child(1){animation-delay:200ms}.tchk li:nth-child(2){animation-delay:270ms}.tchk li:nth-child(3){animation-delay:340ms}
+.tbub{transform-origin:0 100%;animation:mBub var(--t-bubble,300ms) var(--spring) 160ms backwards}
+
+/* telas estreitas */
+@media (max-width:360px){.tcard{width:min(36%,128px)}.tconc{font-size:11px;padding:0 7px;height:28px}.tlk{width:8px}#tour .t1h{font-size:26px}}
+@media (max-height:700px){.tfan{height:clamp(220px,36vh,300px)}#tour .tsc1{height:clamp(230px,42vh,360px)}}
+
+/* movimento reduzido: tudo aparece já no lugar */
+@media (prefers-reduced-motion:reduce){#tour .tsc1 .tlu,.tconc,.tlk,.tcard,.twave i,.tchk li,.tbub{animation:none}.tcard{transition:none}}

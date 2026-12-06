@@ -46,3 +46,21 @@ Dar hierarquia clara e consistente entre as abas, as telas internas e as ativida
 ## Critérios de aceite
 - Toda tela usa no máximo 3 níveis de título.
 - Nenhum texto de instrução menor que 13 px.
+
+## Implementado (Etapa C, 30/11/2026)
+
+Arquivo: `ui/refine.css`, carregado depois dos demais estilos.
+
+| Token | Valor | Onde |
+|---|---|---|
+| `--fs-tab` | `clamp(28px, 7.6vw, 32px)`, peso 800 | Título das abas: Biblioteca, Comunidade, Desafios e Perfil (antes variava de 26 a 34 px) |
+| `--fs-screen` | 26 px | Título de tela interna (`#v-in .h2`, `#v-les .h2`) |
+| `--fs-section` | 22 px | Referência para títulos de seção (já era o tamanho mais usado, 27 ocorrências) |
+
+**Botões:** as alturas já eram coerentes e foram mantidas (principal 48, secundário 44, apresentação 56). Foram acrescentados o estado desativado do secundário e o contorno de foco em formato de pílula.
+
+**Cartões:** os raios variam de 20 a 34 px, mas cada tipo de cartão é consistente consigo mesmo. Não foram alterados, porque a mudança afetaria muitas telas por pouco ganho.
+
+**Nome do estudante:** acabou o "Mariana" fixo.
+- **Perfil:** a saudação segue a hora do aparelho (Bom dia, Boa tarde, Boa noite) e usa o apelido opcional, se houver. O apelido é definido em Comunidade › Evolução e fica só no aparelho.
+- **Resumo do questionário:** "Sua jornada começa aqui!".

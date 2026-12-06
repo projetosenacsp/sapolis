@@ -1,0 +1,247 @@
+[
+  {
+    "mechanic": "laboratorio_de_decisoes",
+    "title": "Qual promoção escolher?",
+    "objective": "Decidir entre promoções usando cálculo e consumo consciente.",
+    "instructions": "Escolha a melhor decisão para quem precisa de 3 potes.",
+    "data": {
+      "scenario": "Você precisa de 3 potes de geleia (R$ 12,00 cada). Banca A: “Leve 3, pague 2”. Banca B: 30% de desconto em cada pote. Valores hipotéticos.",
+      "data_type": "hipotetico",
+      "options": [
+        {
+          "text": "Comprar 3 potes na banca A.",
+          "quality": "adequada",
+          "consequence": "Paga R$ 24,00, o menor gasto para 3 potes (equivale a 33,3% de desconto)."
+        },
+        {
+          "text": "Comprar 3 potes na banca B.",
+          "quality": "parcial",
+          "consequence": "Paga 3 × 8,40 = R$ 25,20: economiza, mas R$ 1,20 a menos que na banca A."
+        },
+        {
+          "text": "Comprar 6 potes na banca A para “aproveitar”.",
+          "quality": "inadequada",
+          "consequence": "Gasta R$ 48,00 em potes que você não precisa e que podem vencer."
+        }
+      ],
+      "justification": "A melhor escolha considera o gasto total para a quantidade necessária, e não apenas a porcentagem anunciada."
+    },
+    "feedback_correct": "Escolha inteligente: você comparou o gasto total.",
+    "feedback_incorrect": "Calcule quanto sai cada opção para exatamente 3 potes.",
+    "completion_criteria": "Escolher a opção adequada ou justificar a escolha parcial.",
+    "points": 20,
+    "id": "sapolis.game.matematica.002.02",
+    "mission_id": "sapolis.mission.matematica.002",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "laboratorio_de_decisoes",
+    "title": "Plano de economia da escola",
+    "objective": "Avaliar medidas de economia de água por eficácia e impacto.",
+    "instructions": "Escolha a medida mais eficaz e responsável.",
+    "data": {
+      "scenario": "A conta de água da escola subiu. A direção quer reduzir o consumo sem prejudicar a higiene.",
+      "data_type": "hipotetico",
+      "options": [
+        {
+          "text": "Consertar vazamentos, instalar arejadores nas torneiras e medir o consumo todo mês.",
+          "quality": "adequada",
+          "consequence": "Reduz desperdício contínuo e permite acompanhar o resultado."
+        },
+        {
+          "text": "Fazer só uma campanha de cartazes, sem medir nada.",
+          "quality": "parcial",
+          "consequence": "Pode ajudar, mas sem medição não dá para saber se funcionou."
+        },
+        {
+          "text": "Fechar as torneiras dos banheiros durante o intervalo.",
+          "quality": "inadequada",
+          "consequence": "Prejudica a higiene e a saúde dos estudantes."
+        }
+      ],
+      "justification": "Boas metas combinam ações que reduzem perdas com medição para acompanhar o resultado, sem comprometer direitos básicos."
+    },
+    "feedback_correct": "Isso: economizar com medição e sem prejudicar a saúde.",
+    "feedback_incorrect": "Pense: a medida reduz desperdício e pode ser medida?",
+    "completion_criteria": "Escolher a opção adequada.",
+    "points": 20,
+    "id": "sapolis.game.matematica.004.02",
+    "mission_id": "sapolis.mission.matematica.004",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "laboratorio_de_decisoes",
+    "title": "À vista ou parcelado?",
+    "objective": "Escolher a forma de pagamento analisando o custo total e o orçamento.",
+    "instructions": "Você tem R$ 250,00 guardados. Escolha como pagar.",
+    "data": {
+      "scenario": "Fone de R$ 240,00. Opções: à vista com 10% de desconto; 3 × R$ 80,00 sem juros; ou 6 × R$ 46,00. Você tem R$ 250,00 guardados e não quer ficar sem reserva.",
+      "data_type": "hipotetico",
+      "options": [
+        {
+          "text": "Pagar à vista com desconto (R$ 216,00).",
+          "quality": "adequada",
+          "consequence": "Menor custo total e sobram R$ 34,00 de reserva."
+        },
+        {
+          "text": "Pagar 3 × R$ 80,00 sem juros.",
+          "quality": "parcial",
+          "consequence": "Não paga juros, mas perde o desconto de R$ 24,00; pode fazer sentido para manter a reserva."
+        },
+        {
+          "text": "Pagar 6 × R$ 46,00.",
+          "quality": "inadequada",
+          "consequence": "Paga R$ 276,00: R$ 60,00 a mais que à vista com desconto."
+        }
+      ],
+      "justification": "Com dinheiro disponível, o desconto à vista é a opção de menor custo; o parcelamento sem juros é aceitável quando se quer preservar a reserva."
+    },
+    "feedback_correct": "Boa decisão: você comparou o total pago.",
+    "feedback_incorrect": "Some todas as parcelas e compare com o preço à vista.",
+    "completion_criteria": "Escolher a opção adequada ou justificar a parcial.",
+    "points": 20,
+    "id": "sapolis.game.matematica.005.02",
+    "mission_id": "sapolis.mission.matematica.005",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "laboratorio_de_decisoes",
+    "title": "Vale a pena jogar?",
+    "objective": "Usar o valor esperado para decidir sobre um jogo.",
+    "instructions": "Decida o que fazer diante da barraca.",
+    "data": {
+      "scenario": "A barraca cobra R$ 2,00 por jogada e paga R$ 10,00 se a soma de dois dados for 12. Você tem R$ 10,00 para a festa inteira.",
+      "data_type": "hipotetico",
+      "options": [
+        {
+          "text": "Não jogar, ou jogar uma vez só por diversão, sabendo que a tendência é perder.",
+          "quality": "adequada",
+          "consequence": "Você decide com informação: o valor esperado (≈ R$ 0,28) é menor que o custo."
+        },
+        {
+          "text": "Jogar 5 vezes porque “alguma hora sai”.",
+          "quality": "inadequada",
+          "consequence": "Gasta R$ 10,00; a chance de ganhar pelo menos uma vez em 5 jogadas é só de cerca de 13%."
+        },
+        {
+          "text": "Jogar até ganhar, pedindo dinheiro emprestado.",
+          "quality": "inadequada",
+          "consequence": "Aumenta o prejuízo esperado e cria uma dívida."
+        }
+      ],
+      "justification": "Quando o prêmio vezes a probabilidade é menor que o custo, jogar repetidamente leva a perdas em média."
+    },
+    "feedback_correct": "Decisão consciente: você usou a matemática a seu favor.",
+    "feedback_incorrect": "Calcule quanto se ganha, em média, por jogada.",
+    "completion_criteria": "Escolher a opção adequada.",
+    "points": 20,
+    "id": "sapolis.game.matematica.008.02",
+    "mission_id": "sapolis.mission.matematica.008",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "laboratorio_de_decisoes",
+    "title": "Qual plano de academia?",
+    "objective": "Usar funções afins para escolher a opção mais econômica.",
+    "instructions": "Você vai a 10 aulas por mês. Escolha o plano.",
+    "data": {
+      "scenario": "Plano A: R$ 30,00 fixos + R$ 2,00 por aula. Plano B: R$ 6,00 por aula, sem taxa fixa. Você costuma ir a 10 aulas por mês.",
+      "data_type": "hipotetico",
+      "options": [
+        {
+          "text": "Escolher o plano A.",
+          "quality": "adequada",
+          "consequence": "Paga 30 + 20 = R$ 50,00, contra R$ 60,00 no plano B."
+        },
+        {
+          "text": "Escolher o plano B porque não tem taxa fixa.",
+          "quality": "inadequada",
+          "consequence": "Paga R$ 60,00: a falta de taxa fixa só compensa até 7 aulas."
+        },
+        {
+          "text": "Escolher o plano B e reavaliar se passar a ir menos de 7 vezes por mês.",
+          "quality": "parcial",
+          "consequence": "Raciocínio correto para a frequência baixa, mas hoje ainda custa R$ 10,00 a mais."
+        }
+      ],
+      "justification": "Os planos se igualam em 7,5 aulas; acima disso, o plano com taxa fixa e menor custo por aula é mais barato."
+    },
+    "feedback_correct": "Boa! Você usou o ponto de equilíbrio para decidir.",
+    "feedback_incorrect": "Calcule o custo de cada plano para 10 aulas.",
+    "completion_criteria": "Escolher a opção adequada.",
+    "points": 20,
+    "id": "sapolis.game.matematica.010.02",
+    "mission_id": "sapolis.mission.matematica.010",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "laboratorio_de_decisoes",
+    "title": "A compra da semana",
+    "objective": "Decidir uma compra considerando preço unitário e desperdício.",
+    "instructions": "Você usa 1 kg de tomate por semana. Escolha.",
+    "data": {
+      "scenario": "Banca A: 1 kg de tomate por R$ 6,00. Banca B: caixa de 3 kg por R$ 15,00. Você usa cerca de 1 kg por semana e os tomates duram uns 5 dias.",
+      "data_type": "hipotetico",
+      "options": [
+        {
+          "text": "Comprar 1 kg na banca A.",
+          "quality": "adequada",
+          "consequence": "Paga R$ 6,00 e usa tudo, sem desperdício."
+        },
+        {
+          "text": "Comprar a caixa de 3 kg e dividir com um vizinho.",
+          "quality": "adequada",
+          "consequence": "Aproveita o preço de R$ 5,00 por kg sem desperdiçar."
+        },
+        {
+          "text": "Comprar a caixa de 3 kg só para você.",
+          "quality": "inadequada",
+          "consequence": "Se 2 kg estragarem, você paga R$ 15,00 por 1 kg usado."
+        }
+      ],
+      "justification": "O preço unitário menor só vira economia se a quantidade comprada for realmente usada."
+    },
+    "feedback_correct": "Escolha consciente: preço e desperdício juntos.",
+    "feedback_incorrect": "Calcule quanto você paga pelo que realmente usa.",
+    "completion_criteria": "Escolher uma opção adequada.",
+    "points": 20,
+    "id": "sapolis.game.matematica.015.02",
+    "mission_id": "sapolis.mission.matematica.015",
+    "review_status": "pendente"
+  },
+  {
+    "mechanic": "laboratorio_de_decisoes",
+    "title": "A casa quente",
+    "objective": "Escolher medidas de conforto térmico eficazes e econômicas.",
+    "instructions": "Escolha a melhor estratégia para a casa quente.",
+    "data": {
+      "scenario": "Uma casa com telhado escuro fica muito quente à tarde. A família quer mais conforto gastando pouca energia.",
+      "data_type": "hipotetico",
+      "options": [
+        {
+          "text": "Pintar o telhado de cor clara e abrir janelas em lados opostos para ventilar.",
+          "quality": "adequada",
+          "consequence": "Reflete mais radiação e usa a convecção para renovar o ar, sem gasto contínuo de energia."
+        },
+        {
+          "text": "Ligar um ventilador no máximo o dia inteiro.",
+          "quality": "parcial",
+          "consequence": "Ajuda a sensação térmica, mas não reduz o calor absorvido e consome energia."
+        },
+        {
+          "text": "Fechar todas as janelas e cortinas escuras sem ventilar.",
+          "quality": "inadequada",
+          "consequence": "O calor acumulado não sai e o ambiente fica abafado."
+        }
+      ],
+      "justification": "Reduzir a absorção de radiação e favorecer a convecção ataca a causa do aquecimento com baixo consumo de energia."
+    },
+    "feedback_correct": "Boa! Você usou a física a favor do conforto.",
+    "feedback_incorrect": "Pense: a medida reduz o calor que entra ou ajuda a tirá-lo?",
+    "completion_criteria": "Escolher a opção adequada.",
+    "points": 20,
+    "id": "sapolis.game.fisica.019.02",
+    "mission_id": "sapolis.mission.fisica.019",
+    "review_status": "pendente"
+  }
+]

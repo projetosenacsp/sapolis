@@ -49,6 +49,10 @@ index.html      aplicativo
 lab/            SApólis Lab (Comunidade, missões, Estúdio e mecânicas)
 ilha/           ilha dinâmica: Recentes, Avisos (salvos no aparelho), Música e Progresso
 motion/         sistema de movimento: curvas de mola, toque, barra inferior, balões e transições
+onboarding/     refinamento visual das 7 telas de apresentação
+ui/             padronização de tipografia e botões (Etapa C)
+audio/          gerenciador de efeitos sonoros (Lumiri Sound Pack)
+assets/sapolis/sounds/  os 10 efeitos originais, sem alteração
 capas/          capas das disciplinas, dos jogos e ícones
 *.png / *.jpg   artes da Lumiri e da apresentação
 fontes/         artes originais em alta resolução e materiais de apoio (não vão para o site)

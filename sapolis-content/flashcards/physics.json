@@ -1,0 +1,452 @@
+[
+  {
+    "id": "sapolis.flashcard.fisica.016.01",
+    "mission_id": "sapolis.mission.fisica.016",
+    "discipline": "fisica",
+    "theme": "Cinemática",
+    "front": "Quanto é 72 km/h em m/s?",
+    "back": "20 m/s.",
+    "explanation": "72 ÷ 3,6 = 20.",
+    "hint": "Divida por 3,6.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 72/3.6 = 20"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? De 0 a 10 m/s em 5 s, qual a aceleração?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.016.02",
+    "mission_id": "sapolis.mission.fisica.016",
+    "discipline": "fisica",
+    "theme": "Cinemática",
+    "front": "Um trem a 80 km/h constantes tem aceleração?",
+    "back": "Não: com velocidade constante em linha reta, a aceleração é zero.",
+    "explanation": "Aceleração mede mudança de velocidade.",
+    "hint": "A velocidade está mudando?",
+    "difficulty": "medio",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? De 0 a 10 m/s em 5 s, qual a aceleração?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.016.03",
+    "mission_id": "sapolis.mission.fisica.016",
+    "discipline": "fisica",
+    "theme": "Cinemática",
+    "front": "De 0 a 20 m/s em 25 s: qual a aceleração média?",
+    "back": "0,8 m/s².",
+    "explanation": "20 ÷ 25 = 0,8.",
+    "hint": "a = Δv ÷ Δt.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 20/25 = 0.8"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? De 0 a 10 m/s em 5 s, qual a aceleração?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.016.04",
+    "mission_id": "sapolis.mission.fisica.016",
+    "discipline": "fisica",
+    "theme": "Cinemática",
+    "front": "Por que o passageiro “vai para a frente” quando o trem freia?",
+    "back": "Por inércia: o corpo tende a manter a velocidade que tinha.",
+    "explanation": "O trem desacelera, mas o corpo não recebeu força para frear junto.",
+    "hint": "Pense na 1ª lei de Newton.",
+    "difficulty": "medio",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? De 0 a 10 m/s em 5 s, qual a aceleração?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.016.05",
+    "mission_id": "sapolis.mission.fisica.016",
+    "discipline": "fisica",
+    "theme": "Cinemática",
+    "front": "Num gráfico v × t, o que indica um trecho horizontal?",
+    "back": "Velocidade constante, ou seja, aceleração zero.",
+    "explanation": "A inclinação do gráfico v × t é a aceleração.",
+    "hint": "Inclinação zero.",
+    "difficulty": "avancado",
+    "reasoning_type": "interpretacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? De 0 a 10 m/s em 5 s, qual a aceleração?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.017.01",
+    "mission_id": "sapolis.mission.fisica.017",
+    "discipline": "fisica",
+    "theme": "Dinâmica",
+    "front": "O que diz a 1ª lei de Newton?",
+    "back": "Sem força resultante, um corpo mantém repouso ou movimento retilíneo uniforme.",
+    "explanation": "É o princípio da inércia.",
+    "hint": "Pense no skate deslizando.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual força acelera 10 kg a 2 m/s²?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.017.02",
+    "mission_id": "sapolis.mission.fisica.017",
+    "discipline": "fisica",
+    "theme": "Dinâmica",
+    "front": "Força resultante de 30 N numa massa de 60 kg produz qual aceleração?",
+    "back": "0,5 m/s².",
+    "explanation": "a = F ÷ m = 30 ÷ 60.",
+    "hint": "Use F = m × a.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 30/60 = 0.5"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual força acelera 10 kg a 2 m/s²?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.017.03",
+    "mission_id": "sapolis.mission.fisica.017",
+    "discipline": "fisica",
+    "theme": "Dinâmica",
+    "front": "Ao dar impulso, quem empurra a skatista para a frente?",
+    "back": "O chão, como reação ao empurrão do pé para trás.",
+    "explanation": "Ação e reação agem em corpos diferentes.",
+    "hint": "Siga a direção do empurrão do pé.",
+    "difficulty": "medio",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual força acelera 10 kg a 2 m/s²?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.017.04",
+    "mission_id": "sapolis.mission.fisica.017",
+    "discipline": "fisica",
+    "theme": "Dinâmica",
+    "front": "Se a força resultante sobre um skate é zero, ele está necessariamente parado?",
+    "back": "Não: pode estar em movimento retilíneo com velocidade constante.",
+    "explanation": "Força resultante nula significa aceleração nula, não velocidade nula.",
+    "hint": "Lembre da 1ª lei.",
+    "difficulty": "avancado",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual força acelera 10 kg a 2 m/s²?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.017.05",
+    "mission_id": "sapolis.mission.fisica.017",
+    "discipline": "fisica",
+    "theme": "Dinâmica",
+    "front": "Por que o skate para sozinho numa rua plana?",
+    "back": "Porque atrito e resistência do ar formam uma força resultante contrária ao movimento.",
+    "explanation": "Essa força causa uma aceleração oposta à velocidade.",
+    "hint": "Que forças agem contra o movimento?",
+    "difficulty": "medio",
+    "reasoning_type": "interpretacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual força acelera 10 kg a 2 m/s²?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.018.01",
+    "mission_id": "sapolis.mission.fisica.018",
+    "discipline": "fisica",
+    "theme": "Energia",
+    "front": "Qual a fórmula da energia potencial gravitacional?",
+    "back": "Ep = m × g × h.",
+    "explanation": "Massa × gravidade × altura.",
+    "hint": "Três fatores multiplicados.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto vale Ep para 2 kg a 5 m de altura (g = 10)?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.018.02",
+    "mission_id": "sapolis.mission.fisica.018",
+    "discipline": "fisica",
+    "theme": "Energia",
+    "front": "Subir 10 m depressa ou devagar transfere a mesma energia?",
+    "back": "Sim: a energia depende de m, g e h; o tempo muda a potência.",
+    "explanation": "Mais rápido = mais potência, mesma energia.",
+    "hint": "O tempo aparece em Ep?",
+    "difficulty": "medio",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto vale Ep para 2 kg a 5 m de altura (g = 10)?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.018.03",
+    "mission_id": "sapolis.mission.fisica.018",
+    "discipline": "fisica",
+    "theme": "Energia",
+    "front": "1 000 J transferidos em 4 s correspondem a qual potência?",
+    "back": "250 W.",
+    "explanation": "1 000 ÷ 4 = 250.",
+    "hint": "P = E ÷ t.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 1000/4 = 250"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto vale Ep para 2 kg a 5 m de altura (g = 10)?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.018.04",
+    "mission_id": "sapolis.mission.fisica.018",
+    "discipline": "fisica",
+    "theme": "Energia",
+    "front": "Por que um elevador real consome mais energia do que m × g × h?",
+    "back": "Por causa de perdas, como atrito e aquecimento do motor.",
+    "explanation": "Nenhum sistema real tem eficiência de 100%.",
+    "hint": "Para onde vai a energia “a mais”?",
+    "difficulty": "avancado",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto vale Ep para 2 kg a 5 m de altura (g = 10)?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.018.05",
+    "mission_id": "sapolis.mission.fisica.018",
+    "discipline": "fisica",
+    "theme": "Energia",
+    "front": "Alguém disse que um motor de 2 000 W “gasta 2 000 J por hora”. Qual o erro?",
+    "back": "2 000 W são 2 000 J por segundo.",
+    "explanation": "Watt é joule por segundo.",
+    "hint": "Confira a definição de watt.",
+    "difficulty": "avancado",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Quanto vale Ep para 2 kg a 5 m de altura (g = 10)?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.019.01",
+    "mission_id": "sapolis.mission.fisica.019",
+    "discipline": "fisica",
+    "theme": "Termologia",
+    "front": "Qual forma de propagação de calor funciona no vácuo?",
+    "back": "A radiação.",
+    "explanation": "Ondas eletromagnéticas não precisam de meio material.",
+    "hint": "Como a luz do Sol chega até nós?",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Por que o chão de pedra parece mais frio que o tapete?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.019.02",
+    "mission_id": "sapolis.mission.fisica.019",
+    "discipline": "fisica",
+    "theme": "Termologia",
+    "front": "Por que o cabo de metal de uma panela esquenta?",
+    "back": "Por condução: o calor passa pelo metal.",
+    "explanation": "Metais conduzem bem o calor.",
+    "hint": "O calor viaja pelo próprio material.",
+    "difficulty": "basico",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Por que o chão de pedra parece mais frio que o tapete?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.019.03",
+    "mission_id": "sapolis.mission.fisica.019",
+    "discipline": "fisica",
+    "theme": "Termologia",
+    "front": "Por que o ar-condicionado costuma ficar no alto da parede?",
+    "back": "Porque o ar frio, mais denso, desce e circula por convecção.",
+    "explanation": "O movimento do ar distribui a temperatura.",
+    "hint": "Ar frio desce; ar quente sobe.",
+    "difficulty": "medio",
+    "reasoning_type": "interpretacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Por que o chão de pedra parece mais frio que o tapete?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.019.04",
+    "mission_id": "sapolis.mission.fisica.019",
+    "discipline": "fisica",
+    "theme": "Termologia",
+    "front": "Telhado claro ou escuro: qual esquenta menos ao sol?",
+    "back": "O claro, porque reflete mais radiação.",
+    "explanation": "Superfícies escuras absorvem mais radiação.",
+    "hint": "Compare camisetas pretas e brancas no sol.",
+    "difficulty": "medio",
+    "reasoning_type": "comparacao",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Por que o chão de pedra parece mais frio que o tapete?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.019.05",
+    "mission_id": "sapolis.mission.fisica.019",
+    "discipline": "fisica",
+    "theme": "Termologia",
+    "front": "Painel recebe 1 000 W e entrega 180 W. Qual a eficiência?",
+    "back": "18%.",
+    "explanation": "180 ÷ 1 000 = 0,18.",
+    "hint": "Útil ÷ recebida.",
+    "difficulty": "basico",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 180/1000 = 0.18"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Por que o chão de pedra parece mais frio que o tapete?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.020.01",
+    "mission_id": "sapolis.mission.fisica.020",
+    "discipline": "fisica",
+    "theme": "Ondulatória",
+    "front": "O som se propaga no vácuo?",
+    "back": "Não: é uma onda mecânica e precisa de um meio.",
+    "explanation": "No vácuo não há partículas para vibrar.",
+    "hint": "Compare som e luz.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual o comprimento de onda de um som de 171,5 Hz no ar?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.020.02",
+    "mission_id": "sapolis.mission.fisica.020",
+    "discipline": "fisica",
+    "theme": "Ondulatória",
+    "front": "Qual a relação entre velocidade, comprimento de onda e frequência?",
+    "back": "v = λ × f.",
+    "explanation": "Se a velocidade é fixa, maior frequência implica menor comprimento de onda.",
+    "hint": "Três grandezas, uma multiplicação.",
+    "difficulty": "basico",
+    "reasoning_type": "compreensao_conceitual",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual o comprimento de onda de um som de 171,5 Hz no ar?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.020.03",
+    "mission_id": "sapolis.mission.fisica.020",
+    "discipline": "fisica",
+    "theme": "Ondulatória",
+    "front": "Som de 686 Hz no ar (343 m/s): qual o comprimento de onda?",
+    "back": "0,5 m.",
+    "explanation": "λ = 343 ÷ 686.",
+    "hint": "λ = v ÷ f.",
+    "difficulty": "medio",
+    "reasoning_type": "aplicacao",
+    "verification_refs": [
+      "calculo: 343/686 = 0.5"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual o comprimento de onda de um som de 171,5 Hz no ar?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.020.04",
+    "mission_id": "sapolis.mission.fisica.020",
+    "discipline": "fisica",
+    "theme": "Ondulatória",
+    "front": "Por que avisos soam “embolados” em salas grandes com paredes duras?",
+    "back": "Porque as reflexões chegam misturadas ao som original (reverberação).",
+    "explanation": "Superfícies duras refletem muito o som.",
+    "hint": "O que acontece com o som ao bater na parede?",
+    "difficulty": "medio",
+    "reasoning_type": "causa_e_consequencia",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual o comprimento de onda de um som de 171,5 Hz no ar?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  },
+  {
+    "id": "sapolis.flashcard.fisica.020.05",
+    "mission_id": "sapolis.mission.fisica.020",
+    "discipline": "fisica",
+    "theme": "Ondulatória",
+    "front": "Grave ou agudo: o que define isso?",
+    "back": "A frequência: baixa é grave, alta é aguda.",
+    "explanation": "Volume (intensidade) é outra grandeza, ligada à amplitude.",
+    "hint": "Não confunda com volume.",
+    "difficulty": "medio",
+    "reasoning_type": "identificacao_de_erros",
+    "verification_refs": [
+      "revisao_pedagogica_pendente"
+    ],
+    "review_suggestion": "Vamos revisar com um exemplo? Qual o comprimento de onda de um som de 171,5 Hz no ar?",
+    "authorship": "ORIGINAL (redigido com apoio de IA; revisão humana pendente)",
+    "review_status": "pendente"
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "id": "sapolis.review.matematica.001",
+    "mission_id": "sapolis.mission.matematica.001",
+    "skill": "Escala e conversão de unidades",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar escala com um exemplo: na planta 1:50, quanto vale 1 cm?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Refaça o cálculo em centímetros e só no final converta para metros."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para um desafio maior? Tente “O Mapa da Cidade”, com escalas de mapas."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.001.01",
+      "sapolis.flashcard.matematica.001.02",
+      "sapolis.flashcard.matematica.001.03",
+      "sapolis.flashcard.matematica.001.04",
+      "sapolis.flashcard.matematica.001.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.002",
+    "mission_id": "sapolis.mission.matematica.002",
+    "skill": "Porcentagem e fator multiplicativo",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar porcentagens com um exemplo? Quanto é 10% de R$ 50,00?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Lembre: com desconto, você paga (100% − taxa) do preço."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “Juros no Orçamento Estudantil”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.002.01",
+      "sapolis.flashcard.matematica.002.02",
+      "sapolis.flashcard.matematica.002.03",
+      "sapolis.flashcard.matematica.002.04",
+      "sapolis.flashcard.matematica.002.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.003",
+    "mission_id": "sapolis.mission.matematica.003",
+    "skill": "Velocidade média e intervalos de tempo",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Quanto tempo vai de 9h50 a 10h25?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Lembre de transformar minutos em horas antes de dividir."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para um desafio maior? Siga para “A Física do Transporte Urbano”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.003.01",
+      "sapolis.flashcard.matematica.003.02",
+      "sapolis.flashcard.matematica.003.03",
+      "sapolis.flashcard.matematica.003.04",
+      "sapolis.flashcard.matematica.003.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.004",
+    "mission_id": "sapolis.mission.matematica.004",
+    "skill": "Redução percentual e consumo per capita",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Reduzir 20% de 300 L dá quanto?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "A porcentagem de redução é calculada sobre o consumo inicial."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “A Energia da Conta de Luz”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.004.01",
+      "sapolis.flashcard.matematica.004.02",
+      "sapolis.flashcard.matematica.004.03",
+      "sapolis.flashcard.matematica.004.04",
+      "sapolis.flashcard.matematica.004.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.005",
+    "mission_id": "sapolis.mission.matematica.005",
+    "skill": "Juros simples e montante",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Quanto são os juros de R$ 100,00 a 5% ao mês por 2 meses?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Lembre: montante = capital + juros."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “A Energia da Conta de Luz”, com custos mensais."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.005.01",
+      "sapolis.flashcard.matematica.005.02",
+      "sapolis.flashcard.matematica.005.03",
+      "sapolis.flashcard.matematica.005.04",
+      "sapolis.flashcard.matematica.005.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.006",
+    "mission_id": "sapolis.mission.matematica.006",
+    "skill": "Cobertura percentual e pontos percentuais",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? De 60% para 75%, quantos pontos percentuais?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Comece calculando quantas pessoas correspondem à meta."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para um desafio maior? Tente “A Estatística das Notas”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.006.01",
+      "sapolis.flashcard.matematica.006.02",
+      "sapolis.flashcard.matematica.006.03",
+      "sapolis.flashcard.matematica.006.04",
+      "sapolis.flashcard.matematica.006.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.007",
+    "mission_id": "sapolis.mission.matematica.007",
+    "skill": "Escala cartográfica e distâncias",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Na escala 1:50 000, quanto vale 1 cm?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Converta tudo para km antes de calcular o tempo."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “A Geometria do Ibirapuera”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.007.01",
+      "sapolis.flashcard.matematica.007.02",
+      "sapolis.flashcard.matematica.007.03",
+      "sapolis.flashcard.matematica.007.04",
+      "sapolis.flashcard.matematica.007.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.008",
+    "mission_id": "sapolis.mission.matematica.008",
+    "skill": "Probabilidade, contagem e valor esperado",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Qual a chance de tirar um número par num dado?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Lembre: sem repetição, cada posição tem uma opção a menos."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “A Estatística das Notas”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.008.01",
+      "sapolis.flashcard.matematica.008.02",
+      "sapolis.flashcard.matematica.008.03",
+      "sapolis.flashcard.matematica.008.04",
+      "sapolis.flashcard.matematica.008.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.009",
+    "mission_id": "sapolis.mission.matematica.009",
+    "skill": "Medidas de tendência central",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Qual a mediana de 2, 9, 4, 7, 5?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Na média ponderada, divida pela soma dos pesos."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “A Função do Crescimento”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.009.01",
+      "sapolis.flashcard.matematica.009.02",
+      "sapolis.flashcard.matematica.009.03",
+      "sapolis.flashcard.matematica.009.04",
+      "sapolis.flashcard.matematica.009.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.010",
+    "mission_id": "sapolis.mission.matematica.010",
+    "skill": "Função afim",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Em f(x) = 3x + 1, quanto vale f(4)?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Monte a equação igualando a função ao valor disponível."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para um desafio maior? Tente “A Curva da Bicicleta”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.010.01",
+      "sapolis.flashcard.matematica.010.02",
+      "sapolis.flashcard.matematica.010.03",
+      "sapolis.flashcard.matematica.010.04",
+      "sapolis.flashcard.matematica.010.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.011",
+    "mission_id": "sapolis.mission.matematica.011",
+    "skill": "Função quadrática: vértice e raízes",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Onde está o vértice de f(x) = −x² + 6x?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Ache o instante do vértice e substitua na função para obter a altura."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Siga para “A Força do Skate”, em Física."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.011.01",
+      "sapolis.flashcard.matematica.011.02",
+      "sapolis.flashcard.matematica.011.03",
+      "sapolis.flashcard.matematica.011.04",
+      "sapolis.flashcard.matematica.011.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.012",
+    "mission_id": "sapolis.mission.matematica.012",
+    "skill": "Potência, energia e custo",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Quanto consome um aparelho de 2 kW ligado por 3 horas?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Converta W para kW e minutos para horas antes de multiplicar."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “A Energia do Elevador”, em Física."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.012.01",
+      "sapolis.flashcard.matematica.012.02",
+      "sapolis.flashcard.matematica.012.03",
+      "sapolis.flashcard.matematica.012.04",
+      "sapolis.flashcard.matematica.012.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.013",
+    "mission_id": "sapolis.mission.matematica.013",
+    "skill": "Área, perímetro e unidades de área",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Qual a área e o perímetro de um quadrado de 8 m de lado?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Uma volta completa corresponde ao perímetro."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “A Matemática das Construções”, com escalas e áreas."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.013.01",
+      "sapolis.flashcard.matematica.013.02",
+      "sapolis.flashcard.matematica.013.03",
+      "sapolis.flashcard.matematica.013.04",
+      "sapolis.flashcard.matematica.013.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.014",
+    "mission_id": "sapolis.mission.matematica.014",
+    "skill": "Proporção em rótulos",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar proporção com um exemplo? Se 50 g têm 8 g de proteína, quanto há em 100 g?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Leve a quantidade para uma base comum (por mL ou por 100 mL)."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “O Desafio da Feira”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.014.01",
+      "sapolis.flashcard.matematica.014.02",
+      "sapolis.flashcard.matematica.014.03",
+      "sapolis.flashcard.matematica.014.04",
+      "sapolis.flashcard.matematica.014.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.matematica.015",
+    "mission_id": "sapolis.mission.matematica.015",
+    "skill": "Preço unitário e proporção",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? 2 kg por R$ 9,00 dão quanto por kg?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Leve as duas ofertas para R$ por kg antes de comparar."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “O Desconto do Mercado Municipal”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.matematica.015.01",
+      "sapolis.flashcard.matematica.015.02",
+      "sapolis.flashcard.matematica.015.03",
+      "sapolis.flashcard.matematica.015.04",
+      "sapolis.flashcard.matematica.015.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.fisica.016",
+    "mission_id": "sapolis.mission.fisica.016",
+    "skill": "Aceleração e movimento uniformemente variado",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? De 0 a 10 m/s em 5 s, qual a aceleração?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Na frenagem uniforme, use a velocidade média entre o início e o fim."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “A Força do Skate”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.fisica.016.01",
+      "sapolis.flashcard.fisica.016.02",
+      "sapolis.flashcard.fisica.016.03",
+      "sapolis.flashcard.fisica.016.04",
+      "sapolis.flashcard.fisica.016.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.fisica.017",
+    "mission_id": "sapolis.mission.fisica.017",
+    "skill": "Leis de Newton",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Qual força acelera 10 kg a 2 m/s²?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Some todas as massas que se movem juntas antes de dividir."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “A Energia do Elevador”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.fisica.017.01",
+      "sapolis.flashcard.fisica.017.02",
+      "sapolis.flashcard.fisica.017.03",
+      "sapolis.flashcard.fisica.017.04",
+      "sapolis.flashcard.fisica.017.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.fisica.018",
+    "mission_id": "sapolis.mission.fisica.018",
+    "skill": "Energia potencial e potência",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Quanto vale Ep para 2 kg a 5 m de altura (g = 10)?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Calcule a energia antes e depois divida pelo tempo."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “A Física do Sol”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.fisica.018.01",
+      "sapolis.flashcard.fisica.018.02",
+      "sapolis.flashcard.fisica.018.03",
+      "sapolis.flashcard.fisica.018.04",
+      "sapolis.flashcard.fisica.018.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.fisica.019",
+    "mission_id": "sapolis.mission.fisica.019",
+    "skill": "Propagação do calor e eficiência",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Por que o chão de pedra parece mais frio que o tapete?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Eficiência = energia útil ÷ energia recebida."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para mais? Tente “O Som na Estação da Luz”."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.fisica.019.01",
+      "sapolis.flashcard.fisica.019.02",
+      "sapolis.flashcard.fisica.019.03",
+      "sapolis.flashcard.fisica.019.04",
+      "sapolis.flashcard.fisica.019.05"
+    ]
+  },
+  {
+    "id": "sapolis.review.fisica.020",
+    "mission_id": "sapolis.mission.fisica.020",
+    "skill": "Ondas sonoras: v = λ × f e propagação",
+    "mastery_criteria": "Pelo menos 4 de 5 flashcards marcados como “Acertei”, os 2 minijogos concluídos e o desafio de aplicação correto.",
+    "triggers": [
+      {
+        "when": "flashcard marcado “Preciso revisar” ou erro no minijogo",
+        "recommend": "Vamos revisar com um exemplo? Qual o comprimento de onda de um som de 171,5 Hz no ar?"
+      },
+      {
+        "when": "erro no desafio de aplicação",
+        "recommend": "Use t = d ÷ v; só divida por 2 em situações de eco."
+      },
+      {
+        "when": "todos os critérios atendidos de primeira",
+        "recommend": "Pronto para um desafio maior? Siga para “A Luz no MASP”, no próximo lote."
+      }
+    ],
+    "schedule_days": [
+      1,
+      3,
+      7
+    ],
+    "schedule_note": "Intervalos propostos pela SApólis (não são norma oficial).",
+    "activities_to_review": [
+      "sapolis.flashcard.fisica.020.01",
+      "sapolis.flashcard.fisica.020.02",
+      "sapolis.flashcard.fisica.020.03",
+      "sapolis.flashcard.fisica.020.04",
+      "sapolis.flashcard.fisica.020.05"
+    ]
+  }
+]

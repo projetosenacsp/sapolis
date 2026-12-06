@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sapolis/game.schema.json",
+  "title": "Minijogo SApólis",
+  "type": "object",
+  "required": ["id", "mission_id", "mechanic", "title", "objective", "instructions", "data", "feedback_correct", "feedback_incorrect",
+               "completion_criteria", "points", "review_status"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^sapolis\\.game\\.[a-z]+\\.[0-9]{3}\\.[0-9]{2}$"},
+    "mechanic": {"enum": ["conecte_as_ideias", "linha_do_tempo_viva", "monte_o_conhecimento", "investigacao_enem", "desafio_relampago",
+                          "quebra_cabeca_historico", "laboratorio_de_decisoes", "missao_cooperativa"]},
+    "points": {"type": "integer", "minimum": 0}
+  },
+  "allOf": [
+    {"if": {"properties": {"mechanic": {"const": "conecte_as_ideias"}}},
+     "then": {"properties": {"data": {"type": "object", "required": ["pairs", "hint"],
+              "properties": {"pairs": {"type": "array", "minItems": 3, "maxItems": 6, "items": {"type": "object", "required": ["concept", "relation", "explanation"]}}}}}}},
+    {"if": {"properties": {"mechanic": {"const": "linha_do_tempo_viva"}}},
+     "then": {"properties": {"data": {"type": "object", "required": ["events", "correct_order", "data_type"],
+              "properties": {"events": {"type": "array", "minItems": 4, "maxItems": 7, "items": {"type": "object", "required": ["id", "label", "sort_key", "display", "explanation"]}}}}}}},
+    {"if": {"properties": {"mechanic": {"const": "monte_o_conhecimento"}}},
+     "then": {"properties": {"data": {"type": "object", "required": ["template", "pieces", "correct_order", "built_concept"]}}}},
+    {"if": {"properties": {"mechanic": {"const": "investigacao_enem"}}},
+     "then": {"properties": {"data": {"type": "object", "required": ["context", "dataset", "question", "options", "evidences"],
+              "properties": {"dataset": {"type": "object", "required": ["data_type"]},
+                             "options": {"type": "array", "minItems": 3, "items": {"type": "object", "required": ["text", "correct", "justification"]}},
+                             "evidences": {"type": "array", "items": {"type": "object", "required": ["text", "supports", "why"]}}}}}}},
+    {"if": {"properties": {"mechanic": {"const": "desafio_relampago"}}},
+     "then": {"properties": {"data": {"type": "object", "required": ["questions", "data_type"],
+              "properties": {"questions": {"type": "array", "minItems": 3, "maxItems": 5, "items": {"type": "object",
+                             "required": ["question", "options", "answer", "explanation", "hint"],
+                             "properties": {"options": {"type": "array", "minItems": 4, "maxItems": 4}, "answer": {"type": "integer", "minimum": 0, "maximum": 3}}}}}}}}},
+    {"if": {"properties": {"mechanic": {"const": "laboratorio_de_decisoes"}}},
+     "then": {"properties": {"data": {"type": "object", "required": ["scenario", "options", "justification", "data_type"],
+              "properties": {"options": {"type": "array", "minItems": 3, "maxItems": 4, "items": {"type": "object", "required": ["text", "quality", "consequence"],
+                             "properties": {"quality": {"enum": ["adequada", "parcial", "inadequada"]}}}}}}}}}
+  ]
+}

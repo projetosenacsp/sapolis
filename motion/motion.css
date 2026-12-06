@@ -10,6 +10,8 @@
  --spring-soft:linear(0, 0.0431, 0.14, 0.2573, 0.3761, 0.4864, 0.5837, 0.6667, 0.7357, 0.7922, 0.8378, 0.8741, 0.9027, 0.9252, 0.9427, 0.9563, 0.9667, 0.9747, 0.9809, 0.9856, 0.9891, 0.9918, 0.9939, 0.9954, 0.9965, 0.9974, 0.9981, 1);
  /* durações de referência */
  --t-tap:130ms;--t-ui:200ms;--t-tab:280ms;--t-card:320ms;--t-island:380ms;--t-bubble:300ms;
+ /* 05/12: saídas são ~75% da entrada; curva forte para movimento na tela sem mola (--ease-out já existe no index.html) */
+ --t-exit:240ms;--t-island-exit:300ms;--ease-in-out:cubic-bezier(.77,0,.175,1);
 }
 /* navegadores sem linear(): curvas equivalentes aproximadas */
 @supports not (transition-timing-function:linear(0,1)){
@@ -19,9 +21,11 @@
 /* 1. Ilha dinâmica: forma muda com mola, sem saltos */
 #isl{transition:width var(--t-island) var(--spring),height var(--t-island) var(--spring),border-radius var(--t-island) var(--spring-soft),transform var(--t-island) var(--spring),top var(--t-island) var(--spring-soft),box-shadow .3s ease}
 .pane{transition:opacity 180ms ease,transform var(--t-card) var(--spring)}
+/* recolher é mais rápido que abrir */
+#isl[data-s=idle]{transition-duration:var(--t-island-exit)}
 
 /* 2. Barra inferior: indicador desliza com mola; a barra encolhe/cresce amortecida */
-#nind{transition:transform 420ms var(--spring),left var(--t-card) var(--spring-soft),top var(--t-card) var(--spring-soft),bottom var(--t-card) var(--spring-soft)}
+#nind{transition:transform 340ms var(--spring),left var(--t-card) var(--spring-soft),top var(--t-card) var(--spring-soft),bottom var(--t-card) var(--spring-soft)}
 #nav{transition:width var(--t-card) var(--spring-soft),padding var(--t-card) var(--spring-soft)}
 .nb{transition:height var(--t-card) var(--spring-soft),color var(--t-ui) ease}
 .nb svg{transition:transform var(--t-card) var(--spring)}
@@ -49,6 +53,14 @@
 .lx-node{transition:transform var(--t-card) var(--spring),border-color .2s,background .2s,box-shadow .2s}
 .lx-prog>i{transition:width 420ms var(--spring)}
 .lc-bar>i{transition:width 480ms var(--spring-soft)}
+
+/* 8. Primeiro acesso: preferências e tutorial entram suavemente (antes surgiam de uma vez) */
+@keyframes mLayerIn{from{opacity:0;translate:0 14px}}
+@keyframes mFadeIn{from{opacity:0}}
+#ob:not([hidden]){animation:mLayerIn var(--t-card) var(--spring-soft)}
+#gt:not([hidden]){animation:mFadeIn 220ms ease}
+.rm #ob,.rm #gt{animation:none}
+@media (prefers-reduced-motion:reduce){#ob,#gt{animation:none}}
 
 /* movimento reduzido: sem molas, sem entradas */
 @media (prefers-reduced-motion:reduce){.obb,.vbub{animation:none}#isl,#nind,#nav,.nb,.nb svg,.pane{transition:none}}

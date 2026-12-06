@@ -51,7 +51,7 @@ Um botão só conta como funcionalidade quando o fluxo completo funciona.
 - **Riscos:** Nenhum relevante.
 - **Intacto:** O componente de notificação `notify()`.
 
-### D3. Monte a Fórmula sem ilustração
+### D3. Monte a Fórmula sem ilustração · **CORRIGIDO (Etapa D)**
 - **Estado:** A cena usa `<use href="#ill${F.ill}">`, mas não existe nenhum `<symbol id="ill…">` no arquivo.
 - **Problema:** A área ilustrada aparece vazia.
 - **Impacto:** Médio. Parece quebrado.
@@ -60,7 +60,7 @@ Um botão só conta como funcionalidade quando o fluxo completo funciona.
 - **Riscos:** Arte nova precisa seguir a direção visual de [06-iconography-illustration.md](../design-system/06-iconography-illustration.md).
 - **Intacto:** A lógica de validação por equivalência.
 
-### D4. Nome "Mariana" fixo
+### D4. Nome "Mariana" fixo · **CORRIGIDO (Etapa C)**
 - **Estado:** As saudações, o ranking e o tutorial usam "Mariana" (linhas 1356, 1502 e 1590).
 - **Problema:** Todo estudante é chamado de Mariana. O questionário não pergunta o nome.
 - **Impacto:** Médio. A personalização é falsa.
@@ -124,7 +124,7 @@ Um botão só conta como funcionalidade quando o fluxo completo funciona.
 - **Prior.:** P3. **Compl.:** Alta.
 - **Intacto:** As duas, até haver decisão.
 
-### C5. Ranking da Comunidade demonstrativo
+### C5. Ranking da Comunidade demonstrativo · **CORRIGIDO (selo no Lab)**
 - **Estado:** Usa nomes fixos em `FR` mais o estudante.
 - **Problema:** Não está rotulado na própria tela; o aviso aparece só no rodapé do Perfil.
 - **Recom.:** Selo "Demonstrativo" visível no pódio, ou trocar por "Seu recorde pessoal por semana", que é um dado real.

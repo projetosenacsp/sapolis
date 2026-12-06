@@ -1,0 +1,182 @@
+[
+  {
+    "mission_id": "sapolis.mission.matematica.001",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Usar o conhecimento geométrico para ler e representar o espaço construído.",
+    "skill_text": "Interpretar e calcular medidas reais a partir de desenhos e maquetes em escala.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.002",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Resolver situações-problema que envolvem porcentagem em contextos de consumo.",
+    "skill_text": "Calcular descontos e comparar promoções usando fatores multiplicativos.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.003",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Relacionar grandezas para resolver problemas de deslocamento urbano.",
+    "skill_text": "Calcular intervalos de tempo e velocidade média a partir de horários e distâncias.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.004",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Analisar dados de consumo e propor metas usando porcentagem e proporção.",
+    "skill_text": "Calcular consumo per capita e metas percentuais de redução.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.005",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Avaliar decisões financeiras usando juros e porcentagem.",
+    "skill_text": "Calcular juros simples e montante e comparar formas de pagamento.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.006",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Interpretar dados de saúde pública usando porcentagem e proporção.",
+    "skill_text": "Calcular coberturas percentuais e diferenciar ponto percentual de variação relativa.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.007",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Usar escalas para interpretar e calcular distâncias em mapas.",
+    "skill_text": "Converter distâncias em mapas e estimar tempos de deslocamento.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.008",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Usar probabilidade e contagem para tomar decisões em situações de incerteza.",
+    "skill_text": "Calcular probabilidades e número de possibilidades e avaliar se um jogo compensa.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.009",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Interpretar dados e escolher a medida estatística adequada a cada situação.",
+    "skill_text": "Calcular e comparar média, mediana e moda e calcular médias ponderadas.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.010",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Modelar situações com funções afins e interpretar seus parâmetros.",
+    "skill_text": "Escrever e usar a lei de uma função afim e comparar duas funções.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.011",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Interpretar fenômenos de movimento com funções quadráticas.",
+    "skill_text": "Calcular vértice e raízes de uma função quadrática e interpretá-los no contexto.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.012",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Calcular consumo de energia e custos para tomar decisões de economia.",
+    "skill_text": "Calcular energia consumida a partir de potência e tempo e estimar o custo.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.013",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Calcular áreas e perímetros para resolver problemas de espaço.",
+    "skill_text": "Calcular e comparar áreas e perímetros e converter unidades de área.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.014",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Interpretar informações quantitativas de rótulos para escolhas alimentares.",
+    "skill_text": "Usar proporção para comparar alimentos com porções diferentes.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.matematica.015",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "competency_text": "Usar razão e proporção para comparar preços e evitar desperdício.",
+    "skill_text": "Calcular e comparar preços por quilo ou por unidade.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.fisica.016",
+    "enem_area": "ciencias_da_natureza_e_suas_tecnologias",
+    "competency_text": "Analisar movimentos do cotidiano usando grandezas da cinemática.",
+    "skill_text": "Calcular aceleração e distância de frenagem e interpretar gráficos de velocidade × tempo.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.fisica.017",
+    "enem_area": "ciencias_da_natureza_e_suas_tecnologias",
+    "competency_text": "Explicar movimentos usando as leis de Newton.",
+    "skill_text": "Aplicar F = m × a e identificar pares de ação e reação.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.fisica.018",
+    "enem_area": "ciencias_da_natureza_e_suas_tecnologias",
+    "competency_text": "Relacionar trabalho, energia e potência em situações cotidianas.",
+    "skill_text": "Calcular energia potencial e potência e comparar sistemas.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.fisica.019",
+    "enem_area": "ciencias_da_natureza_e_suas_tecnologias",
+    "competency_text": "Explicar trocas de calor e avaliar soluções de conforto térmico e energia.",
+    "skill_text": "Identificar formas de propagação do calor e calcular eficiência.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  },
+  {
+    "mission_id": "sapolis.mission.fisica.020",
+    "enem_area": "ciencias_da_natureza_e_suas_tecnologias",
+    "competency_text": "Explicar fenômenos sonoros usando o modelo ondulatório.",
+    "skill_text": "Usar v = λ × f e relacionar distância, velocidade e tempo do som.",
+    "official_competency_code": null,
+    "official_skill_code": null,
+    "status": "pendente: códigos da Matriz de Referência do INEP ainda não atribuídos por especialista"
+  }
+]

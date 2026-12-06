@@ -1,0 +1,72 @@
+/* SApólis · Explorar: "Hora de revisar" e "Para descobrir" (05/12/2026)
+   Lista agrupada (uma superfície, linhas separadas por filete), ícone duotone na cor da disciplina.
+   Sem vidro, sem brilho permanente, só transform/opacity nas microinterações. */
+#recs{margin-top:40px}
+#disc{margin-top:32px}
+.rv-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.rv-hd .sub{font-size:14px}
+.rv-all{flex:none;min-height:44px;padding:0 4px;font-size:14px;font-weight:700;color:var(--lil)}
+.rv-list{margin-top:14px;padding:4px 0;border-radius:22px;list-style:none}
+
+/* linha: colapsa por grid-template-rows ao concluir (sem salto no que vem abaixo) */
+.rv-row{display:grid;grid-template-rows:1fr;transition:grid-template-rows 260ms var(--ease-out,cubic-bezier(.23,1,.32,1)),opacity 180ms var(--ease-out,ease-out)}
+.rv-row+.rv-row .rv-in{border-top:1px solid var(--gb)}
+.rv-row.rv-out{grid-template-rows:0fr;opacity:0}
+.rv-in{display:flex;align-items:center;min-height:0;overflow:hidden;margin:0 14px}
+.rv-go{display:flex;flex:1;min-width:0;align-items:center;gap:12px;min-height:64px;padding:10px 0;text-align:left;color:inherit;border-radius:14px}
+.rv-go:focus-visible,.rv-ck:focus-visible,.rv-all:focus-visible{outline:2px solid var(--v,#7C3AED);outline-offset:2px}
+
+/* ícone: azulejo 40 px, fundo tingido pela disciplina, traço do Lucide com preenchimento leve (duotone) */
+.rv-i{position:relative;display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:13px;
+ color:color-mix(in srgb,var(--b) 58%,#1E1033);background:color-mix(in srgb,var(--b) 13%,#fff);
+ box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--b) 22%,transparent);
+ transition:scale 160ms var(--ease-out,ease-out)}
+.rv-svg{width:20px;height:20px}
+.rv-i>.rv-svg{fill:color-mix(in srgb,currentColor 14%,transparent);stroke-width:1.75;transition:opacity 180ms var(--ease-out,ease-out),scale 180ms var(--ease-out,ease-out)}
+.rv-ok{position:absolute;inset:0;display:grid;place-items:center;border-radius:inherit;background:#6D28D9;color:#fff;opacity:0;scale:.85;
+ transition:opacity 180ms var(--ease-out,ease-out),scale 260ms cubic-bezier(.34,1.4,.64,1)}
+.rv-ok .rv-svg{stroke-width:2.4;width:18px;height:18px}
+.rv-go:active .rv-i{scale:1.06}/* o cartão inteiro comprime pelo motion.js; o ícone só ganha presença */
+
+.rv-tx{display:grid;min-width:0;flex:1;gap:2px}
+.rv-t{display:flex;align-items:center;gap:8px;min-width:0}
+.rv-tt{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:15px;font-weight:650;line-height:1.3}
+.rv-s{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:13px;color:var(--mute);line-height:1.35}
+.rv-tag{flex:none;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;line-height:1.5;background:var(--chip,#F1EEF6);color:var(--mute)}
+.rv-tag.hot{background:#F3E8FF;color:#6D28D9}
+.rv-ar{flex:none;width:18px;height:18px;opacity:.45;transition:translate 200ms var(--ease-out,ease-out)}
+@media (hover:hover) and (pointer:fine){.rv-go:hover .rv-ar{translate:3px 0}}
+
+/* concluir: alvo de 44 px, círculo discreto que vira "Desfazer" */
+.rv-ck{flex:none;display:grid;place-items:center;width:44px;height:44px;margin-left:6px;margin-right:-6px;border-radius:999px;color:var(--mute)}
+.rv-ck::before{content:"";grid-area:1/1;width:30px;height:30px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--gb);transition:box-shadow 160ms ease,background-color 160ms ease}
+.rv-ck>.rv-svg{grid-area:1/1;width:15px;height:15px;stroke-width:2.2}
+@media (hover:hover) and (pointer:fine){.rv-ck:not(.undo):hover{color:#6D28D9}.rv-ck:not(.undo):hover::before{box-shadow:inset 0 0 0 1.5px #A78BFA}}
+.rv-ck.undo{width:auto;display:flex;align-items:center;gap:5px;padding:0 12px;margin-right:-8px;font-size:13px;font-weight:700;color:var(--lil)}
+.rv-ck.undo::before{display:none}
+.rv-ck.undo>.rv-svg{width:14px;height:14px}
+
+/* estado "revisado": o ícone vira um check violeta, o texto assenta */
+.rv-done .rv-ok{opacity:1;scale:1}
+.rv-done .rv-i>.rv-svg{opacity:0;scale:.8}
+.rv-done .rv-tt{color:var(--mute)}
+.rv-done .rv-tag{opacity:0}
+.rv-done .rv-when{color:#6D28D9;font-weight:600}
+
+/* entra quando um item sobe para a lista visível depois de outro sair */
+.rv-new{animation:rvIn 260ms var(--ease-out,ease-out) both}
+@keyframes rvIn{from{opacity:0;translate:0 6px}}
+
+.rv-empty{display:flex;align-items:center;gap:12px;margin-top:14px;padding:16px;border-radius:22px;font-size:14px;color:var(--mute);line-height:1.4}
+.rv-empty>.rv-svg{flex:none;color:#6D28D9}
+
+/* escuro: superfície grafite, ícone na cor clara da disciplina, sem halo */
+.dark .rv-i{color:var(--b);background:color-mix(in srgb,var(--b) 14%,#16131C);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--b) 20%,transparent)}
+.dark .rv-tag.hot{background:#2B2140;color:#D8B4FE}
+.dark .rv-ok{background:#8B5CF6}
+.dark .rv-done .rv-when,.dark .rv-empty>.rv-svg{color:#C4B5FD}
+html.mono .rv-i{color:var(--ink);background:var(--chip,#F1F1F4);box-shadow:inset 0 0 0 1px var(--gb)}
+
+/* movimento reduzido: estados finais sem transição */
+.rm .rv-row,.rm .rv-i,.rm .rv-i>.rv-svg,.rm .rv-ok,.rm .rv-ar{transition:none}.rm .rv-new{animation:none}.rm .rv-go:active .rv-i{scale:1}
+@media (prefers-reduced-motion:reduce){.rv-row,.rv-i,.rv-i>.rv-svg,.rv-ok,.rv-ar{transition:none}.rv-new{animation:none}.rv-go:active .rv-i{scale:1}}

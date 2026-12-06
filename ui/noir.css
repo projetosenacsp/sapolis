@@ -1,0 +1,98 @@
+/* =========================================================
+   SApólis · Modo escuro "Preto e violeta" (refinamento premium, 03/12/2026)
+   - Vale só para o tema escuro principal (html.dark sem .mono).
+     O modo claro e o "Preto e branco" (.mono) não mudam.
+   - Preto domina; o violeta aparece como acento: botão principal, aba ativa,
+     XP, progresso e seleção.
+   - Superfícies sólidas: sem transparência, vidro ou desfoque.
+   - Carregado por último: substitui as camadas antigas de .dark sem apagá-las.
+     Para voltar ao roxo anterior, basta remover o <link> deste arquivo.
+   Contraste (WCAG): texto #F8F7FC em #15131B ≈ 17:1; secundário #A9A5B3
+   em #15131B ≈ 7,8:1; branco em #7938EB ≈ 5,9:1; ícone inativo #8E8A99
+   em #15131B ≈ 5,3:1.
+   ========================================================= */
+html.dark:not(.mono){
+ --bg:#09080D;--ink:#F8F7FC;--mute:#A9A5B3;--lil:#C4A3FF;
+ --glass:#15131B;--gb:#302B39;--chip:#211B2C;--seg:#2A2433;--out:#050407;
+ --sh:0 18px 34px -24px rgba(0,0,0,.95);
+ --g:linear-gradient(140deg,#7938EB,#985BFF);--v:#985BFF;
+ --nx-surf:#15131B;--nx-elev:#211B2C;--nx-line:#302B39;--nx-p:#7938EB;--nx-p2:#985BFF;--nx-l:#C4A3FF;--nx-off:#8E8A99;
+ color-scheme:dark}
+
+/* fundo: preto sólido, sem degradê roxo nem textura */
+html.dark:not(.mono) body{background:#050407}
+html.dark:not(.mono) #frame{background:#09080D;background-attachment:local}
+@media(min-width:520px){html.dark:not(.mono) #frame{box-shadow:0 60px 90px -40px #000;border-color:#1E1B25}}
+
+/* superfícies: grafite sólido, borda discreta, sem desfoque */
+html.dark:not(.mono) .glass{background:var(--nx-surf);border-color:var(--nx-line);-webkit-backdrop-filter:none;backdrop-filter:none}
+html.dark:not(.mono) #nav,html.dark:not(.mono) .side{background:#121017;border:1px solid var(--nx-line);box-shadow:0 18px 40px -16px #000;-webkit-backdrop-filter:none;backdrop-filter:none}
+html.dark:not(.mono) #toast,html.dark:not(.mono) #ctx{background:var(--nx-elev);border-color:var(--nx-line);color:var(--ink)}
+
+/* barra inferior: inativos em cinza, ativo em violeta vibrante */
+html.dark:not(.mono) .nb{color:var(--nx-off)}
+html.dark:not(.mono) #nind{background:var(--nx-p);box-shadow:0 8px 20px -10px rgba(121,56,235,.9)}
+html.dark:not(.mono) .nb[aria-current=page]{color:#fff}
+
+/* botões: principal violeta; secundário grafite */
+html.dark:not(.mono) .btn,html.dark:not(.mono) .tcta,html.dark:not(.mono) #tour.hero .tcta{background:var(--nx-p);color:#fff;box-shadow:0 12px 26px -14px rgba(121,56,235,.85)}
+html.dark:not(.mono) .btn:not(:disabled):hover,html.dark:not(.mono) .tcta:hover{background:#8546F0}
+html.dark:not(.mono) .btn2,html.dark:not(.mono) .gtool,html.dark:not(.mono) .vbtn2,html.dark:not(.mono) .tseg button[aria-selected=true]{background:var(--nx-elev);color:var(--ink);border:1px solid var(--nx-line)}
+html.dark:not(.mono) .pill{background:var(--nx-elev);border-color:var(--nx-line)}
+html.dark:not(.mono) .pill[aria-pressed=true],html.dark:not(.mono) .pill.on,html.dark:not(.mono) .ltab[aria-pressed=true]{background:var(--nx-p);color:#fff;border-color:transparent}
+html.dark:not(.mono) #cont .pill,html.dark:not(.mono) #sp button.pill,html.dark:not(.mono) [data-a=nextm].pill{background:var(--nx-elev);color:var(--ink);border:1px solid var(--nx-line)}
+html.dark:not(.mono) #sp button.pill[aria-pressed=true]{background:var(--nx-p);color:#fff;border-color:transparent}
+html.dark:not(.mono) .ltab[aria-pressed=true] span{background:#fff;color:#3B1A86}
+html.dark:not(.mono) .ppb{background:var(--nx-p)!important;color:#fff!important}
+html.dark:not(.mono) .sw[aria-checked=true]{background:var(--nx-p)}
+html.dark:not(.mono) .sw[aria-checked=true]::after{background:#fff}
+html.dark:not(.mono) .stp button[aria-current=step]{background:var(--nx-p);color:#fff}
+html.dark:not(.mono) .vbtn{background:var(--nx-elev);color:var(--ink);border:1px solid var(--nx-line);-webkit-backdrop-filter:none;backdrop-filter:none}
+
+/* ícones em hexágono: grafite elevado com traço lilás */
+html.dark:not(.mono) #frame .hex:not([style*="--chip"]):not(#isl *),html.dark:not(.mono) #frame .vbtn>span,html.dark:not(.mono) #frame .tfi,html.dark:not(.mono) #frame .tpi,html.dark:not(.mono) #frame .obo.sel .obi,html.dark:not(.mono) #frame .gico{background:var(--nx-elev)!important;color:var(--nx-l)!important;box-shadow:inset 0 0 0 1px var(--nx-line)}
+html.dark:not(.mono) #frame .vbtn>span{background:#2A2236!important}
+
+/* seleção e destaque com violeta */
+html.dark:not(.mono) .crow.me,html.dark:not(.mono) .lcont{border-color:var(--nx-p2)}
+html.dark:not(.mono) .opt.sel,html.dark:not(.mono) .obo.sel{border-color:var(--nx-p2);background:#1D1530}
+html.dark:not(.mono) .thsel button[aria-checked=true]{border-color:var(--nx-p2);background:#1D1530}
+html.dark:not(.mono) .pb b{background:var(--nx-elev);color:#D9D6E0}
+html.dark:not(.mono) .pb b.on{background:var(--nx-p);color:#fff}
+html.dark:not(.mono) .pb b.xp{color:var(--nx-l)}
+html.dark:not(.mono) .lseg-th{background:#2E2838}
+
+/* cartões ilustrados: borda neutra em vez de lilás */
+html.dark:not(.mono) .bcov,html.dark:not(.mono) .gcard{border-color:#262130}
+html.dark:not(.mono) .gcard{box-shadow:0 20px 34px -24px #000}
+
+/* SApólis Vision: balão, mapa e botões sólidos */
+html.dark:not(.mono) .vbub{background:var(--nx-elev);border:1px solid var(--nx-line);color:#fff}
+html.dark:not(.mono) .vmapw{background:var(--nx-surf)}
+html.dark:not(.mono) .vmap .leaflet-bar a{background:var(--nx-elev);border-color:var(--nx-line)}
+html.dark:not(.mono) .vmap .leaflet-control-attribution{background:#121017;color:#BDB9C6}
+
+/* tutorial guiado e balões da Lumiri */
+html.dark:not(.mono) .gt-pop{background:var(--nx-elev);border-color:var(--nx-line);box-shadow:0 24px 48px -18px #000}
+html.dark:not(.mono) .gt-k{color:var(--nx-l)}
+html.dark:not(.mono) .gt-d{color:#D9D6E0}
+html.dark:not(.mono) .gt-skip{color:var(--mute)}
+
+/* onboarding (Apresentação, Preferências, Tutorial): fundo preto; as ilustrações continuam como estão */
+html.dark:not(.mono) #ob{background:#09080D}
+html.dark:not(.mono) #ob .obb::before{background:#09080D}
+html.dark:not(.mono) #ob .obo,html.dark:not(.mono) #ob .obb{background:var(--nx-surf)}
+html.dark:not(.mono) #tour{--tb:#09080D;--tcard:var(--nx-surf);--tbd:var(--nx-line)}
+html.dark:not(.mono) #tour.intro{--tb:radial-gradient(85% 45% at 50% 30%,#17141F 0%,#0D0B12 55%,#09080D 80%)}
+html.dark:not(.mono) .tbub,html.dark:not(.mono) .tlab{background:var(--nx-elev);border-color:var(--nx-line)}
+html.dark:not(.mono) .tchip{background:var(--nx-elev);border-color:var(--nx-line);color:#DCCBFF}
+html.dark:not(.mono) .tpanel{background:radial-gradient(70% 80% at 30% 60%,#2B1D47 0%,#17121F 60%,#121017 100%);box-shadow:0 0 0 1px var(--nx-line),0 26px 50px -24px #000}
+html.dark:not(.mono) .tfh{color:var(--nx-l)}
+html.dark:not(.mono) #tour:not(.hero) .tdots i.c{background:var(--nx-p2)}
+html.dark:not(.mono) #tour:not(.hero) .tcta{box-shadow:0 14px 30px -14px rgba(121,56,235,.85)}
+html.dark:not(.mono) #tour .trun{border-color:#09080D}
+html.dark:not(.mono) .tcity{color:rgba(196,163,255,.06)}
+
+/* Laboratório de Missões */
+html.dark:not(.mono) .lc-act-p{background:var(--nx-p);color:#fff}
+html.dark:not(.mono) .lc-next{border:1px solid var(--nx-line);box-shadow:0 18px 40px -26px #000}

@@ -1,0 +1,3394 @@
+[
+  {
+    "id": "sapolis.mission.matematica.001",
+    "type": "mission",
+    "number": 1,
+    "title": "A Matemática das Construções",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Geometria e escala",
+    "subtheme": "Formas geométricas, proporção e escala em projetos arquitetônicos",
+    "competency": "Usar o conhecimento geométrico para ler e representar o espaço construído.",
+    "skill": "Interpretar e calcular medidas reais a partir de desenhos e maquetes em escala.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "basico",
+    "estimated_time_minutes": 20,
+    "prerequisites": [],
+    "learning_objective": "Converter medidas entre desenho e realidade usando escala e reconhecer formas geométricas numa construção.",
+    "context": "Arquitetos testam ideias em plantas e maquetes antes de construir. Tudo depende de uma relação constante entre o desenho e o tamanho real.",
+    "real_world_connection": "Plantas de apartamentos, maquetes, mapas e projetos de reforma usam escala.",
+    "location": "Edifício Copan, centro de São Paulo",
+    "location_connection": "O Copan é um projeto de Oscar Niemeyer com linhas sinuosas; um prédio assim precisou ser desenhado em escala antes de existir.",
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "fisica"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Como alguém desenha um prédio enorme numa folha de papel sem errar as proporções?",
+      "situation": "Uma turma visita o centro de São Paulo e recebe uma maquete didática de um prédio na escala 1:200. A maquete tem 58 cm de altura (valor hipotético, criado para a atividade).",
+      "verified_fact": "O Edifício Copan, na Avenida Ipiranga, no centro de São Paulo, foi concebido pelo arquiteto Oscar Niemeyer e tem linhas sinuosas.",
+      "verified_fact_sources": [
+        "wiki_copan"
+      ],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Escala numérica",
+        "Razão e proporção",
+        "Conversão de unidades",
+        "Fator de área (k²)"
+      ],
+      "explanation": [
+        "Escala é uma razão entre a medida no desenho e a medida real, sempre na mesma unidade.",
+        "Na escala 1:200, cada 1 cm do desenho corresponde a 200 cm (2 m) na realidade.",
+        "Para achar a medida real, multiplique pelo número da escala; para achar a do desenho, divida.",
+        "Áreas mudam com o quadrado da escala: se o comprimento é 200 vezes maior, a área é 200² vezes maior."
+      ],
+      "example": "Uma janela de 0,8 cm numa maquete 1:200 mede 0,8 × 200 = 160 cm = 1,6 m.",
+      "common_misconception": "Dividir uma medida em metros pelo número da escala e ler o resultado como centímetros, sem converter as unidades."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.001.01",
+            "sapolis.flashcard.matematica.001.02",
+            "sapolis.flashcard.matematica.001.03",
+            "sapolis.flashcard.matematica.001.04",
+            "sapolis.flashcard.matematica.001.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Identifique as formas",
+        "objective": "Associar conceitos geométricos a elementos comuns de uma construção.",
+        "mechanic": "conecte_as_ideias",
+        "instructions": "Ligue cada conceito ao elemento da construção.",
+        "activity_id": "sapolis.game.matematica.001.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.001.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Isso! Você reconheceu a geometria escondida na construção.",
+        "feedback_incorrect": "Quase. Compare: a forma tem ângulos retos? Tem lados que nunca se encontram?",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Resolva com escala",
+        "objective": "Calcular medidas reais e do desenho numa planta didática.",
+        "mechanic": "desafio_relampago",
+        "instructions": "Use a escala indicada em cada questão.",
+        "activity_id": "sapolis.game.matematica.001.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.001.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Ótimo cálculo com escala!",
+        "feedback_incorrect": "Revise a unidade: a escala compara medidas na mesma unidade.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.001",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.001"
+        },
+        "expected_answer": "116 m",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Refaça o cálculo em centímetros e só no final converta para metros.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Escala é uma promessa de proporção: o desenho é menor, mas todas as medidas guardam a mesma relação com a realidade.",
+    "reward": {
+      "xp": 80,
+      "badge": "Arquiteto(a) da Escala",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.001",
+      "rubric": [
+        "Multiplica a altura da maquete pela escala (58 × 200).",
+        "Converte 11 600 cm para metros.",
+        "Responde com unidade: 116 m."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      },
+      {
+        "title": "Edifício Copan",
+        "author": null,
+        "institution": "Wikipédia (fonte secundária)",
+        "url": "https://pt.wikipedia.org/wiki/Edif%C3%ADcio_Copan",
+        "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+        "commercial_use": "permitido",
+        "attribution_required": true,
+        "adaptation_allowed": "sim",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Fato(s) conferido(s) em fonte secundária aberta em 2026-11-30; confirmar em fonte institucional."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.001.01",
+      "sapolis.flashcard.matematica.001.02",
+      "sapolis.flashcard.matematica.001.03",
+      "sapolis.flashcard.matematica.001.04",
+      "sapolis.flashcard.matematica.001.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.001.01",
+      "sapolis.game.matematica.001.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.001",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.001",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [],
+      "next_recommended": "sapolis.mission.matematica.007",
+      "harder_challenge": "sapolis.mission.matematica.013"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.002",
+    "type": "mission",
+    "number": 2,
+    "title": "O Desconto do Mercado Municipal",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Porcentagem",
+    "subtheme": "Desconto, fator multiplicativo e consumo consciente",
+    "competency": "Resolver situações-problema que envolvem porcentagem em contextos de consumo.",
+    "skill": "Calcular descontos e comparar promoções usando fatores multiplicativos.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "basico",
+    "estimated_time_minutes": 20,
+    "prerequisites": [],
+    "learning_objective": "Calcular preços com desconto e decidir entre promoções com base em cálculos, não em impressões.",
+    "context": "Promoções usam porcentagens para chamar a atenção, mas nem sempre o maior número representa a maior economia.",
+    "real_world_connection": "Cartazes de promoção, cupons, liquidações e compras do dia a dia.",
+    "location": "Mercado Municipal de São Paulo",
+    "location_connection": "Um mercado com muitas bancas é um bom cenário para comparar preços e promoções.",
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "portugues"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "“Leve 3, pague 2” ou “30% de desconto”: qual promoção economiza mais?",
+      "situation": "Duas bancas vendem o mesmo pote de geleia a R$ 12,00. Uma oferece “Leve 3, pague 2”; a outra, 30% de desconto em cada pote (valores hipotéticos).",
+      "verified_fact": "O Mercado Municipal de São Paulo foi inaugurado em 25 de janeiro de 1933.",
+      "verified_fact_sources": [
+        "wiki_mercado"
+      ],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Porcentagem",
+        "Fator multiplicativo",
+        "Descontos sucessivos",
+        "Preço final"
+      ],
+      "explanation": [
+        "Porcentagem é uma razão com denominador 100: 15% = 15/100 = 0,15.",
+        "Desconto de 15% deixa você pagando 85% do preço: preço × 0,85.",
+        "Descontos seguidos se multiplicam: 20% e depois 10% dão 0,8 × 0,9 = 0,72, ou seja, 28% no total.",
+        "Comparar promoções exige calcular o gasto total para a quantidade que você realmente precisa."
+      ],
+      "example": "Um produto de R$ 80,00 com 15% de desconto custa 80 × 0,85 = R$ 68,00.",
+      "common_misconception": "Somar descontos sucessivos (20% + 10% = 30%) em vez de multiplicar os fatores."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.002.01",
+            "sapolis.flashcard.matematica.002.02",
+            "sapolis.flashcard.matematica.002.03",
+            "sapolis.flashcard.matematica.002.04",
+            "sapolis.flashcard.matematica.002.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Monte o preço final",
+        "objective": "Construir a relação entre preço inicial, taxa de desconto e preço final.",
+        "mechanic": "monte_o_conhecimento",
+        "instructions": "Encaixe as peças para montar a fórmula do preço final.",
+        "activity_id": "sapolis.game.matematica.002.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.002.01"
+        },
+        "expected_answer": "Preço final = preço inicial × (1 − taxa de desconto)",
+        "feedback_correct": "Isso! O fator (1 − taxa) mostra quanto do preço você ainda paga.",
+        "feedback_incorrect": "Num desconto, o preço diminui: a taxa é subtraída de 1.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Qual promoção escolher?",
+        "objective": "Decidir entre promoções usando cálculo e consumo consciente.",
+        "mechanic": "laboratorio_de_decisoes",
+        "instructions": "Escolha a melhor decisão para quem precisa de 3 potes.",
+        "activity_id": "sapolis.game.matematica.002.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.002.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Escolha inteligente: você comparou o gasto total.",
+        "feedback_incorrect": "Calcule quanto sai cada opção para exatamente 3 potes.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.002",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.002"
+        },
+        "expected_answer": "R$ 48,00",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Lembre: com desconto, você paga (100% − taxa) do preço.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Uma porcentagem só faz sentido quando sabemos sobre qual valor ela é aplicada.",
+    "reward": {
+      "xp": 80,
+      "badge": "Olho na Promoção",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.002",
+      "rubric": [
+        "Usa o fator 0,75 ou calcula 25% e subtrai.",
+        "Chega a R$ 48,00."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      },
+      {
+        "title": "Mercado Municipal de São Paulo",
+        "author": null,
+        "institution": "Wikipédia (fonte secundária)",
+        "url": "https://pt.wikipedia.org/wiki/Mercado_Municipal_de_S%C3%A3o_Paulo",
+        "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+        "commercial_use": "permitido",
+        "attribution_required": true,
+        "adaptation_allowed": "sim",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Fato(s) conferido(s) em fonte secundária aberta em 2026-11-30; confirmar em fonte institucional."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.002.01",
+      "sapolis.flashcard.matematica.002.02",
+      "sapolis.flashcard.matematica.002.03",
+      "sapolis.flashcard.matematica.002.04",
+      "sapolis.flashcard.matematica.002.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.002.01",
+      "sapolis.game.matematica.002.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.002",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.002",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [],
+      "next_recommended": "sapolis.mission.matematica.015",
+      "harder_challenge": "sapolis.mission.matematica.005"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.003",
+    "type": "mission",
+    "number": 3,
+    "title": "A Rota do Transporte Público",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Grandezas e medidas",
+    "subtheme": "Velocidade média, tempo e leitura de horários",
+    "competency": "Relacionar grandezas para resolver problemas de deslocamento urbano.",
+    "skill": "Calcular intervalos de tempo e velocidade média a partir de horários e distâncias.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Ler horários, calcular intervalos de tempo e comparar a velocidade média de diferentes trechos de uma viagem.",
+    "context": "Quem usa ônibus e metrô precisa estimar quanto tempo a viagem leva. Isso envolve somar trechos, esperas e baldeações.",
+    "real_world_connection": "Planejar a ida para a escola, comparar rotas em aplicativos e escolher horários.",
+    "location": "Sistema de transporte da cidade de São Paulo",
+    "location_connection": "O metrô paulistano faz parte da rotina de milhões de pessoas; rotas que combinam ônibus e metrô são um bom problema de tempo e velocidade.",
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "fisica",
+      "geografia"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "O trecho mais longo da viagem é sempre o mais demorado?",
+      "situation": "Lia sai de casa às 7h40 e chega à escola às 8h38, usando ônibus e metrô (horários e distâncias hipotéticos).",
+      "verified_fact": "O Metrô de São Paulo iniciou seu funcionamento em 14 de setembro de 1974.",
+      "verified_fact_sources": [
+        "wiki_metro"
+      ],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Intervalo de tempo",
+        "Velocidade média",
+        "Conversão de unidades",
+        "Trecho e percurso total"
+      ],
+      "explanation": [
+        "Intervalo de tempo é a diferença entre o horário final e o inicial.",
+        "Velocidade média = distância percorrida ÷ tempo gasto (vm = Δs ÷ Δt).",
+        "Para usar km/h, o tempo precisa estar em horas: 15 min = 0,25 h.",
+        "A velocidade média de uma viagem inteira considera também as esperas."
+      ],
+      "example": "Um trem percorre 9 km em 15 min: 9 ÷ 0,25 = 36 km/h.",
+      "common_misconception": "Calcular a velocidade média da viagem como a média aritmética das velocidades de cada trecho."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.003.01",
+            "sapolis.flashcard.matematica.003.02",
+            "sapolis.flashcard.matematica.003.03",
+            "sapolis.flashcard.matematica.003.04",
+            "sapolis.flashcard.matematica.003.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Organize a viagem",
+        "objective": "Ordenar as etapas da viagem a partir dos horários.",
+        "mechanic": "linha_do_tempo_viva",
+        "instructions": "Coloque as etapas da viagem em ordem.",
+        "activity_id": "sapolis.game.matematica.003.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.003.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Viagem em ordem! O total foi de 58 minutos.",
+        "feedback_incorrect": "Compare os horários: o mais cedo vem primeiro.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Qual trecho foi mais rápido?",
+        "objective": "Comparar velocidades médias a partir de dados de distância e tempo.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Analise a tabela e escolha a conclusão correta.",
+        "activity_id": "sapolis.game.matematica.003.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.003.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Isso: velocidade média compara distância e tempo juntos.",
+        "feedback_incorrect": "Calcule distância ÷ tempo (em horas) de cada trecho.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.003",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.003"
+        },
+        "expected_answer": "20 km/h",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Lembre de transformar minutos em horas antes de dividir.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Entender velocidade média ajuda a planejar rotas melhores e a perceber que esperas também contam.",
+    "reward": {
+      "xp": 100,
+      "badge": "Navegador(a) Urbano(a)",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.003",
+      "rubric": [
+        "Converte 45 min para 0,75 h.",
+        "Divide 15 por 0,75.",
+        "Responde 20 km/h."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      },
+      {
+        "title": "Metropolitano de São Paulo",
+        "author": null,
+        "institution": "Wikipédia (fonte secundária)",
+        "url": "https://pt.wikipedia.org/wiki/Metr%C3%B4_de_S%C3%A3o_Paulo",
+        "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+        "commercial_use": "permitido",
+        "attribution_required": true,
+        "adaptation_allowed": "sim",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Fato(s) conferido(s) em fonte secundária aberta em 2026-11-30; confirmar em fonte institucional."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.003.01",
+      "sapolis.flashcard.matematica.003.02",
+      "sapolis.flashcard.matematica.003.03",
+      "sapolis.flashcard.matematica.003.04",
+      "sapolis.flashcard.matematica.003.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.003.01",
+      "sapolis.game.matematica.003.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.003",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.003",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [],
+      "next_recommended": "sapolis.mission.fisica.016",
+      "harder_challenge": "sapolis.mission.fisica.016"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.004",
+    "type": "mission",
+    "number": 4,
+    "title": "A Matemática da Água",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Porcentagem e grandezas",
+    "subtheme": "Consumo de água, redução percentual e sustentabilidade",
+    "competency": "Analisar dados de consumo e propor metas usando porcentagem e proporção.",
+    "skill": "Calcular consumo per capita e metas percentuais de redução.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Usar porcentagem e conversão de unidades para analisar o consumo de água e propor metas realistas.",
+    "context": "Rios urbanos dependem de como a cidade usa e devolve a água. Medir o consumo é o primeiro passo para reduzi-lo.",
+    "real_world_connection": "Contas de água, metas de economia em casa e na escola.",
+    "location": "Rio Tietê",
+    "location_connection": "O Tietê atravessa a capital e corre para o interior; o uso da água na cidade afeta o rio.",
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "geografia",
+      "biologia"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Se cada pessoa economizar um pouco de água, quanto isso representa no fim do mês?",
+      "situation": "Uma família de 4 pessoas usa 600 litros de água por dia e quer reduzir o consumo em 15% (dados hipotéticos).",
+      "verified_fact": "O rio Tietê nasce em Salesópolis, corre para o interior de São Paulo e deságua no rio Paraná.",
+      "verified_fact_sources": [
+        "wiki_tiete"
+      ],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Litro e metro cúbico",
+        "Consumo per capita",
+        "Redução percentual",
+        "Meta"
+      ],
+      "explanation": [
+        "1 m³ corresponde a 1 000 litros; contas de água costumam medir em m³.",
+        "Consumo per capita é o consumo dividido pelo número de pessoas.",
+        "Reduzir 15% significa passar a usar 85% do consumo atual.",
+        "Comparar per capita é mais justo do que comparar totais de famílias de tamanhos diferentes."
+      ],
+      "example": "Um chuveiro que gasta 9 L por minuto usa 90 L num banho de 10 minutos.",
+      "common_misconception": "Achar que reduzir de 150 para 120 litros é reduzir 30%, quando a redução é de 30 litros, ou seja, 20%."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.004.01",
+            "sapolis.flashcard.matematica.004.02",
+            "sapolis.flashcard.matematica.004.03",
+            "sapolis.flashcard.matematica.004.04",
+            "sapolis.flashcard.matematica.004.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Contas da economia",
+        "objective": "Calcular consumos e reduções com dados domésticos.",
+        "mechanic": "desafio_relampago",
+        "instructions": "Resolva rápido, mas confira as unidades.",
+        "activity_id": "sapolis.game.matematica.004.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.004.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Contas certas: você mediu a economia de verdade.",
+        "feedback_incorrect": "Confira a unidade e sobre qual total incide a porcentagem.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Plano de economia da escola",
+        "objective": "Avaliar medidas de economia de água por eficácia e impacto.",
+        "mechanic": "laboratorio_de_decisoes",
+        "instructions": "Escolha a medida mais eficaz e responsável.",
+        "activity_id": "sapolis.game.matematica.004.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.004.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Isso: economizar com medição e sem prejudicar a saúde.",
+        "feedback_incorrect": "Pense: a medida reduz desperdício e pode ser medida?",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.004",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.004"
+        },
+        "expected_answer": "510 L por dia",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "A porcentagem de redução é calculada sobre o consumo inicial.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Medir é o primeiro passo para cuidar: metas em números tornam a economia de água concreta.",
+    "reward": {
+      "xp": 100,
+      "badge": "Guardião(ã) da Água",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.004",
+      "rubric": [
+        "Calcula 85% de 600 ou subtrai 15% de 600.",
+        "Responde 510 L por dia.",
+        "Bônus: indica 127,5 L por pessoa."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      },
+      {
+        "title": "Rio Tietê",
+        "author": null,
+        "institution": "Wikipédia (fonte secundária)",
+        "url": "https://pt.wikipedia.org/wiki/Rio_Tiet%C3%AA",
+        "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+        "commercial_use": "permitido",
+        "attribution_required": true,
+        "adaptation_allowed": "sim",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Fato(s) conferido(s) em fonte secundária aberta em 2026-11-30; confirmar em fonte institucional."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.004.01",
+      "sapolis.flashcard.matematica.004.02",
+      "sapolis.flashcard.matematica.004.03",
+      "sapolis.flashcard.matematica.004.04",
+      "sapolis.flashcard.matematica.004.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.004.01",
+      "sapolis.game.matematica.004.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.004",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.004",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.002"
+      ],
+      "next_recommended": "sapolis.mission.matematica.012",
+      "harder_challenge": "sapolis.mission.matematica.012"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.005",
+    "type": "mission",
+    "number": 5,
+    "title": "Juros no Orçamento Estudantil",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Matemática financeira",
+    "subtheme": "Juros simples, parcelamento e decisões de consumo",
+    "competency": "Avaliar decisões financeiras usando juros e porcentagem.",
+    "skill": "Calcular juros simples e montante e comparar formas de pagamento.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Calcular juros simples e montante e decidir entre pagamento à vista e parcelado com base no custo total.",
+    "context": "Parcelar parece aliviar o orçamento, mas pode custar mais. Saber calcular juros ajuda a decidir.",
+    "real_world_connection": "Compras parceladas, empréstimos, cartão de crédito e poupança.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "portugues"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Uma parcela pequena significa que a compra ficou barata?",
+      "situation": "Um fone custa R$ 240,00 à vista ou 6 × R$ 46,00 no carnê (valores hipotéticos).",
+      "verified_fact": "Sem fato institucional nesta missão: todos os valores são hipotéticos, criados para a atividade.",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Capital",
+        "Taxa de juros",
+        "Tempo",
+        "Juros simples",
+        "Montante"
+      ],
+      "explanation": [
+        "Nos juros simples, os juros de cada período são calculados sempre sobre o capital inicial.",
+        "J = C × i × t, com a taxa (i) e o tempo (t) na mesma unidade.",
+        "Montante é o total pago: M = C + J.",
+        "Para comparar formas de pagamento, compare o valor total pago."
+      ],
+      "example": "R$ 500,00 a 2% ao mês por 5 meses: J = 500 × 0,02 × 5 = R$ 50,00; M = R$ 550,00.",
+      "common_misconception": "Olhar só o valor da parcela e ignorar o total pago no fim."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.005.01",
+            "sapolis.flashcard.matematica.005.02",
+            "sapolis.flashcard.matematica.005.03",
+            "sapolis.flashcard.matematica.005.04",
+            "sapolis.flashcard.matematica.005.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Monte a fórmula dos juros",
+        "objective": "Construir a fórmula dos juros simples.",
+        "mechanic": "monte_o_conhecimento",
+        "instructions": "Encaixe as grandezas na fórmula dos juros.",
+        "activity_id": "sapolis.game.matematica.005.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.005.01"
+        },
+        "expected_answer": "J = C × i × t",
+        "feedback_correct": "Isso! Os juros crescem na mesma proporção que o tempo.",
+        "feedback_incorrect": "Nos juros simples não há potência: o tempo multiplica a taxa.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "À vista ou parcelado?",
+        "objective": "Escolher a forma de pagamento analisando o custo total e o orçamento.",
+        "mechanic": "laboratorio_de_decisoes",
+        "instructions": "Você tem R$ 250,00 guardados. Escolha como pagar.",
+        "activity_id": "sapolis.game.matematica.005.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.005.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa decisão: você comparou o total pago.",
+        "feedback_incorrect": "Some todas as parcelas e compare com o preço à vista.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.005",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.005"
+        },
+        "expected_answer": "R$ 448,00",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Lembre: montante = capital + juros.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Calcular o total antes de parcelar é uma forma de proteger o seu orçamento futuro.",
+    "reward": {
+      "xp": 100,
+      "badge": "Mestre do Orçamento",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.005",
+      "rubric": [
+        "Calcula J = 400 × 0,03 × 4 = 48.",
+        "Soma ao capital: M = 448.",
+        "Responde com unidade."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.005.01",
+      "sapolis.flashcard.matematica.005.02",
+      "sapolis.flashcard.matematica.005.03",
+      "sapolis.flashcard.matematica.005.04",
+      "sapolis.flashcard.matematica.005.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.005.01",
+      "sapolis.game.matematica.005.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.005",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.005",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.002"
+      ],
+      "next_recommended": "sapolis.mission.matematica.012",
+      "harder_challenge": "sapolis.mission.matematica.010"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.006",
+    "type": "mission",
+    "number": 6,
+    "title": "A Matemática das Vacinas",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Porcentagem e estatística",
+    "subtheme": "Cobertura vacinal, pontos percentuais e leitura de dados de saúde",
+    "competency": "Interpretar dados de saúde pública usando porcentagem e proporção.",
+    "skill": "Calcular coberturas percentuais e diferenciar ponto percentual de variação relativa.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Calcular cobertura vacinal e interpretar comparações percentuais sem cair em armadilhas comuns.",
+    "context": "Campanhas de vacinação usam metas percentuais. Interpretar bem esses números ajuda a entender onde agir.",
+    "real_world_connection": "Boletins de saúde, notícias sobre campanhas de vacinação e metas de cobertura.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "biologia",
+      "geografia"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Se a cobertura subiu de 80% para 90%, ela aumentou 10%?",
+      "situation": "Um município acompanha a cobertura vacinal de quatro bairros e precisa decidir onde reforçar a campanha (dados hipotéticos).",
+      "verified_fact": "Sem fato institucional nesta missão: as coberturas e populações usadas são hipotéticas, criadas para a atividade.",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Cobertura percentual",
+        "População-alvo",
+        "Ponto percentual",
+        "Variação relativa"
+      ],
+      "explanation": [
+        "Cobertura = (vacinados ÷ população-alvo) × 100.",
+        "A população-alvo é o grupo que deve receber aquela vacina, não a população inteira.",
+        "De 80% para 90% há um aumento de 10 pontos percentuais.",
+        "Em relação ao valor inicial, esse aumento é de 12,5% (10 ÷ 80)."
+      ],
+      "example": "4 500 vacinados numa população-alvo de 5 000 dão cobertura de 90%.",
+      "common_misconception": "Confundir pontos percentuais com variação percentual."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.006.01",
+            "sapolis.flashcard.matematica.006.02",
+            "sapolis.flashcard.matematica.006.03",
+            "sapolis.flashcard.matematica.006.04",
+            "sapolis.flashcard.matematica.006.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Onde reforçar a campanha?",
+        "objective": "Interpretar um gráfico de cobertura e identificar a prioridade.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia o gráfico e escolha a conclusão correta.",
+        "activity_id": "sapolis.game.matematica.006.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.006.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Isso: a prioridade é onde a distância até a meta é maior.",
+        "feedback_incorrect": "Calcule a diferença entre a meta e cada bairro.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Termos da saúde pública",
+        "objective": "Diferenciar conceitos usados em dados de vacinação.",
+        "mechanic": "conecte_as_ideias",
+        "instructions": "Ligue cada termo ao seu significado.",
+        "activity_id": "sapolis.game.matematica.006.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.006.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Ótimo! Esses termos evitam leituras erradas de notícias.",
+        "feedback_incorrect": "Revise a diferença entre ponto percentual e variação relativa.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.006",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.006"
+        },
+        "expected_answer": "1 800 crianças",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Comece calculando quantas pessoas correspondem à meta.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Números de saúde pública orientam decisões; lê-los com cuidado é uma forma de cidadania.",
+    "reward": {
+      "xp": 100,
+      "badge": "Leitor(a) de Dados",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.006",
+      "rubric": [
+        "Calcula a meta: 95% de 12 000 = 11 400.",
+        "Subtrai os vacinados: 11 400 − 9 600.",
+        "Responde 1 800 crianças."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.006.01",
+      "sapolis.flashcard.matematica.006.02",
+      "sapolis.flashcard.matematica.006.03",
+      "sapolis.flashcard.matematica.006.04",
+      "sapolis.flashcard.matematica.006.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.006.01",
+      "sapolis.game.matematica.006.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.006",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.006",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.002"
+      ],
+      "next_recommended": "sapolis.mission.matematica.009",
+      "harder_challenge": "sapolis.mission.matematica.009"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.007",
+    "type": "mission",
+    "number": 7,
+    "title": "O Mapa da Cidade",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Escala cartográfica",
+    "subtheme": "Escala numérica e gráfica, distâncias e leitura de mapas",
+    "competency": "Usar escalas para interpretar e calcular distâncias em mapas.",
+    "skill": "Converter distâncias em mapas e estimar tempos de deslocamento.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Calcular distâncias reais em mapas e entender por que a escala gráfica é útil em telas.",
+    "context": "Mapas reduzem a cidade a uma folha ou a uma tela. A escala diz quanto essa redução vale.",
+    "real_world_connection": "Mapas de aplicativos, plantas de bairro e guias de transporte.",
+    "location": "Centro de São Paulo",
+    "location_connection": "Localizar um endereço real, como a Avenida Ipiranga, ajuda a praticar escala com distâncias conhecidas da cidade.",
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "geografia"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Quando você amplia um mapa no celular, a escala muda?",
+      "situation": "Uma estudante mede 7,5 cm entre dois pontos num mapa impresso de bairro na escala 1:20 000 (situação hipotética).",
+      "verified_fact": "O Edifício Copan fica no número 200 da Avenida Ipiranga, no centro de São Paulo.",
+      "verified_fact_sources": [
+        "wiki_copan"
+      ],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Escala numérica",
+        "Escala gráfica",
+        "Grande e pequena escala",
+        "Distância em linha reta"
+      ],
+      "explanation": [
+        "Na escala 1:25 000, 1 cm no mapa representa 25 000 cm = 250 m.",
+        "A escala gráfica é uma barra graduada; ela aumenta junto com o mapa ao ampliar, então continua válida.",
+        "Escala grande (1:1 000) mostra área pequena com muitos detalhes; escala pequena (1:1 000 000), o contrário.",
+        "A distância medida no mapa é em linha reta; o percurso pelas ruas costuma ser maior."
+      ],
+      "example": "8 cm num mapa 1:25 000 correspondem a 8 × 250 m = 2 000 m = 2 km.",
+      "common_misconception": "Achar que 1:1 000 000 é uma escala “maior” por ter um número maior."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.007.01",
+            "sapolis.flashcard.matematica.007.02",
+            "sapolis.flashcard.matematica.007.03",
+            "sapolis.flashcard.matematica.007.04",
+            "sapolis.flashcard.matematica.007.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Distâncias no mapa",
+        "objective": "Calcular distâncias reais com escalas diferentes.",
+        "mechanic": "desafio_relampago",
+        "instructions": "Calcule a distância real em cada caso.",
+        "activity_id": "sapolis.game.matematica.007.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.007.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Escala dominada!",
+        "feedback_incorrect": "Descubra primeiro quanto vale 1 cm do mapa.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Tipos de escala",
+        "objective": "Distinguir escalas e o que cada uma mostra.",
+        "mechanic": "conecte_as_ideias",
+        "instructions": "Ligue cada escala ao que ela representa.",
+        "activity_id": "sapolis.game.matematica.007.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.007.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Ótimo! Agora você escolhe o mapa certo para cada uso.",
+        "feedback_incorrect": "Revise: escala grande = mais detalhe.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.007",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.007"
+        },
+        "expected_answer": "18 minutos (1,5 km)",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Converta tudo para km antes de calcular o tempo.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Ler a escala transforma um desenho em informação real sobre a cidade.",
+    "reward": {
+      "xp": 100,
+      "badge": "Cartógrafo(a) Urbano(a)",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.007",
+      "rubric": [
+        "Converte: 7,5 × 20 000 = 150 000 cm = 1,5 km.",
+        "Calcula o tempo: 1,5 ÷ 5 = 0,3 h.",
+        "Converte para 18 minutos."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      },
+      {
+        "title": "Edifício Copan",
+        "author": null,
+        "institution": "Wikipédia (fonte secundária)",
+        "url": "https://pt.wikipedia.org/wiki/Edif%C3%ADcio_Copan",
+        "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+        "commercial_use": "permitido",
+        "attribution_required": true,
+        "adaptation_allowed": "sim",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Fato(s) conferido(s) em fonte secundária aberta em 2026-11-30; confirmar em fonte institucional."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.007.01",
+      "sapolis.flashcard.matematica.007.02",
+      "sapolis.flashcard.matematica.007.03",
+      "sapolis.flashcard.matematica.007.04",
+      "sapolis.flashcard.matematica.007.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.007.01",
+      "sapolis.game.matematica.007.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.007",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.007",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.001"
+      ],
+      "next_recommended": "sapolis.mission.matematica.013",
+      "harder_challenge": "sapolis.mission.matematica.013"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.008",
+    "type": "mission",
+    "number": 8,
+    "title": "A Probabilidade do Jogo",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Probabilidade e combinatória",
+    "subtheme": "Probabilidade clássica, eventos independentes, princípio multiplicativo e valor esperado",
+    "competency": "Usar probabilidade e contagem para tomar decisões em situações de incerteza.",
+    "skill": "Calcular probabilidades e número de possibilidades e avaliar se um jogo compensa.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "avancado",
+    "estimated_time_minutes": 30,
+    "prerequisites": [],
+    "learning_objective": "Calcular probabilidades simples e compostas e usar o valor esperado para avaliar decisões.",
+    "context": "Jogos de azar e sorteios despertam intuições que costumam enganar. A matemática mostra o que de fato se espera.",
+    "real_world_connection": "Sorteios, senhas, rifas, jogos de tabuleiro e decisões sob incerteza.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "portugues"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Depois de cinco caras seguidas, a próxima moeda tem mais chance de dar coroa?",
+      "situation": "Numa festa, uma barraca cobra R$ 2,00 para lançar dois dados e paga R$ 10,00 se a soma der 12 (situação hipotética).",
+      "verified_fact": "Sem fato institucional nesta missão: o jogo descrito é hipotético e serve para análise matemática.",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Espaço amostral",
+        "Probabilidade",
+        "Eventos independentes",
+        "Princípio multiplicativo",
+        "Valor esperado"
+      ],
+      "explanation": [
+        "Probabilidade = casos favoráveis ÷ casos possíveis, quando os casos são igualmente prováveis.",
+        "Dois dados têm 6 × 6 = 36 resultados possíveis.",
+        "Lançamentos de moeda são independentes: o anterior não muda o próximo.",
+        "Valor esperado = prêmio × probabilidade; se for menor que o custo, o jogo dá prejuízo em média."
+      ],
+      "example": "A soma 7 com dois dados aparece em 6 dos 36 resultados: probabilidade 1/6.",
+      "common_misconception": "A falácia do jogador: achar que uma sequência de resultados muda a chance do próximo lançamento."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.008.01",
+            "sapolis.flashcard.matematica.008.02",
+            "sapolis.flashcard.matematica.008.03",
+            "sapolis.flashcard.matematica.008.04",
+            "sapolis.flashcard.matematica.008.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Chance na mesa",
+        "objective": "Calcular probabilidades e contagens rapidamente.",
+        "mechanic": "desafio_relampago",
+        "instructions": "Calcule a probabilidade ou o número de casos.",
+        "activity_id": "sapolis.game.matematica.008.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.008.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Probabilidade afiada!",
+        "feedback_incorrect": "Liste os casos possíveis antes de dividir.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Vale a pena jogar?",
+        "objective": "Usar o valor esperado para decidir sobre um jogo.",
+        "mechanic": "laboratorio_de_decisoes",
+        "instructions": "Decida o que fazer diante da barraca.",
+        "activity_id": "sapolis.game.matematica.008.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.008.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Decisão consciente: você usou a matemática a seu favor.",
+        "feedback_incorrect": "Calcule quanto se ganha, em média, por jogada.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.008",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.008"
+        },
+        "expected_answer": "720 senhas; probabilidade de 1/720",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Lembre: sem repetição, cada posição tem uma opção a menos.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "A sorte não tem memória, mas a matemática mostra o que esperar no longo prazo.",
+    "reward": {
+      "xp": 120,
+      "badge": "Estrategista da Probabilidade",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.008",
+      "rubric": [
+        "Usa o princípio multiplicativo sem repetição: 10 × 9 × 8.",
+        "Responde 720.",
+        "Indica a probabilidade de 1/720."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.008.01",
+      "sapolis.flashcard.matematica.008.02",
+      "sapolis.flashcard.matematica.008.03",
+      "sapolis.flashcard.matematica.008.04",
+      "sapolis.flashcard.matematica.008.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.008.01",
+      "sapolis.game.matematica.008.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.008",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.008",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.002"
+      ],
+      "next_recommended": "sapolis.mission.matematica.009",
+      "harder_challenge": "sapolis.mission.matematica.009"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.009",
+    "type": "mission",
+    "number": 9,
+    "title": "A Estatística das Notas",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Estatística",
+    "subtheme": "Média, mediana, moda, média ponderada e leitura de dados",
+    "competency": "Interpretar dados e escolher a medida estatística adequada a cada situação.",
+    "skill": "Calcular e comparar média, mediana e moda e calcular médias ponderadas.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Calcular medidas de tendência central e perceber quando a média esconde informações importantes.",
+    "context": "Duas turmas podem ter a mesma média e realidades muito diferentes. Escolher a medida certa muda a conclusão.",
+    "real_world_connection": "Boletins escolares, salários, notas de avaliação e pesquisas.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "geografia"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Se duas turmas têm a mesma média, elas foram igualmente bem na prova?",
+      "situation": "Duas turmas fizeram a mesma prova e tiveram a mesma média (notas hipotéticas).",
+      "verified_fact": "Sem fato institucional nesta missão: as notas são hipotéticas, criadas para a atividade.",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Média aritmética",
+        "Mediana",
+        "Moda",
+        "Média ponderada",
+        "Valor atípico"
+      ],
+      "explanation": [
+        "Média é a soma dos valores dividida pela quantidade de valores.",
+        "Mediana é o valor central dos dados ordenados.",
+        "Moda é o valor que mais se repete.",
+        "Um valor muito diferente dos outros puxa a média, mas quase não altera a mediana."
+      ],
+      "example": "Notas 4, 6, 6, 7, 8, 9, 10: média ≈ 7,14; mediana 7; moda 6.",
+      "common_misconception": "Achar que a média sempre representa bem o “aluno típico”."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.009.01",
+            "sapolis.flashcard.matematica.009.02",
+            "sapolis.flashcard.matematica.009.03",
+            "sapolis.flashcard.matematica.009.04",
+            "sapolis.flashcard.matematica.009.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Mesma média, turmas diferentes",
+        "objective": "Comparar média e mediana para interpretar resultados.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Compare as duas turmas e escolha a conclusão.",
+        "activity_id": "sapolis.game.matematica.009.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.009.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Isso: a mediana revelou o que a média escondia.",
+        "feedback_incorrect": "Calcule a mediana de cada turma e compare.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Monte a média ponderada",
+        "objective": "Construir a definição de média ponderada.",
+        "mechanic": "monte_o_conhecimento",
+        "instructions": "Complete a definição da média ponderada.",
+        "activity_id": "sapolis.game.matematica.009.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.009.02"
+        },
+        "expected_answer": "Soma de (nota × peso) ÷ soma dos pesos",
+        "feedback_correct": "Exato!",
+        "feedback_incorrect": "Cuidado: o denominador é a soma dos pesos.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.009",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.009"
+        },
+        "expected_answer": "7,5",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Na média ponderada, divida pela soma dos pesos.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Uma só medida raramente conta a história toda: compare média e mediana antes de concluir.",
+    "reward": {
+      "xp": 100,
+      "badge": "Detetive dos Dados",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.009",
+      "rubric": [
+        "Multiplica cada nota pelo peso (24, 12 e 9).",
+        "Divide 45 pela soma dos pesos (6).",
+        "Responde 7,5."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.009.01",
+      "sapolis.flashcard.matematica.009.02",
+      "sapolis.flashcard.matematica.009.03",
+      "sapolis.flashcard.matematica.009.04",
+      "sapolis.flashcard.matematica.009.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.009.01",
+      "sapolis.game.matematica.009.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.009",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.009",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [],
+      "next_recommended": "sapolis.mission.matematica.010",
+      "harder_challenge": "sapolis.mission.matematica.006"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.010",
+    "type": "mission",
+    "number": 10,
+    "title": "A Função do Crescimento",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Funções",
+    "subtheme": "Função afim: taxa de variação, valor inicial e comparação de planos",
+    "competency": "Modelar situações com funções afins e interpretar seus parâmetros.",
+    "skill": "Escrever e usar a lei de uma função afim e comparar duas funções.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Interpretar a taxa de variação e o valor inicial de uma função afim e usá-la para comparar opções.",
+    "context": "Muitos preços têm uma parte fixa e uma parte que cresce de forma constante, como corridas e planos de academia.",
+    "real_world_connection": "Corridas por aplicativo, planos de celular, contas com taxa fixa.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "fisica"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Por que uma corrida de 10 km não custa o dobro de uma de 5 km?",
+      "situation": "Uma corrida custa R$ 5,00 fixos mais R$ 2,00 por km (valores hipotéticos).",
+      "verified_fact": "Sem fato institucional nesta missão: as tarifas são hipotéticas.",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Função afim",
+        "Taxa de variação (a)",
+        "Valor inicial (b)",
+        "Gráfico em reta",
+        "Ponto de equilíbrio"
+      ],
+      "explanation": [
+        "Uma função afim tem a forma f(x) = a·x + b.",
+        "a é quanto f aumenta (ou diminui) a cada unidade de x.",
+        "b é o valor de f quando x = 0, a parte fixa.",
+        "Duas funções se igualam no ponto em que seus gráficos se cruzam."
+      ],
+      "example": "f(x) = 5 + 2x: uma corrida de 12 km custa 5 + 24 = R$ 29,00.",
+      "common_misconception": "Achar que dobrar x sempre dobra f(x); isso só vale quando b = 0."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.010.01",
+            "sapolis.flashcard.matematica.010.02",
+            "sapolis.flashcard.matematica.010.03",
+            "sapolis.flashcard.matematica.010.04",
+            "sapolis.flashcard.matematica.010.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Partes da função afim",
+        "objective": "Relacionar cada elemento da função ao seu significado.",
+        "mechanic": "conecte_as_ideias",
+        "instructions": "Ligue cada elemento ao seu significado.",
+        "activity_id": "sapolis.game.matematica.010.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.010.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Ótimo! Você lê uma função como uma história de crescimento.",
+        "feedback_incorrect": "Teste valores de x para ver o papel de a e de b.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Qual plano de academia?",
+        "objective": "Usar funções afins para escolher a opção mais econômica.",
+        "mechanic": "laboratorio_de_decisoes",
+        "instructions": "Você vai a 10 aulas por mês. Escolha o plano.",
+        "activity_id": "sapolis.game.matematica.010.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.010.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Você usou o ponto de equilíbrio para decidir.",
+        "feedback_incorrect": "Calcule o custo de cada plano para 10 aulas.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.010",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.010"
+        },
+        "expected_answer": "20 km",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Monte a equação igualando a função ao valor disponível.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Separar o que é fixo do que cresce ajuda a entender preços e a fazer escolhas melhores.",
+    "reward": {
+      "xp": 100,
+      "badge": "Modelador(a) de Funções",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.010",
+      "rubric": [
+        "Monta a equação 5 + 2x = 45.",
+        "Resolve: x = 20.",
+        "Responde com unidade."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.010.01",
+      "sapolis.flashcard.matematica.010.02",
+      "sapolis.flashcard.matematica.010.03",
+      "sapolis.flashcard.matematica.010.04",
+      "sapolis.flashcard.matematica.010.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.010.01",
+      "sapolis.game.matematica.010.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.010",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.010",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.002"
+      ],
+      "next_recommended": "sapolis.mission.matematica.011",
+      "harder_challenge": "sapolis.mission.matematica.011"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.011",
+    "type": "mission",
+    "number": 11,
+    "title": "A Curva da Bicicleta",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Funções",
+    "subtheme": "Função quadrática, vértice, raízes e trajetórias",
+    "competency": "Interpretar fenômenos de movimento com funções quadráticas.",
+    "skill": "Calcular vértice e raízes de uma função quadrática e interpretá-los no contexto.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "avancado",
+    "estimated_time_minutes": 30,
+    "prerequisites": [],
+    "learning_objective": "Usar a função quadrática para descobrir a altura máxima e o tempo de voo num salto.",
+    "context": "No salto de uma bicicleta numa rampa, a altura sobe, para e desce: o desenho dessa trajetória é uma parábola.",
+    "real_world_connection": "Saltos, arremessos, jatos de água e projeções de lucro.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "fisica"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Qual é a altura máxima de um salto e quanto tempo a bicicleta fica no ar?",
+      "situation": "Num modelo simplificado, a altura de uma bicicleta após sair de uma rampa é h(t) = −5t² + 4t (h em metros e t em segundos; modelo hipotético com g arredondada para 10 m/s²).",
+      "verified_fact": "Sem fato institucional nesta missão: o modelo é simplificado e didático.",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Função quadrática",
+        "Concavidade",
+        "Vértice",
+        "Raízes",
+        "Eixo de simetria"
+      ],
+      "explanation": [
+        "Uma função quadrática tem a forma f(x) = ax² + bx + c e seu gráfico é uma parábola.",
+        "Se a < 0, a parábola tem concavidade para baixo e o vértice é um ponto de máximo.",
+        "O vértice está em x = −b ÷ (2a).",
+        "As raízes são os valores em que f(x) = 0; no salto, o início e o fim do voo."
+      ],
+      "example": "Em h(t) = −5t² + 4t, o máximo ocorre em t = −4 ÷ (−10) = 0,4 s, com h = 0,8 m.",
+      "common_misconception": "Achar que a altura máxima acontece na metade da distância percorrida sem checar o eixo de simetria do modelo."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.011.01",
+            "sapolis.flashcard.matematica.011.02",
+            "sapolis.flashcard.matematica.011.03",
+            "sapolis.flashcard.matematica.011.04",
+            "sapolis.flashcard.matematica.011.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Lendo o salto",
+        "objective": "Calcular vértice, raízes e valores da função quadrática.",
+        "mechanic": "desafio_relampago",
+        "instructions": "Use h(t) = −5t² + 4t em cada questão.",
+        "activity_id": "sapolis.game.matematica.011.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.011.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Você leu o salto como um matemático!",
+        "feedback_incorrect": "Confira o sinal de a e use −b ÷ (2a).",
+        "points": 25
+      },
+      {
+        "order": 4,
+        "title": "Monte o vértice",
+        "objective": "Construir a fórmula da abscissa do vértice.",
+        "mechanic": "monte_o_conhecimento",
+        "instructions": "Encaixe os termos da fórmula do vértice.",
+        "activity_id": "sapolis.game.matematica.011.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.011.02"
+        },
+        "expected_answer": "x = −b ÷ (2a)",
+        "feedback_correct": "Exato: esse é o eixo de simetria.",
+        "feedback_incorrect": "O discriminante (Δ) é usado nas raízes; o vértice usa −b e 2a.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.011",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.011"
+        },
+        "expected_answer": "1,8 m (em t = 0,6 s)",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Ache o instante do vértice e substitua na função para obter a altura.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "A parábola descreve o salto: o vértice diz até onde ele chega, e as raízes, quando começa e termina.",
+    "reward": {
+      "xp": 120,
+      "badge": "Mestre da Parábola",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.011",
+      "rubric": [
+        "Calcula t do vértice: −6 ÷ (−10) = 0,6 s.",
+        "Calcula h(0,6) = 1,8 m.",
+        "Bônus: tempo de voo de 1,2 s."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.011.01",
+      "sapolis.flashcard.matematica.011.02",
+      "sapolis.flashcard.matematica.011.03",
+      "sapolis.flashcard.matematica.011.04",
+      "sapolis.flashcard.matematica.011.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.011.01",
+      "sapolis.game.matematica.011.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.011",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.011",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.010"
+      ],
+      "next_recommended": "sapolis.mission.fisica.017",
+      "harder_challenge": "sapolis.mission.fisica.017"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.012",
+    "type": "mission",
+    "number": 12,
+    "title": "A Energia da Conta de Luz",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Grandezas e matemática financeira",
+    "subtheme": "Potência, energia (kWh), custo e bandeiras tarifárias",
+    "competency": "Calcular consumo de energia e custos para tomar decisões de economia.",
+    "skill": "Calcular energia consumida a partir de potência e tempo e estimar o custo.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Calcular o consumo em kWh de aparelhos e estimar o impacto na conta de energia.",
+    "context": "A conta de luz mostra kWh, mas os aparelhos mostram watts. Conectar as duas grandezas ajuda a economizar.",
+    "real_world_connection": "Conta de energia, etiquetas de eficiência e escolha de aparelhos.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "fisica",
+      "geografia"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Qual aparelho mais pesa na conta de luz da sua casa?",
+      "situation": "Uma família quer descobrir quais aparelhos mais consomem energia (consumos e tarifa hipotéticos).",
+      "verified_fact": "Segundo a ANEEL, o sistema de bandeiras tarifárias sinaliza ao consumidor o custo real da geração de energia elétrica.",
+      "verified_fact_sources": [
+        "aneel_bandeiras"
+      ],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Potência (W, kW)",
+        "Energia (kWh)",
+        "Tempo de uso",
+        "Tarifa",
+        "Bandeira tarifária"
+      ],
+      "explanation": [
+        "Potência indica a rapidez com que um aparelho usa energia; energia é o total gasto ao longo do tempo.",
+        "Energia (kWh) = potência (kW) × tempo (h).",
+        "1 kW = 1 000 W: um chuveiro de 5 500 W tem 5,5 kW.",
+        "Custo = energia (kWh) × tarifa (R$ por kWh)."
+      ],
+      "example": "Um chuveiro de 5,5 kW ligado por 20 min (1/3 h) consome 5,5 ÷ 3 ≈ 1,83 kWh.",
+      "common_misconception": "Confundir potência (kW) com energia (kWh): um aparelho potente usado pouco pode gastar menos que um fraco usado o dia todo."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.012.01",
+            "sapolis.flashcard.matematica.012.02",
+            "sapolis.flashcard.matematica.012.03",
+            "sapolis.flashcard.matematica.012.04",
+            "sapolis.flashcard.matematica.012.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Monte a energia",
+        "objective": "Construir a relação entre potência, tempo e energia.",
+        "mechanic": "monte_o_conhecimento",
+        "instructions": "Encaixe as grandezas na fórmula da energia.",
+        "activity_id": "sapolis.game.matematica.012.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.012.01"
+        },
+        "expected_answer": "E = P × t",
+        "feedback_correct": "Isso! Agora dá para calcular qualquer aparelho.",
+        "feedback_incorrect": "Confira as unidades: kW e horas.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Quem pesa na conta?",
+        "objective": "Interpretar dados de consumo para priorizar a economia.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Analise o consumo e escolha a melhor prioridade.",
+        "activity_id": "sapolis.game.matematica.012.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.012.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Priorizar o maior consumo dá mais resultado.",
+        "feedback_incorrect": "Compare os valores de cada barra.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.012",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.012"
+        },
+        "expected_answer": "R$ 88,00 (110 kWh)",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Converta W para kW e minutos para horas antes de multiplicar.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Saber de onde vem cada kWh transforma a conta de luz em escolhas conscientes.",
+    "reward": {
+      "xp": 100,
+      "badge": "Caçador(a) de kWh",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.012",
+      "rubric": [
+        "Calcula o tempo diário: 40 min = 2/3 h.",
+        "Energia no mês: 5,5 × 2/3 × 30 = 110 kWh.",
+        "Custo: 110 × 0,80 = R$ 88,00."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      },
+      {
+        "title": "Bandeiras Tarifárias",
+        "author": null,
+        "institution": "ANEEL",
+        "url": "https://www.gov.br/aneel/pt-br/assuntos/tarifas/bandeiras-tarifarias",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Fato(s) conferido(s) em fonte secundária aberta em 2026-11-30; confirmar em fonte institucional."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.012.01",
+      "sapolis.flashcard.matematica.012.02",
+      "sapolis.flashcard.matematica.012.03",
+      "sapolis.flashcard.matematica.012.04",
+      "sapolis.flashcard.matematica.012.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.012.01",
+      "sapolis.game.matematica.012.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.012",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.012",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.002"
+      ],
+      "next_recommended": "sapolis.mission.fisica.018",
+      "harder_challenge": "sapolis.mission.fisica.018"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.013",
+    "type": "mission",
+    "number": 13,
+    "title": "A Geometria do Ibirapuera",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Geometria plana",
+    "subtheme": "Áreas, perímetros, conversão de unidades de área",
+    "competency": "Calcular áreas e perímetros para resolver problemas de espaço.",
+    "skill": "Calcular e comparar áreas e perímetros e converter unidades de área.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "medio",
+    "estimated_time_minutes": 25,
+    "prerequisites": [],
+    "learning_objective": "Calcular áreas e perímetros, converter hectares em metros quadrados e comparar formas com o mesmo perímetro.",
+    "context": "Parques urbanos têm caminhos, gramados e lagos. Planejar esses espaços envolve áreas e perímetros.",
+    "real_world_connection": "Planejamento de parques, quadras, hortas e reformas.",
+    "location": "Parque Ibirapuera",
+    "location_connection": "O parque foi inaugurado em 1954 com 158 hectares; pistas e gramados são bons exemplos de perímetro e área.",
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "geografia"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Com a mesma quantidade de cerca, qual forma de canteiro guarda a maior área?",
+      "situation": "A equipe de um parque quer cercar um canteiro com 60 m de tela (situação hipotética).",
+      "verified_fact": "O Parque Ibirapuera foi inaugurado em 1954, com área de 158 hectares, como marco do IV Centenário de São Paulo.",
+      "verified_fact_sources": [
+        "wiki_ibirapuera"
+      ],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Perímetro",
+        "Área",
+        "Hectare",
+        "Área do círculo",
+        "Proporção entre lado e área"
+      ],
+      "explanation": [
+        "Perímetro é o comprimento do contorno; área é a medida da superfície.",
+        "1 hectare = 10 000 m².",
+        "Área do círculo: π × r²; comprimento da circunferência: 2 × π × r.",
+        "Com o mesmo perímetro, formas mais “arredondadas” guardam mais área."
+      ],
+      "example": "158 hectares correspondem a 158 × 10 000 = 1 580 000 m².",
+      "common_misconception": "Achar que figuras com o mesmo perímetro têm sempre a mesma área."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.013.01",
+            "sapolis.flashcard.matematica.013.02",
+            "sapolis.flashcard.matematica.013.03",
+            "sapolis.flashcard.matematica.013.04",
+            "sapolis.flashcard.matematica.013.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Medidas do parque",
+        "objective": "Calcular áreas, perímetros e conversões.",
+        "mechanic": "desafio_relampago",
+        "instructions": "Calcule cada medida do parque.",
+        "activity_id": "sapolis.game.matematica.013.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.013.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Medidas certeiras!",
+        "feedback_incorrect": "Revise: área usa multiplicação; perímetro, a soma dos lados.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Qual canteiro guarda mais área?",
+        "objective": "Comparar áreas de formas com o mesmo perímetro.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Compare as áreas e escolha a conclusão.",
+        "activity_id": "sapolis.game.matematica.013.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.013.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Isso! A forma muda a área, mesmo com a mesma cerca.",
+        "feedback_incorrect": "Compare os valores da coluna de área.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.013",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.013"
+        },
+        "expected_answer": "6 voltas",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Uma volta completa corresponde ao perímetro.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Área e perímetro descrevem o mesmo espaço de jeitos diferentes; confundir os dois muda toda a conta.",
+    "reward": {
+      "xp": 100,
+      "badge": "Geômetra do Parque",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.013",
+      "rubric": [
+        "Calcula o perímetro: 2 × (300 + 150) = 900 m.",
+        "Converte 5,4 km em 5 400 m.",
+        "Divide: 5 400 ÷ 900 = 6 voltas."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      },
+      {
+        "title": "Parque Ibirapuera",
+        "author": null,
+        "institution": "Wikipédia (fonte secundária)",
+        "url": "https://pt.wikipedia.org/wiki/Parque_Ibirapuera",
+        "license": "CC BY-SA 4.0 (texto da Wikipédia; conferir no rodapé da página)",
+        "commercial_use": "permitido",
+        "attribution_required": true,
+        "adaptation_allowed": "sim",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Fato(s) conferido(s) em fonte secundária aberta em 2026-11-30; confirmar em fonte institucional."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.013.01",
+      "sapolis.flashcard.matematica.013.02",
+      "sapolis.flashcard.matematica.013.03",
+      "sapolis.flashcard.matematica.013.04",
+      "sapolis.flashcard.matematica.013.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.013.01",
+      "sapolis.game.matematica.013.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.013",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.013",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.001"
+      ],
+      "next_recommended": "sapolis.mission.matematica.001",
+      "harder_challenge": "sapolis.mission.matematica.011"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.014",
+    "type": "mission",
+    "number": 14,
+    "title": "A Matemática da Alimentação",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Proporção e porcentagem",
+    "subtheme": "Leitura de rótulos, porções e comparação por 100 g ou 100 mL",
+    "competency": "Interpretar informações quantitativas de rótulos para escolhas alimentares.",
+    "skill": "Usar proporção para comparar alimentos com porções diferentes.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "basico",
+    "estimated_time_minutes": 20,
+    "prerequisites": [],
+    "learning_objective": "Usar proporção para comparar rótulos com porções diferentes e estimar quantidades consumidas.",
+    "context": "Rótulos podem trazer porções de tamanhos diferentes, o que dificulta comparar produtos sem fazer contas.",
+    "real_world_connection": "Compras no mercado, escolha de lanches e de bebidas.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "biologia",
+      "quimica"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Se dois cereais têm porções diferentes, como saber qual tem mais açúcar?",
+      "situation": "Dois cereais trazem tabelas nutricionais com porções diferentes (valores hipotéticos, criados para a atividade).",
+      "verified_fact": "Sem fato institucional verificado nesta versão: a norma de rotulagem não foi conferida em fonte oficial e não é citada; todos os valores de rótulo são hipotéticos.",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Porção",
+        "Valor por 100 g ou 100 mL",
+        "Regra de três",
+        "Comparação proporcional"
+      ],
+      "explanation": [
+        "Uma tabela nutricional informa a quantidade de nutrientes numa porção.",
+        "Para comparar produtos, é preciso usar a mesma base, como 100 g.",
+        "Se 30 g têm 6 g de açúcar, 100 g têm 6 × (100 ÷ 30) = 20 g.",
+        "A quantidade realmente consumida pode ser diferente da porção indicada."
+      ],
+      "example": "Uma bebida com 22 g de açúcar em 200 mL tem 11 g em 100 mL.",
+      "common_misconception": "Comparar a quantidade por porção de produtos com porções de tamanhos diferentes."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.014.01",
+            "sapolis.flashcard.matematica.014.02",
+            "sapolis.flashcard.matematica.014.03",
+            "sapolis.flashcard.matematica.014.04",
+            "sapolis.flashcard.matematica.014.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Qual cereal tem mais açúcar?",
+        "objective": "Comparar rótulos com porções diferentes.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Compare os dois rótulos e escolha a conclusão.",
+        "activity_id": "sapolis.game.matematica.014.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.014.01"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Isso: mesma base, comparação justa.",
+        "feedback_incorrect": "Calcule o açúcar em 100 g de cada cereal.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "Proporção no prato",
+        "objective": "Aplicar proporção a quantidades de alimentos.",
+        "mechanic": "desafio_relampago",
+        "instructions": "Calcule cada quantidade usando proporção.",
+        "activity_id": "sapolis.game.matematica.014.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.014.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Proporções certeiras!",
+        "feedback_incorrect": "Use a mesma base (por 100 g ou por porção) antes de calcular.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.014",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.014"
+        },
+        "expected_answer": "38,5 g",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Leve a quantidade para uma base comum (por mL ou por 100 mL).",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Comparar na mesma base é um hábito que vale para rótulos, preços e dados em geral.",
+    "reward": {
+      "xp": 80,
+      "badge": "Leitor(a) de Rótulos",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.014",
+      "rubric": [
+        "Calcula o açúcar por mL ou por 100 mL (11 g por 100 mL).",
+        "Multiplica para 350 mL.",
+        "Responde 38,5 g."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.014.01",
+      "sapolis.flashcard.matematica.014.02",
+      "sapolis.flashcard.matematica.014.03",
+      "sapolis.flashcard.matematica.014.04",
+      "sapolis.flashcard.matematica.014.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.014.01",
+      "sapolis.game.matematica.014.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.014",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.014",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [
+        "sapolis.mission.matematica.002"
+      ],
+      "next_recommended": "sapolis.mission.matematica.015",
+      "harder_challenge": "sapolis.mission.matematica.006"
+    },
+    "lot": "lote-1"
+  },
+  {
+    "id": "sapolis.mission.matematica.015",
+    "type": "mission",
+    "number": 15,
+    "title": "O Desafio da Feira",
+    "discipline": "matematica",
+    "enem_area": "matematica_e_suas_tecnologias",
+    "theme": "Razão e proporção",
+    "subtheme": "Preço unitário, conversão g/kg e consumo consciente",
+    "competency": "Usar razão e proporção para comparar preços e evitar desperdício.",
+    "skill": "Calcular e comparar preços por quilo ou por unidade.",
+    "skill_code_status": "Código oficial não atribuído: mapeamento à Matriz do INEP pendente (ver metadata/curriculum-map.json).",
+    "difficulty": "basico",
+    "estimated_time_minutes": 20,
+    "prerequisites": [],
+    "learning_objective": "Calcular preço por quilo, comparar ofertas e decidir considerando também o desperdício.",
+    "context": "Na feira, cada banca vende de um jeito: por quilo, por dúzia ou por bandeja. Comparar exige uma base comum.",
+    "real_world_connection": "Feiras livres, mercados e compras do dia a dia.",
+    "location": null,
+    "location_connection": null,
+    "is_interdisciplinary": true,
+    "related_disciplines": [
+      "biologia"
+    ],
+    "pedagogical_flow": [
+      "descobrir",
+      "compreender",
+      "praticar",
+      "aplicar",
+      "evoluir"
+    ],
+    "discover": {
+      "hook_question": "Comprar mais é sempre mais barato?",
+      "situation": "Uma banca vende tomate por R$ 6,00 o quilo; outra, uma caixa de 3 kg por R$ 15,00 (preços hipotéticos).",
+      "verified_fact": "Sem fato institucional nesta missão: os preços são hipotéticos.",
+      "verified_fact_sources": [],
+      "data_type": "hipotetico",
+      "image": {
+        "required": false,
+        "url": null,
+        "alt": null,
+        "license": null,
+        "attribution": null
+      }
+    },
+    "understand": {
+      "key_concepts": [
+        "Razão",
+        "Preço unitário",
+        "Conversão de massa",
+        "Desperdício"
+      ],
+      "explanation": [
+        "Preço unitário é o preço dividido pela quantidade: R$ por kg, por unidade ou por litro.",
+        "1 kg = 1 000 g; 500 g = 0,5 kg.",
+        "Comparar por kg mostra qual oferta é mais barata por unidade de massa.",
+        "Economia real considera também o que será usado antes de estragar."
+      ],
+      "example": "3 kg por R$ 15,00 dão R$ 5,00 por kg; mais barato que R$ 6,00 por kg, se tudo for usado.",
+      "common_misconception": "Achar que o maior pacote é sempre a melhor compra, sem pensar no desperdício."
+    },
+    "steps": [
+      {
+        "order": 1,
+        "title": "Descobrir",
+        "objective": "Perceber o problema real por trás do tema.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Leia a situação e responda à pergunta inicial.",
+        "activity_id": null,
+        "data": {
+          "source": "discover"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Boa! Guarde essa ideia: ela volta na missão.",
+        "feedback_incorrect": "Tudo bem errar aqui: a missão vai mostrar o caminho.",
+        "points": 10
+      },
+      {
+        "order": 2,
+        "title": "Compreender e praticar",
+        "objective": "Fixar os conceitos centrais com recuperação ativa.",
+        "mechanic": "cartas_do_conhecimento",
+        "instructions": "Vire cada carta e marque como foi.",
+        "activity_id": null,
+        "data": {
+          "flashcard_ids": [
+            "sapolis.flashcard.matematica.015.01",
+            "sapolis.flashcard.matematica.015.02",
+            "sapolis.flashcard.matematica.015.03",
+            "sapolis.flashcard.matematica.015.04",
+            "sapolis.flashcard.matematica.015.05"
+          ]
+        },
+        "expected_answer": null,
+        "feedback_correct": "Cartas marcadas como “Acertei” vão para revisões mais espaçadas.",
+        "feedback_incorrect": "Cartas marcadas como “Preciso revisar” voltam amanhã.",
+        "points": 10
+      },
+      {
+        "order": 3,
+        "title": "Monte o preço unitário",
+        "objective": "Construir a relação do preço por quilo.",
+        "mechanic": "monte_o_conhecimento",
+        "instructions": "Monte a fórmula do preço por quilo.",
+        "activity_id": "sapolis.game.matematica.015.01",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.015.01"
+        },
+        "expected_answer": "Preço por kg = preço pago ÷ massa em kg",
+        "feedback_correct": "Isso! Agora dá para comparar qualquer banca.",
+        "feedback_incorrect": "A massa precisa estar em kg para obter R$ por kg.",
+        "points": 20
+      },
+      {
+        "order": 4,
+        "title": "A compra da semana",
+        "objective": "Decidir uma compra considerando preço unitário e desperdício.",
+        "mechanic": "laboratorio_de_decisoes",
+        "instructions": "Você usa 1 kg de tomate por semana. Escolha.",
+        "activity_id": "sapolis.game.matematica.015.02",
+        "data": {
+          "activity_ref": "sapolis.game.matematica.015.02"
+        },
+        "expected_answer": null,
+        "feedback_correct": "Escolha consciente: preço e desperdício juntos.",
+        "feedback_incorrect": "Calcule quanto você paga pelo que realmente usa.",
+        "points": 20
+      },
+      {
+        "order": 5,
+        "title": "Aplicar e evoluir",
+        "objective": "Usar o conceito numa situação nova e refletir.",
+        "mechanic": "investigacao_enem",
+        "instructions": "Resolva o desafio e leia a reflexão.",
+        "activity_id": "sapolis.challenge.matematica.015",
+        "data": {
+          "activity_ref": "sapolis.challenge.matematica.015"
+        },
+        "expected_answer": "R$ 4,80 por kg; a dúzia é mais barata",
+        "feedback_correct": "Missão concluída! Você aplicou o conceito numa situação nova.",
+        "feedback_incorrect": "Leve as duas ofertas para R$ por kg antes de comparar.",
+        "points": 30
+      }
+    ],
+    "completion_criteria": [
+      "Responder à pergunta de descoberta.",
+      "Revisar as 5 cartas.",
+      "Concluir os 2 minijogos.",
+      "Resolver o desafio de aplicação."
+    ],
+    "final_reflection": "Comparar na mesma unidade e comprar o que será usado: duas regras simples que economizam dinheiro e evitam desperdício.",
+    "reward": {
+      "xp": 80,
+      "badge": "Rei/Rainha da Feira",
+      "unlock": null,
+      "note": "XP sugerido; deve ser concedido pelo sistema existente (award) uma única vez."
+    },
+    "assessment": {
+      "question_id": "sapolis.challenge.matematica.015",
+      "rubric": [
+        "Divide 7,20 por 1,5.",
+        "Obtém R$ 4,80 por kg.",
+        "Conclui que a dúzia é mais barata que R$ 6,00 por kg."
+      ],
+      "minimum_score": 70
+    },
+    "sources": [
+      {
+        "title": "Matrizes de Referência do Enem",
+        "author": null,
+        "institution": "INEP",
+        "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+        "license": "Não informada na página consultada",
+        "commercial_use": "a_verificar",
+        "attribution_required": true,
+        "adaptation_allowed": "a_verificar",
+        "consulted_at": "2026-11-30"
+      }
+    ],
+    "copyright": {
+      "classification": "ORIGINAL",
+      "notes": "Textos, questões e dados hipotéticos redigidos para a SApólis com apoio de IA. Nenhum trecho copiado de fontes. Revisão de originalidade e de direitos por pessoa ainda pendente; não publicar antes dela."
+    },
+    "review": {
+      "verificacao_factual": "pendente",
+      "verificacao_matematica": "verificado",
+      "revisao_pedagogica": "pendente",
+      "revisao_autoral": "pendente",
+      "status_publicacao": "rascunho",
+      "notes": "Sem fato institucional verificado nesta versão; a situação usa somente dados hipotéticos."
+    },
+    "version": "1.0.0",
+    "flashcards": [
+      "sapolis.flashcard.matematica.015.01",
+      "sapolis.flashcard.matematica.015.02",
+      "sapolis.flashcard.matematica.015.03",
+      "sapolis.flashcard.matematica.015.04",
+      "sapolis.flashcard.matematica.015.05"
+    ],
+    "mini_games": [
+      "sapolis.game.matematica.015.01",
+      "sapolis.game.matematica.015.02"
+    ],
+    "application_challenge": {
+      "id": "sapolis.challenge.matematica.015",
+      "source": "assessment/application-challenges.json"
+    },
+    "review_plan": {
+      "id": "sapolis.review.matematica.015",
+      "source": "assessment/review-plans.json"
+    },
+    "learning_progression": {
+      "prerequisites": [],
+      "next_recommended": "sapolis.mission.matematica.014",
+      "harder_challenge": "sapolis.mission.matematica.002"
+    },
+    "lot": "lote-1"
+  }
+]
