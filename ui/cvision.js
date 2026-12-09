@@ -359,7 +359,7 @@ function tile(p,big){const a=C.profile(p.author)||{},pl=placeOf(p),r=C.ref(p),lc
 function mural(){const el=document.getElementById('cv-mural');if(!el)return;const L=C.posts({filter:'para'}).slice(0,3);
  el.innerHTML=`<div class="cvm"><div class="cvm-top"><div class="min-w-0"><h3 class="cvm-h">O mural da comunidade</h3><p class="cvm-s">Descobertas, leituras e aprendizados sobre São Paulo. Perfis de exemplo são fictícios.</p></div></div>
   ${L.length?`<div class="cvm-g">${L.map((p,i)=>tile(p,i===0)).join('')}</div>`:''}
-  <button data-a="cvopen" class="cvm-go">${ic('com','h-5 w-5')}Ver mais na comunidade${ic('arrow','h-4 w-4')}</button></div>`;loadImgs()}
+  <button data-a="cvopen" class="cvm-go hglow">${ic('com','h-5 w-5')}Ver mais na comunidade${ic('arrow','h-4 w-4')}</button></div>`;loadImgs()}
 mural();
 {const e0=RV.exp;RV.exp=function(){const r=e0.apply(this,arguments);mural();return r}}
 

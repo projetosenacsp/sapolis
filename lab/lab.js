@@ -77,7 +77,8 @@ addEventListener('resize',()=>{if(view==='com')segThumb(false)});
 
 function panel(enter){const p=$l('#lcp');if(!p)return;if(TAB=='cv'&&!hasCV())TAB='mis';p.setAttribute('aria-labelledby','lct-'+TAB);
  if(TAB=='cv'){p.innerHTML=SapCV.panel();SapCV.panelAfter();return}
- p.innerHTML=TAB=='eq'?pEq():TAB=='evo'?pEvo():pMis();if(TAB=='evo')podFx(enter)}
+ if(TAB!=='evo'&&window.SapEvo)SapEvo.reset();
+ p.innerHTML=TAB=='eq'?pEq():TAB=='evo'?pEvo():pMis();if(TAB=='evo'){if(window.SapEvo)SapEvo.after(enter);podFx(enter)}}
 
 const mini=(m,{draft}={})=>{const pc=draft?0:pctOf(m),s=draft?null:stOf(m);return `<button class="lc-mini press" ${draft?`data-a="lsedit" data-d="${m.id}"`:`data-a="lxopen" data-m="${m.id}"`} aria-label="${esc(m.titulo)}${draft?', rascunho':', '+pc+'% concluída'}">
  <span class="lc-mini-art"><img src="${IMG(m.area)}" alt="" decoding="async"></span><span class="lc-mini-tag">${draft?'Rascunho':(m.demo?'Demonstrativa':AREAS[m.area])}</span>
@@ -106,12 +107,9 @@ function pEq(){return `<div class="lc-empty lc-st" style="--d:0">${lume('think',
 function pEvo(){const L=lab(),done=Object.values(L.p).filter(x=>x&&x.done).length,got=ACH.filter(a=>S.ach[a[0]]).slice(-3),rv=L.rv.slice(0,4);
  const rk=[...FR.map(r=>({n:r[0],xp:r[1]})),{n:me(),xp:S.wk,me:1}].sort((a,b)=>b.xp-a.xp),pos=rk.findIndex(r=>r.me),ahead=pos>0?rk[pos-1]:null;
  const col=(r,p)=>`<li class="pcol p${p}" style="--d:${3-p}" aria-label="${p}º lugar: ${esc(r.n)}, ${r.xp} XP">${p==1?`<span class="pcrown" aria-hidden="true">${ic('crown','h-6 w-6')}</span>`:''}<span class="pav ${r.me?'me':''}" aria-hidden="true">${esc(r.n[0].toUpperCase())}</span><p class="pnm" aria-hidden="true">${esc(r.n)}</p><p class="pxp tn" aria-hidden="true">${r.xp} XP</p><div class="pblk" aria-hidden="true"><b>${p}</b></div></li>`;
- return `<div class="lc-stats lc-st" style="--d:0"><div class="lc-stat"><span class="lc-si" style="--c:#7C3AED">${ic('star','h-4 w-4')}</span><b class="tn">${S.wk}</b><span>XP na semana</span></div><div class="lc-stat"><span class="lc-si" style="--c:#F97316">${ic('flame','h-4 w-4')}</span><b class="tn">${streak()}</b><span>dias seguidos</span></div><div class="lc-stat"><span class="lc-si" style="--c:#10B981">${ic('check','h-4 w-4')}</span><b class="tn">${done}</b><span>missões feitas</span></div></div>
- <div class="lc-acts lc-st" style="--d:1"><button class="lc-act press" data-a="lxopen" data-m="${DEMO.id}">${ic('play','h-5 w-5')}<span>Retomar missão</span></button><button class="lc-act press" data-a="nav" data-k="bib">${ic('book','h-5 w-5')}<span>Revisar conteúdos</span></button></div>
- <div class="lsec lc-st" style="--d:1"><h3>Para revisar</h3></div>
- <div class="lc-box lc-st" style="--d:1">${rv.length?`<ul class="lc-rv">${rv.map(t=>`<li>${ic('bolt','h-4 w-4 lil')}<span>${esc(t)}</span></li>`).join('')}</ul>`:`<p class="sub">Nada para revisar ainda. Os conceitos que você errar nas missões aparecem aqui.</p>`}</div>
- <div class="lsec lc-st" style="--d:2"><h3>Conquistas recentes</h3></div>
- <div class="lc-box lc-st" style="--d:2">${got.length?`<ul class="lc-ach">${got.map(a=>`<li><span class="lc-si" style="--c:#7C3AED">${ic(a[3]=='sigma'?'m':(a[3]||'star'),'h-4 w-4')}</span><span><b>${esc(a[1])}</b><small>${esc(a[2])}</small></span></li>`).join('')}</ul>`:`<p class="sub">Conclua lições e missões para ganhar conquistas.</p>`}</div>
+ /* Evolução (ui/evolucao.js): árvore viva + trilha de marcos; sem o módulo, mantém o resumo antigo */
+ const top=window.SapEvo?SapEvo.html():`<div class="lc-stats lc-st" style="--d:0"><div class="lc-stat"><span class="lc-si" style="--c:#7C3AED">${ic('star','h-4 w-4')}</span><b class="tn">${S.wk}</b><span>XP na semana</span></div><div class="lc-stat"><span class="lc-si" style="--c:#F97316">${ic('flame','h-4 w-4')}</span><b class="tn">${streak()}</b><span>dias seguidos</span></div><div class="lc-stat"><span class="lc-si" style="--c:#10B981">${ic('check','h-4 w-4')}</span><b class="tn">${done}</b><span>missões feitas</span></div></div>`;
+ return `${top}
  <div class="lsec lc-st" style="--d:3"><h3>Ranking da semana</h3><span class="lc-badge">Demonstrativo</span></div>
  <p class="mut mt-1 text-[12px] lc-st" style="--d:3">Os outros nomes são exemplos: ainda não há outros estudantes conectados. Seu XP é real.</p>
  <ol class="pod ${seenPod?'':'in'}" aria-label="Pódio da semana (demonstrativo)">${rk.slice(0,3).map((r,i)=>col(r,i+1)).join('')}</ol>

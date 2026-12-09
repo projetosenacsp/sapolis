@@ -293,8 +293,9 @@ html.dark .cvm,html.dark .vhow-b{--ms:#15131B;--mb:#2E2639;--mt:#F8F7FC;--mm:#A9
 .cvm-th{background:#2A1A48}
 .cvm-who{color:var(--mv)}
 .cvm-l{color:var(--mm)}
-.cvm-go{margin-top:14px;background:linear-gradient(140deg,#6D28D9,#8B5CF6);color:#fff;box-shadow:0 16px 28px -14px rgba(109,40,217,.75);transition:translate .35s var(--spring,ease),box-shadow .35s ease,scale .2s ease}
-html.dark .cvm-go{background:#7938EB;box-shadow:0 16px 30px -14px rgba(121,56,235,.7)}
+/* roxo padrão dos botões (.btn), sem halo neon; mesmo convite do "Explorar" (.hglow) */
+.cvm-go{position:relative;overflow:hidden;margin-top:14px;background:linear-gradient(140deg,#5B21B6,#7C3AED);color:#fff;box-shadow:var(--el-1,none);transition:translate .35s var(--spring,ease),box-shadow .35s ease,scale .2s ease}
+html.dark .cvm-go{background:linear-gradient(140deg,#5B21B6,#7C3AED);box-shadow:none}
 .cvm-go .ic:last-child{transition:translate .35s var(--spring,ease)}
 
 /* "Como funciona e privacidade": botão próprio, secundário */
@@ -310,13 +311,15 @@ html.dark .vhow-i{background:#211B2C}
 @media (hover:hover){
  .cvm-t:hover,.vhow-b:hover,.vbtn:hover{translate:0 -3px}
  .cvm-t:hover{box-shadow:0 22px 34px -20px rgba(76,29,149,.6)}
- .cvm-go:hover{translate:0 -2px;box-shadow:0 22px 34px -14px rgba(109,40,217,.85)}
+ .cvm-go:hover{translate:0 -2px;box-shadow:var(--el-2,none)}
  .cvm-go:hover .ic:last-child,.vhow-b:hover>.ic:last-child{translate:4px 0}
 }
 .cvm-t:active,.cvm-go:active,.vhow-b:active,.vbtn:active{translate:0 0}
 .cvm-go:focus-visible,.vhow-b:focus-visible,.cvm-t:focus-visible{outline:3px solid #A78BFA;outline-offset:3px}
 /* entrada suave do botão da comunidade (uma vez) */
 .cvm-go{animation:cvmIn .5s .24s var(--spring,ease-out) backwards}
+.cvm-go.hglow{animation:cvmIn .5s .24s var(--spring,ease-out) backwards,hglow 2.8s .8s ease-in-out 2}
+.cvm-go.hglow::after{animation-delay:.8s}
 html.rm .cvm-go,html.rm .cvm-t,html.rm .vhow-b,html.rm .vbtn{animation:none;transition:none}
 @media (prefers-reduced-motion:reduce){.cvm-go,.cvm-t,.vhow-b,.vbtn{animation:none;transition:none}}
 
